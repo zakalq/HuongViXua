@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chi Tiết Thức Bánh — Hương Vị Xưa</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Dancing+Script:wght@500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="assets/js/tailwind-config.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="bg-cream text-ink font-sans antialiased overflow-x-hidden">
+<div id="site-header-mount"></div>
+
+<main>
+    <section class="py-4 bg-cream-soft border-b border-crimson/10">
+        <div class="max-w-7xl mx-auto px-4">
+            <nav class="text-xs flex flex-wrap items-center gap-2 text-ink-muted" id="detailBreadcrumb"></nav>
+        </div>
+    </section>
+
+    <section class="py-12">
+        <div class="max-w-7xl mx-auto px-4" id="productDetailMount"></div>
+    </section>
+</main>
+
+<div id="site-footer-mount"></div>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/app.js"></script>
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+    const slug = HVX.getQueryParam('slug');
+    const product = HVX.DATA.products.find(p => p.slug === slug) || HVX.DATA.products[0];
+    document.title = `${product.name} — Hương Vị Xưa`;
+
+    const catLabel = HVX.DATA.categories[product.category] || 'Bánh Truyền Thống';
+    const regionLabel = HVX.DATA.regions[product.region] || 'Việt Nam';
+
+    document.getElementById('detailBreadcrumb').innerHTML = `
+        <a href="index.html" class="text-crimson hover:underline">Trang chủ</a><span>/</span>
+        <a href="products.html" class="text-crimson hover:underline">Tiệm Bánh</a><span>/</span>
+        <a href="products.html?category=${encodeURIComponent(product.category)}" class="text-crimson hover:underline">${HVX.escapeHtml(catLabel)}</a><span>/</span>
+        <span class="text-ink font-medium">${HVX.escapeHtml(product.name)}</span>
+    `;
+
+    const variants = product.variants || [{ label: product.weight, price: product.price }];
+    const related = HVX.DATA.products.filter(p => p.id !== product.id && (p.category === product.category || p.region === product.region)).slice(0, 3);
+
+    function renderReviewsHtml() {
+        const list = HVX.getAllReviews().filter(r => r.product_slug === product.slug);
+        if (!list.length) {
+            return `<div class="bg-cream-card border border-crimson/15 rounded-2xl p-6 text-sm text-ink-muted">Chưa có đánh giá riêng cho thức bánh này. Hãy là người đầu tiên chia sẻ cảm nhận nhé!</div>`;
+        }
+        return `<div class="space-y-4">` + list.map(rev => `
+            <div class="bg-cream-card border border-crimson/15 rounded-2xl p-5">
+                <div class="flex justify-between items-center mb-2">
+                    <div class="flex items-center gap-2.5">
+                        <span class="font-semibold text-sm">${HVX.escapeHtml(rev.name)}</span>
+                        ${HVX.renderStars(rev.rating)}
+                    </div>
+                    <span class="text-xs text-ink-muted">${HVX.formatDateVi(rev.date)}</span>
+                </div>
+                <p class="text-sm text-ink-muted">${HVX.escapeHtml(rev.comment)}</p>
+            </div>
+        `).join('') + `</div>`;
+    }
+
+    document.getElementById('productDetailMount').innerHTML = `
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+            <div>
+                <div class="relative bg-cream-card border border-crimson/15 rounded-3xl overflow-hidden shadow-heritage">
+                    <img src="${HVX.escapeHtml(product.image)}" alt="${HVX.escapeHtml(product.name)}" class="w-full aspect-square object-cover">
+                    ${product.badge ? `<span class="absolute top-4 left-4 px-4 py-1.5 rounded-full text-xs font-semibold bg-crimson/95 text-gold-pale border border-gold-bright/35">${HVX.escapeHtml(product.badge)}</span>` : ''}
+                </div>
+
+                ${product.tea_pairing ? `
+                    <div class="mt-6 rounded-3xl bg-gradient-to-br from-[#1B362B] to-lotus-light border border-gold-bright/30 p-6 text-cream shadow-lg">
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 rounded-full bg-white/10 flex items-center justify-center shrink-0 text-gold-bright text-xl">
+                                <i class="fa-solid fa-mug-hot"></i>
+                            </div>
+                            <div>
+                                <div class="text-[11px] font-bold uppercase tracking-[0.16em] text-gold-bright">Gợi Ý Ghép Trà Chuẩn Vị</div>
+                                <h5 class="font-serif text-2xl font-bold text-white mt-0.5 mb-1">${HVX.escapeHtml(product.tea_pairing.tea)}</h5>
+                                <p class="text-xs text-white/75 leading-relaxed">${HVX.escapeHtml(product.tea_pairing.note)}</p>
+                            </div>
+                        </div>
+                    </div>
+                ` : ''}
+            </div>
+
+            <div>
+                <div class="flex flex-wrap gap-2 mb-3">
+                    <span class="px-3 py-1 rounded-full text-xs font-semibold bg-cream-soft text-crimson border border-crimson/15">
+                        <i class="fa-solid fa-location-dot mr-1"></i>${HVX.escapeHtml(regionLabel)}
+                    </span>
+                    ${(product.occasion || []).map(o => `<span class="px-3 py-1 rounded-full text-xs bg-white text-ink-muted border border-crimson/15">${HVX.escapeHtml(o)}</span>`).join('')}
+                </div>
+
+                <h1 class="font-serif text-4xl sm:text-5xl font-bold text-crimson mb-2">${HVX.escapeHtml(product.name)}</h1>
+
+                <div class="flex flex-wrap items-center gap-4 text-xs mb-5">
+                    <span class="flex items-center gap-1.5">${HVX.renderStars(product.rating)} <strong>${Number(product.rating).toFixed(1)}</strong></span>
+                    <a href="#reviews" class="text-ink-muted hover:text-crimson">(${product.reviews_count} đánh giá)</a>
+                    <span class="text-emerald-700 font-medium"><i class="fa-solid fa-circle-check mr-1"></i>Làm mới hôm nay</span>
+                </div>
+
+                <div class="flex items-baseline gap-3 pb-5 mb-5 border-b border-crimson/15">
+                    <span class="text-4xl font-bold text-crimson" id="detailDisplayPrice">${HVX.formatVnd(variants[0].price)}</span>
+                    ${product.old_price ? `<span class="text-lg text-ink-muted line-through">${HVX.formatVnd(product.old_price)}</span>` : ''}
+                </div>
+
+                <p class="text-sm text-ink-muted leading-relaxed mb-6">${HVX.escapeHtml(product.description)}</p>
+
+                <form id="detailAddForm" class="space-y-5 mb-6">
+                    <div>
+                        <div class="text-xs font-bold uppercase tracking-wider text-ink mb-2">Chọn quy cách / phân loại</div>
+                        <div class="flex flex-wrap gap-2.5">
+                            ${variants.map((v, idx) => `
+                                <label class="cursor-pointer px-4 py-2.5 rounded-2xl border-2 transition js-var-label ${idx === 0 ? 'border-crimson bg-crimson-soft' : 'border-crimson/15 bg-white hover:border-crimson'}">
+                                    <input type="radio" name="variant_index" value="${idx}" data-price="${v.price}" class="hidden js-variant-radio" ${idx === 0 ? 'checked' : ''}>
+                                    <div class="text-xs font-semibold text-ink">${HVX.escapeHtml(v.label)}</div>
+                                    <div class="text-xs font-bold text-crimson">${HVX.formatVnd(v.price)}</div>
+                                </label>
+                            `).join('')}
+                        </div>
+                    </div>
+
+                    <div class="flex flex-wrap items-end gap-3">
+                        <div>
+                            <label class="block text-xs font-semibold mb-1.5">Số lượng</label>
+                            <div class="inline-flex items-center rounded-full border border-crimson/25 bg-white overflow-hidden">
+                                <button type="button" id="qtyMinus" class="w-10 h-11 hover:bg-crimson-soft text-ink font-bold">−</button>
+                                <input type="number" id="detailQty" value="1" min="1" max="99" class="w-12 text-center text-sm font-bold focus:outline-none">
+                                <button type="button" id="qtyPlus" class="w-10 h-11 hover:bg-crimson-soft text-ink font-bold">+</button>
+                            </div>
+                        </div>
+                        <button type="submit" class="flex-1 min-w-[200px] py-3.5 px-6 rounded-full bg-gradient-to-r from-crimson to-crimson-dark text-white font-semibold text-sm hover:shadow-lg transition btn-shimmer">
+                            <i class="fa-solid fa-bag-shopping mr-2"></i>Thêm vào giỏ bánh
+                        </button>
+                    </div>
+                </form>
+
+                ${product.gift_eligible ? `
+                    <div class="p-4 rounded-2xl bg-cream-soft border border-gold/50 flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-6">
+                        <div class="text-xs">
+                            <div class="font-bold text-crimson"><i class="fa-solid fa-gift mr-1"></i>Có thể ghép vào Hộp Quà Tự Chọn!</div>
+                            <div class="text-ink-muted mt-0.5">Kết hợp bánh này cùng 3 hoặc 5 vị khác trong hộp sơn mài & thiệp thư pháp.</div>
+                        </div>
+                        <a href="gift-box.html" class="shrink-0 px-4 py-2 rounded-full border border-crimson text-crimson text-xs font-semibold hover:bg-crimson hover:text-white transition text-center">Thiết kế hộp</a>
+                    </div>
+                ` : ''}
+
+                <div class="bg-cream-card border border-crimson/15 rounded-2xl p-5">
+                    <div class="grid grid-cols-2 gap-4 text-xs pb-4 mb-4 border-b border-crimson/10">
+                        <div><div class="text-ink-muted"><i class="fa-solid fa-box text-crimson mr-1"></i>Trọng lượng</div><div class="font-semibold text-ink mt-0.5">${HVX.escapeHtml(product.weight)}</div></div>
+                        <div><div class="text-ink-muted"><i class="fa-regular fa-clock text-crimson mr-1"></i>Hạn sử dụng</div><div class="font-semibold text-ink mt-0.5">${HVX.escapeHtml(product.shelf_life)}</div></div>
+                    </div>
+                    <div class="text-xs">
+                        <div class="font-semibold mb-2.5"><i class="fa-solid fa-leaf text-lotus mr-1"></i>Thành phần tự nhiên:</div>
+                        <div class="flex flex-wrap gap-2">
+                            ${(product.ingredients || []).map(i => `<span class="px-3 py-1.5 rounded-full bg-cream-soft border border-crimson/10 text-ink">${HVX.escapeHtml(i)}</span>`).join('')}
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Đánh giá khách hàng -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 mt-16 pt-12 border-t border-crimson/15" id="reviews">
+            <div class="lg:col-span-7">
+                <h2 class="font-serif text-3xl font-bold text-crimson mb-5">Cảm Nhận Từ Thực Khách</h2>
+                <div id="reviewsListMount">${renderReviewsHtml()}</div>
+            </div>
+            <div class="lg:col-span-5">
+                <div class="bg-cream-card border border-crimson/15 rounded-3xl p-6 shadow-sm">
+                    <h3 class="font-serif text-3xl font-bold text-crimson mb-1">Gửi Đánh Giá Của Bạn</h3>
+                    <p class="text-xs text-ink-muted mb-5">Chia sẻ hương vị bạn cảm nhận để giúp những thực khách khác chọn đúng vị bánh ưng ý.</p>
+                    <form id="reviewForm" class="space-y-4">
+                        <div>
+                            <label class="block text-xs font-semibold mb-1">Họ và tên *</label>
+                            <input type="text" id="revName" class="w-full px-3.5 py-2.5 rounded-xl border border-crimson/20 bg-white text-sm focus:outline-none focus:border-crimson" placeholder="Ví dụ: Chị Minh Ngọc" required>
+                        </div>
+                        <div>
+                            <label class="block text-xs font-semibold mb-1">Mức độ hài lòng</label>
+                            <select id="revRating" class="w-full px-3.5 py-2.5 rounded-xl border border-crimson/20 bg-white text-sm focus:outline-none focus:border-crimson">
+                                <option value="5">★★★★★ — Tuyệt hảo, chuẩn vị xưa</option>
+                                <option value="4">★★★★☆ — Rất ngon, sẽ mua lại</option>
+                                <option value="3">★★★☆☆ — Khá ổn</option>
+                                <option value="2">★★☆☆☆ — Chưa hợp khẩu vị</option>
+                                <option value="1">★☆☆☆☆ — Cần cải thiện</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-xs font-semibold mb-1">Cảm nhận của bạn *</label>
+                            <textarea id="revComment" rows="3" class="w-full px-3.5 py-2.5 rounded-xl border border-crimson/20 bg-white text-sm focus:outline-none focus:border-crimson" placeholder="Vỏ bánh, độ ngọt, mùi thơm hay cách đóng gói..." required></textarea>
+                        </div>
+                        <button type="submit" class="w-full py-3 rounded-full bg-crimson text-white text-sm font-semibold hover:bg-crimson-dark transition">Gửi đánh giá ngay</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+        ${related.length ? `
+            <div class="mt-16 pt-12 border-t border-crimson/15">
+                <div class="flex items-end justify-between mb-6">
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-[0.18em] text-crimson">Có Thể Bạn Sẽ Thích</span>
+                        <h2 class="font-serif text-4xl font-bold text-crimson mt-1">Thức Bánh Cùng Hương Vị</h2>
+                    </div>
+                    <a href="products.html" class="text-sm font-semibold text-crimson hover:underline">Xem thêm <i class="fa-solid fa-arrow-right ml-1"></i></a>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">${related.map(p => HVX.renderProductCard(p)).join('')}</div>
+            </div>
+        ` : ''}
+    `;
+
+    document.querySelectorAll('.js-variant-radio').forEach(radio => {
+        radio.addEventListener('change', () => {
+            document.querySelectorAll('.js-var-label').forEach(l => {
+                l.classList.remove('border-crimson', 'bg-crimson-soft');
+                l.classList.add('border-crimson/15', 'bg-white');
+            });
+            const lbl = radio.closest('.js-var-label');
+            lbl?.classList.remove('border-crimson/15', 'bg-white');
+            lbl?.classList.add('border-crimson', 'bg-crimson-soft');
+            document.getElementById('detailDisplayPrice').textContent = HVX.formatVnd(Number(radio.dataset.price));
+        });
+    });
+
+    const qtyInput = document.getElementById('detailQty');
+    document.getElementById('qtyMinus').addEventListener('click', () => { qtyInput.value = Math.max(1, (parseInt(qtyInput.value, 10) || 1) - 1); });
+    document.getElementById('qtyPlus').addEventListener('click', () => { qtyInput.value = Math.min(99, (parseInt(qtyInput.value, 10) || 1) + 1); });
+
+    document.getElementById('detailAddForm').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const checked = document.querySelector('.js-variant-radio:checked');
+        HVX.addToCart(product.id, checked ? parseInt(checked.value, 10) : 0, parseInt(qtyInput.value, 10) || 1, true);
+    });
+
+    document.getElementById('reviewForm').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const name = document.getElementById('revName').value.trim();
+        const rating = parseInt(document.getElementById('revRating').value, 10) || 5;
+        const comment = document.getElementById('revComment').value.trim();
+        if (name.length < 2 || comment.length < 8) {
+            HVX.showToast('Vui lòng nhập họ tên và cảm nhận tối thiểu 8 ký tự.', false);
+            return;
+        }
+        HVX.addReview({ id: 'REV-' + Date.now(), product_slug: product.slug, name, rating, comment, date: new Date().toISOString().slice(0, 10) });
+        document.getElementById('reviewsListMount').innerHTML = renderReviewsHtml();
+        e.target.reset();
+        HVX.showToast(`Cảm ơn bạn đã gửi cảm nhận về "${product.name}"!`, true);
+    });
+});
+</script>
+</body>
+</html>

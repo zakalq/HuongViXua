@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tiệm Bánh Cổ Truyền — Hương Vị Xưa</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Dancing+Script:wght@500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="assets/js/tailwind-config.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="bg-cream text-ink font-sans antialiased overflow-x-hidden">
+<div id="site-header-mount"></div>
+
+<main>
+    <section class="relative bg-gradient-to-r from-[#430C0C] via-[#7C1818] to-[#341A12] text-cream py-12 border-b-[3px] border-gold heritage-dark-pattern">
+        <div class="max-w-7xl mx-auto px-4">
+            <nav class="text-xs text-white/70 mb-2 flex items-center gap-2">
+                <a href="index.html" class="hover:text-gold-bright">Trang chủ</a>
+                <span>/</span>
+                <span class="text-gold-bright">Tiệm Bánh</span>
+            </nav>
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+                <div>
+                    <h1 class="font-serif text-4xl md:text-5xl font-bold mb-1" id="catalogHeading">Kho Tàng Bánh Truyền Thống</h1>
+                    <p class="text-sm text-white/70">Mỗi thức bánh đều được chế tác thủ công, giao tươi mỗi ngày.</p>
+                </div>
+                <a href="gift-box.html" class="self-start inline-flex items-center px-5 py-2.5 rounded-full bg-gradient-to-r from-gold-bright to-gold text-ink text-sm font-semibold hover:shadow-gold transition">
+                    <i class="fa-solid fa-gift mr-2"></i>Tự chọn hộp quà biếu
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-12">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+                <!-- Sidebar Bộ Lọc -->
+                <aside class="lg:col-span-3">
+                    <form id="filterForm" class="bg-cream-card border border-crimson/15 rounded-3xl p-6 shadow-sm lg:sticky lg:top-24 space-y-4">
+                        <div class="flex items-center justify-between">
+                            <h5 class="font-serif text-2xl font-bold text-crimson">Bộ Lọc Hương Vị</h5>
+                            <button type="button" id="btnResetFilters" class="text-xs text-ink-muted hover:text-crimson transition">Đặt lại</button>
+                        </div>
+
+                        <div>
+                            <label for="filterQ" class="block text-xs font-semibold mb-1.5">Từ khóa</label>
+                            <input type="text" id="filterQ" class="w-full px-3.5 py-2.5 rounded-xl border border-crimson/20 bg-white text-sm focus:outline-none focus:border-crimson focus:ring-2 focus:ring-crimson/15" placeholder="Bánh chưng, cốm, pía...">
+                        </div>
+
+                        <div>
+                            <label for="filterCategory" class="block text-xs font-semibold mb-1.5">Loại bánh</label>
+                            <select id="filterCategory" class="w-full px-3.5 py-2.5 rounded-xl border border-crimson/20 bg-white text-sm focus:outline-none focus:border-crimson focus:ring-2 focus:ring-crimson/15">
+                                <option value="">Tất cả danh mục</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label for="filterRegion" class="block text-xs font-semibold mb-1.5">Vùng miền</label>
+                            <select id="filterRegion" class="w-full px-3.5 py-2.5 rounded-xl border border-crimson/20 bg-white text-sm focus:outline-none focus:border-crimson focus:ring-2 focus:ring-crimson/15">
+                                <option value="">Tất cả vùng miền</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label for="filterOccasion" class="block text-xs font-semibold mb-1.5">Dịp thưởng thức</label>
+                            <select id="filterOccasion" class="w-full px-3.5 py-2.5 rounded-xl border border-crimson/20 bg-white text-sm focus:outline-none focus:border-crimson focus:ring-2 focus:ring-crimson/15">
+                                <option value="">Mọi dịp lễ</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label for="filterPriceMax" class="block text-xs font-semibold mb-1.5">Ngân sách tối đa</label>
+                            <select id="filterPriceMax" class="w-full px-3.5 py-2.5 rounded-xl border border-crimson/20 bg-white text-sm focus:outline-none focus:border-crimson focus:ring-2 focus:ring-crimson/15">
+                                <option value="0">Không giới hạn</option>
+                                <option value="80000">Dưới 80.000đ</option>
+                                <option value="120000">Dưới 120.000đ</option>
+                                <option value="200000">Dưới 200.000đ</option>
+                                <option value="600000">Dưới 600.000đ</option>
+                            </select>
+                        </div>
+
+                        <button type="submit" class="w-full py-3 rounded-full bg-gradient-to-r from-crimson to-crimson-dark text-white text-sm font-semibold hover:shadow-lg transition btn-shimmer">
+                            <i class="fa-solid fa-filter mr-1.5"></i>Áp dụng bộ lọc
+                        </button>
+                    </form>
+                </aside>
+
+                <!-- Lưới Sản Phẩm -->
+                <div class="lg:col-span-9">
+                    <div class="bg-cream-card border border-crimson/15 rounded-2xl p-4 mb-6 flex flex-wrap items-center justify-between gap-3 shadow-sm">
+                        <div class="text-sm text-ink-muted" id="catalogCountText">Đang tải danh sách bánh...</div>
+                        <div class="flex items-center gap-2">
+                            <label for="sortSelect" class="text-xs text-ink-muted whitespace-nowrap">Sắp xếp:</label>
+                            <select id="sortSelect" class="px-3 py-1.5 rounded-xl border border-crimson/20 bg-white text-xs font-medium focus:outline-none focus:border-crimson">
+                                <option value="featured">Nổi bật nhất</option>
+                                <option value="price_asc">Giá thấp đến cao</option>
+                                <option value="price_desc">Giá cao đến thấp</option>
+                                <option value="rating">Đánh giá cao nhất</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-6" id="productsGrid"></div>
+                    <nav aria-label="Phân trang" class="mt-10" id="paginationMount"></nav>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<div id="site-footer-mount"></div>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/app.js"></script>
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+    const state = {
+        q: HVX.getQueryParam('q'),
+        category: HVX.getQueryParam('category'),
+        region: HVX.getQueryParam('region'),
+        occasion: HVX.getQueryParam('occasion'),
+        priceMax: parseInt(HVX.getQueryParam('price_max'), 10) || 0,
+        sort: HVX.getQueryParam('sort') || 'featured',
+        page: 1
+    };
+
+    const qInput = document.getElementById('filterQ');
+    const catSelect = document.getElementById('filterCategory');
+    const regionSelect = document.getElementById('filterRegion');
+    const occSelect = document.getElementById('filterOccasion');
+    const priceSelect = document.getElementById('filterPriceMax');
+    const sortSelect = document.getElementById('sortSelect');
+
+    Object.entries(HVX.DATA.categories).forEach(([k, label]) => {
+        catSelect.innerHTML += `<option value="${k}">${HVX.escapeHtml(label)}</option>`;
+    });
+    Object.entries(HVX.DATA.regions).forEach(([k, label]) => {
+        regionSelect.innerHTML += `<option value="${k}">${HVX.escapeHtml(label)}</option>`;
+    });
+    [...new Set(HVX.DATA.products.flatMap(p => p.occasion || []))].forEach(o => {
+        occSelect.innerHTML += `<option value="${HVX.escapeHtml(o)}">${HVX.escapeHtml(o)}</option>`;
+    });
+
+    qInput.value = state.q;
+    catSelect.value = state.category;
+    regionSelect.value = state.region;
+    occSelect.value = state.occasion;
+    priceSelect.value = String(state.priceMax);
+    sortSelect.value = state.sort;
+
+    function renderCatalog() {
+        const heading = document.getElementById('catalogHeading');
+        if (state.category && HVX.DATA.categories[state.category]) heading.textContent = HVX.DATA.categories[state.category];
+        else if (state.region && HVX.DATA.regions[state.region]) heading.textContent = 'Đặc Sản Bánh ' + HVX.DATA.regions[state.region];
+        else heading.textContent = 'Kho Tàng Bánh Truyền Thống';
+
+        let list = HVX.DATA.products.filter(p => {
+            if (state.q && !(p.name + ' ' + p.short_desc + ' ' + p.description).toLowerCase().includes(state.q.toLowerCase())) return false;
+            if (state.category && p.category !== state.category) return false;
+            if (state.region && p.region !== state.region) return false;
+            if (state.occasion && !(p.occasion || []).includes(state.occasion)) return false;
+            if (state.priceMax > 0 && p.price > state.priceMax) return false;
+            return true;
+        });
+
+        list.sort((a, b) => {
+            if (state.sort === 'price_asc') return a.price - b.price;
+            if (state.sort === 'price_desc') return b.price - a.price;
+            if (state.sort === 'rating') return b.rating - a.rating;
+            return (b.featured ? 1 : 0) - (a.featured ? 1 : 0);
+        });
+
+        const perPage = 6;
+        const totalPages = Math.max(1, Math.ceil(list.length / perPage));
+        state.page = Math.min(state.page, totalPages);
+        const slice = list.slice((state.page - 1) * perPage, state.page * perPage);
+
+        document.getElementById('catalogCountText').innerHTML =
+            `Hiển thị <strong class="text-ink">${slice.length}</strong> / <strong class="text-crimson">${list.length}</strong> thức bánh phù hợp` +
+            (state.q ? ` cho từ khóa <strong>"${HVX.escapeHtml(state.q)}"</strong>` : '');
+
+        const grid = document.getElementById('productsGrid');
+        if (slice.length === 0) {
+            grid.innerHTML = `
+                <div class="col-span-full bg-cream-card border border-crimson/15 rounded-3xl p-12 text-center">
+                    <i class="fa-solid fa-magnifying-glass text-4xl text-gold"></i>
+                    <h4 class="font-serif text-3xl font-bold text-crimson mt-4 mb-2">Chưa tìm thấy thức bánh phù hợp</h4>
+                    <p class="text-sm text-ink-muted mb-6">Thử thay đổi bộ lọc vùng miền, khoảng giá hoặc từ khóa khác nhé.</p>
+                    <button type="button" id="btnEmptyReset" class="px-6 py-2.5 rounded-full bg-crimson text-white text-sm font-semibold">Xem tất cả bánh</button>
+                </div>
+            `;
+            document.getElementById('btnEmptyReset')?.addEventListener('click', resetAll);
+        } else {
+            grid.innerHTML = slice.map(p => HVX.renderProductCard(p)).join('');
+        }
+
+        const pagMount = document.getElementById('paginationMount');
+        if (totalPages <= 1) {
+            pagMount.innerHTML = '';
+        } else {
+            let btns = '';
+            for (let i = 1; i <= totalPages; i++) {
+                btns += `<button type="button" data-page="${i}" class="js-page-btn w-10 h-10 rounded-full text-sm font-semibold border transition ${i === state.page ? 'bg-crimson border-crimson text-white shadow' : 'bg-cream-card border-crimson/20 text-crimson hover:bg-crimson-soft'}">${i}</button>`;
+            }
+            pagMount.innerHTML = `<div class="flex justify-center gap-2">${btns}</div>`;
+        }
+    }
+
+    function resetAll() {
+        state.q = ''; state.category = ''; state.region = ''; state.occasion = ''; state.priceMax = 0; state.sort = 'featured'; state.page = 1;
+        qInput.value = ''; catSelect.value = ''; regionSelect.value = ''; occSelect.value = ''; priceSelect.value = '0'; sortSelect.value = 'featured';
+        renderCatalog();
+    }
+
+    document.getElementById('filterForm').addEventListener('submit', (e) => {
+        e.preventDefault();
+        state.q = qInput.value.trim();
+        state.category = catSelect.value;
+        state.region = regionSelect.value;
+        state.occasion = occSelect.value;
+        state.priceMax = parseInt(priceSelect.value, 10) || 0;
+        state.page = 1;
+        renderCatalog();
+    });
+
+    sortSelect.addEventListener('change', () => { state.sort = sortSelect.value; state.page = 1; renderCatalog(); });
+    document.getElementById('btnResetFilters').addEventListener('click', resetAll);
+    document.getElementById('paginationMount').addEventListener('click', (e) => {
+        const b = e.target.closest('.js-page-btn');
+        if (!b) return;
+        state.page = parseInt(b.dataset.page, 10);
+        renderCatalog();
+        window.scrollTo({ top: 180, behavior: 'smooth' });
+    });
+
+    renderCatalog();
+});
+</script>
+</body>
+</html>

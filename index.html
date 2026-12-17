@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hương Vị Xưa — Tiệm Bánh Truyền Thống Thủ Công Từ 1986</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Dancing+Script:wght@500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="assets/js/tailwind-config.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="bg-cream text-ink font-sans antialiased overflow-x-hidden">
+<div id="site-header-mount"></div>
+
+<main>
+    <!-- CINEMATIC HERO + FLOATING SPOTLIGHT CARD -->
+    <section class="relative min-h-[660px] flex items-center overflow-hidden bg-[#1B0E0A]">
+        <div class="absolute -inset-5 bg-cover bg-center animate-ken-burns" style="background-image:url('assets/images/hero-banner.jpg');"></div>
+        <div class="absolute inset-0 bg-gradient-to-r from-[#180B08]/95 via-[#380F0C]/80 to-[#180B08]/45"></div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-4 py-16 w-full">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+                <div class="lg:col-span-7">
+                    <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-gold/20 border border-gold-bright/50 text-gold-bright text-xs font-semibold uppercase tracking-[0.14em] backdrop-blur-sm mb-5">
+                        <i class="fa-solid fa-award"></i> Di Sản Thủ Công Việt Nam · Từ 1986
+                    </span>
+                    <h1 class="font-serif text-5xl sm:text-6xl lg:text-7xl font-bold leading-[1.04] text-[#FFFBF4] drop-shadow mb-5">
+                        Gìn Giữ Hồn Quê<br>
+                        Trong Từng <span class="text-gold-gradient italic">Nếp Bánh Xưa</span>
+                    </h1>
+                    <p class="text-base sm:text-lg text-white/70 max-w-xl leading-relaxed mb-8">
+                        Từ nồi bánh chưng bếp củi 12 tiếng, bánh nướng mật đường ủ năm đến cốm non Làng Vòng và bánh Pía Sóc Trăng — mỗi thức bánh là một tuyệt tác thủ công trao gửi tình thân.
+                    </p>
+                    <div class="flex flex-wrap gap-3 mb-10">
+                        <a href="products.html" class="px-7 py-3.5 rounded-full bg-gradient-to-r from-gold-bright to-gold text-ink font-semibold text-sm hover:shadow-gold hover:-translate-y-0.5 transition btn-shimmer">
+                            Khám phá tiệm bánh <i class="fa-solid fa-arrow-right ml-1.5"></i>
+                        </a>
+                        <a href="gift-box.html" class="px-7 py-3.5 rounded-full border border-white/60 text-white font-medium text-sm hover:bg-white hover:text-ink transition">
+                            <i class="fa-solid fa-gift mr-2 text-gold-bright"></i>Tự chọn hộp quà biếu
+                        </a>
+                    </div>
+
+                    <div class="flex flex-wrap gap-8 pt-6 border-t border-gold-bright/25">
+                        <div>
+                            <div class="font-serif text-4xl font-bold text-gold-bright leading-none">40+</div>
+                            <div class="text-xs text-white/60 mt-1">Năm giữ lửa nghề</div>
+                        </div>
+                        <div>
+                            <div class="font-serif text-4xl font-bold text-gold-bright leading-none">100%</div>
+                            <div class="text-xs text-white/60 mt-1">Không chất bảo quản</div>
+                        </div>
+                        <div>
+                            <div class="font-serif text-4xl font-bold text-gold-bright leading-none">3 Miền</div>
+                            <div class="text-xs text-white/60 mt-1">Tinh hoa Bắc · Trung · Nam</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card Nổi Bật Kính Mờ -->
+                <div class="lg:col-span-5">
+                    <div class="relative max-w-md mx-auto rounded-[26px] bg-[#FFFAF0]/10 backdrop-blur-xl border border-gold-bright/35 p-5 text-white shadow-2xl animate-float">
+                        <div class="absolute -top-4 -right-3 w-[74px] h-[74px] rounded-full bg-gradient-to-br from-gold-bright to-gold text-ink flex flex-col items-center justify-center text-[10px] font-bold uppercase leading-tight text-center shadow-lg border-2 border-dashed border-crimson-dark/45 rotate-12">
+                            <span>Ra lò</span>
+                            <span class="text-sm">Mới</span>
+                            <span>Hôm nay</span>
+                        </div>
+
+                        <img src="assets/images/banh-trung-thu.jpg" alt="Bánh Nướng Hạt Sen Trứng Muối" id="spotImg" class="w-full aspect-[4/3] object-cover rounded-2xl border border-gold-bright/25 mb-3.5">
+
+                        <div class="flex justify-between items-center text-xs mb-1">
+                            <span class="text-gold-bright font-semibold" id="spotTag">Di sản 1986 · Bắc Bộ</span>
+                            <span class="text-amber-400 font-semibold"><i class="fa-solid fa-star mr-1"></i><span id="spotRating">4.9</span></span>
+                        </div>
+                        <h3 class="font-serif text-2xl font-bold text-white mb-1" id="spotTitle">Bánh Nướng Hạt Sen Trứng Muối</h3>
+                        <p class="text-xs text-white/65 line-clamp-2 mb-4" id="spotDesc">Nước đường ủ 12 tháng mềm ẩm, nhân hạt sen Huế sên tay mịn mượt cùng trứng muối bùi béo.</p>
+
+                        <div class="flex items-center justify-between gap-2 pt-3 border-t border-white/15">
+                            <div>
+                                <div class="text-xl font-bold text-gold-bright leading-none" id="spotPrice">85.000đ</div>
+                                <div class="text-[11px] text-white/60 mt-0.5" id="spotWeight">180g / chiếc</div>
+                            </div>
+                            <div class="flex gap-2">
+                                <button type="button" id="spotQuickView" class="px-3.5 py-2 rounded-full border border-white/50 text-white text-xs font-medium hover:bg-white hover:text-ink transition">Xem nhanh</button>
+                                <button type="button" id="spotAddBtn" class="px-3.5 py-2 rounded-full bg-gradient-to-r from-gold-bright to-gold text-ink text-xs font-bold hover:shadow-gold transition"><i class="fa-solid fa-bag-shopping mr-1"></i>Đặt ngay</button>
+                            </div>
+                        </div>
+
+                        <div class="flex justify-center gap-2 mt-4" id="spotDots"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- DẢI CHỮ CHẠY DI SẢN -->
+    <div class="marquee-wrap bg-gradient-to-r from-crimson-dark via-crimson to-crimson-dark border-y border-gold-bright/30 text-gold-pale py-3 overflow-hidden whitespace-nowrap" aria-hidden="true">
+        <div class="inline-flex items-center gap-10 animate-marquee text-xs font-medium tracking-[0.16em] uppercase">
+            <span class="inline-flex items-center gap-2.5"><i class="fa-solid fa-fan text-gold-bright"></i>Bánh Chưng Bếp Củi 12 Tiếng</span>
+            <span class="inline-flex items-center gap-2.5"><i class="fa-solid fa-sun text-gold-bright"></i>Bánh Nướng Mật Đường Ủ 12 Tháng</span>
+            <span class="inline-flex items-center gap-2.5"><i class="fa-solid fa-leaf text-gold-bright"></i>Cốm Non Làng Vòng Hàng Than</span>
+            <span class="inline-flex items-center gap-2.5"><i class="fa-solid fa-star text-gold-bright"></i>Bánh Pía Sầu Riêng Sóc Trăng</span>
+            <span class="inline-flex items-center gap-2.5"><i class="fa-solid fa-mug-hot text-gold-bright"></i>Bánh Đậu Xanh Hải Dương</span>
+            <span class="inline-flex items-center gap-2.5"><i class="fa-solid fa-gift text-gold-bright"></i>Hộp Quà Sơn Mài & Thiệp Thư Pháp</span>
+            <span class="inline-flex items-center gap-2.5"><i class="fa-solid fa-fan text-gold-bright"></i>Bánh Chưng Bếp Củi 12 Tiếng</span>
+            <span class="inline-flex items-center gap-2.5"><i class="fa-solid fa-sun text-gold-bright"></i>Bánh Nướng Mật Đường Ủ 12 Tháng</span>
+            <span class="inline-flex items-center gap-2.5"><i class="fa-solid fa-leaf text-gold-bright"></i>Cốm Non Làng Vòng Hàng Than</span>
+            <span class="inline-flex items-center gap-2.5"><i class="fa-solid fa-star text-gold-bright"></i>Bánh Pía Sầu Riêng Sóc Trăng</span>
+            <span class="inline-flex items-center gap-2.5"><i class="fa-solid fa-mug-hot text-gold-bright"></i>Bánh Đậu Xanh Hải Dương</span>
+            <span class="inline-flex items-center gap-2.5"><i class="fa-solid fa-gift text-gold-bright"></i>Hộp Quà Sơn Mài & Thiệp Thư Pháp</span>
+        </div>
+    </div>
+
+    <!-- 4 GIÁ TRỊ THỦ CÔNG -->
+    <section class="py-16">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="reveal bg-cream-card border border-crimson/15 rounded-2xl p-6 hover:-translate-y-1.5 hover:shadow-heritage-hover hover:border-gold/50 transition-all duration-300">
+                    <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-crimson-soft to-gold-pale border border-gold/30 text-crimson text-xl flex items-center justify-center mb-4"><i class="fa-solid fa-seedling"></i></div>
+                    <h5 class="font-serif text-2xl font-bold mb-2">Thổ Sản Chọn Lọc</h5>
+                    <p class="text-xs text-ink-muted leading-relaxed">Nếp cái hoa vàng Điện Biên, sen hồ Tịnh Tâm, cốm Mễ Trì, sầu riêng Ri6 chín cây — nguồn gốc minh bạch.</p>
+                </div>
+                <div class="reveal bg-cream-card border border-crimson/15 rounded-2xl p-6 hover:-translate-y-1.5 hover:shadow-heritage-hover hover:border-gold/50 transition-all duration-300">
+                    <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-crimson-soft to-gold-pale border border-gold/30 text-crimson text-xl flex items-center justify-center mb-4"><i class="fa-solid fa-hands-holding-circle"></i></div>
+                    <h5 class="font-serif text-2xl font-bold mb-2">Chế Tác Nghệ Nhân</h5>
+                    <p class="text-xs text-ink-muted leading-relaxed">Gói tay không khuôn, sên nhân chảo đồng, đóng khuôn gỗ thị khắc tay giữ nguyên thần thái bánh xưa.</p>
+                </div>
+                <div class="reveal bg-cream-card border border-crimson/15 rounded-2xl p-6 hover:-translate-y-1.5 hover:shadow-heritage-hover hover:border-gold/50 transition-all duration-300">
+                    <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-crimson-soft to-gold-pale border border-gold/30 text-crimson text-xl flex items-center justify-center mb-4"><i class="fa-solid fa-mug-hot"></i></div>
+                    <h5 class="font-serif text-2xl font-bold mb-2">Ghép Trà Chuẩn Vị</h5>
+                    <p class="text-xs text-ink-muted leading-relaxed">Mỗi thức bánh đi kèm hướng dẫn ghép cùng danh trà Việt, đánh thức trọn vẹn tầng hương vị tinh tế.</p>
+                </div>
+                <div class="reveal bg-cream-card border border-crimson/15 rounded-2xl p-6 hover:-translate-y-1.5 hover:shadow-heritage-hover hover:border-gold/50 transition-all duration-300">
+                    <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-crimson-soft to-gold-pale border border-gold/30 text-crimson text-xl flex items-center justify-center mb-4"><i class="fa-solid fa-gift"></i></div>
+                    <h5 class="font-serif text-2xl font-bold mb-2">Quà Biếu Sơn Mài</h5>
+                    <p class="text-xs text-ink-muted leading-relaxed">Hộp sơn mài & mây tre đan Phú Vinh kèm thiệp thư pháp cá nhân hóa — trang trọng cho mọi dịp lễ.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BỘ SƯU TẬP BÁNH + TAB LỌC NHANH -->
+    <section class="py-16 heritage-pattern-bg">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-10 reveal">
+                <span class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-[0.18em] text-crimson mb-2">
+                    <i class="fa-solid fa-sparkles text-gold"></i>Tinh Hoa Tuyển Chọn
+                </span>
+                <h2 class="font-serif text-4xl md:text-5xl font-bold text-crimson">Thức Bánh Cổ Truyền Nổi Bật</h2>
+                <div class="flex items-center justify-center gap-3 my-4 max-w-xs mx-auto">
+                    <span class="h-px flex-1 bg-gradient-to-r from-transparent via-gold to-transparent"></span>
+                    <i class="fa-solid fa-fan text-gold text-sm"></i>
+                    <span class="h-px flex-1 bg-gradient-to-r from-transparent via-gold to-transparent"></span>
+                </div>
+                <p class="text-sm text-ink-muted max-w-xl mx-auto mb-7">
+                    Chọn danh mục bên dưới để khám phá nhanh từng dòng bánh — bấm biểu tượng mắt để <strong>Xem nhanh</strong> hoặc trái tim để <strong>Lưu yêu thích</strong>.
+                </p>
+
+                <div class="flex flex-wrap justify-center gap-2" id="homeCatTabs">
+                    <button type="button" data-cat="featured" class="js-cat-pill px-5 py-2 rounded-full text-sm font-medium bg-gradient-to-r from-crimson to-crimson-dark text-white shadow-md transition">Nổi bật nhất</button>
+                    <button type="button" data-cat="banh-tet-co-truyen" class="js-cat-pill px-5 py-2 rounded-full text-sm font-medium bg-cream-card border border-crimson/15 text-ink hover:border-crimson hover:text-crimson transition">Bánh Tết</button>
+                    <button type="button" data-cat="banh-trung-thu" class="js-cat-pill px-5 py-2 rounded-full text-sm font-medium bg-cream-card border border-crimson/15 text-ink hover:border-crimson hover:text-crimson transition">Trung Thu</button>
+                    <button type="button" data-cat="banh-cuoi-hoi" class="js-cat-pill px-5 py-2 rounded-full text-sm font-medium bg-cream-card border border-crimson/15 text-ink hover:border-crimson hover:text-crimson transition">Cưới Hỏi</button>
+                    <button type="button" data-cat="banh-thuong-tra" class="js-cat-pill px-5 py-2 rounded-full text-sm font-medium bg-cream-card border border-crimson/15 text-ink hover:border-crimson hover:text-crimson transition">Thưởng Trà</button>
+                    <button type="button" data-cat="hop-qua-bieu" class="js-cat-pill px-5 py-2 rounded-full text-sm font-medium bg-cream-card border border-crimson/15 text-ink hover:border-crimson hover:text-crimson transition">Hộp Quà Biếu</button>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6" id="featuredProductsGrid"></div>
+
+            <div class="text-center mt-12 reveal">
+                <a href="products.html" class="inline-flex items-center px-8 py-3.5 rounded-full border-2 border-crimson text-crimson font-semibold text-sm hover:bg-crimson hover:text-white transition">
+                    Xem toàn bộ 12 thức bánh <i class="fa-solid fa-arrow-right ml-2"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- GỢI Ý GHÉP TRÀ & BÁNH THEO DỊP -->
+    <section class="py-16">
+        <div class="max-w-7xl mx-auto px-4 reveal">
+            <div class="relative overflow-hidden rounded-[28px] bg-gradient-to-br from-[#163026] via-lotus to-[#162B22] border border-gold-bright/30 p-6 md:p-12 text-cream shadow-2xl heritage-dark-pattern">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center relative z-10">
+                    <div class="lg:col-span-5">
+                        <span class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-[0.18em] text-gold-bright mb-2">
+                            <i class="fa-solid fa-mug-hot"></i>Nghệ Thuật Trà Đạo Việt
+                        </span>
+                        <h2 class="font-serif text-4xl font-bold text-white mb-2">Gợi Ý Ghép Trà & Bánh Chuẩn Vị</h2>
+                        <p class="text-xs text-white/65 mb-6">Chọn khoảnh khắc bạn muốn tận hưởng — Hương Vị Xưa sẽ gợi ý ngay cặp đôi bánh & trà hòa quyện nhất:</p>
+
+                        <div class="space-y-2.5" id="sommelierMoods">
+                            <button type="button" data-mood="tea" class="js-mood-btn w-full text-left px-4 py-3 rounded-2xl border transition bg-gradient-to-r from-gold-bright to-gold text-ink border-transparent shadow-gold">
+                                <div class="font-semibold text-sm"><i class="fa-solid fa-sun mr-2"></i>Thưởng trà chiều an yên</div>
+                                <div class="text-xs opacity-75">Nhẹ nhàng, tan mịn cùng chén trà xanh thanh khiết</div>
+                            </button>
+                            <button type="button" data-mood="vip" class="js-mood-btn w-full text-left px-4 py-3 rounded-2xl border border-gold-bright/30 bg-white/5 text-cream hover:bg-gold-bright/15 transition">
+                                <div class="font-semibold text-sm"><i class="fa-regular fa-gem mr-2"></i>Biếu tặng đối tác & người quý</div>
+                                <div class="text-xs text-white/60">Hộp sơn mài sang trọng kèm Trà Sen Tây Hồ</div>
+                            </button>
+                            <button type="button" data-mood="family" class="js-mood-btn w-full text-left px-4 py-3 rounded-2xl border border-gold-bright/30 bg-white/5 text-cream hover:bg-gold-bright/15 transition">
+                                <div class="font-semibold text-sm"><i class="fa-solid fa-house-chimney-window mr-2"></i>Quây quần đoàn viên gia đình</div>
+                                <div class="text-xs text-white/60">Đậm đà hương vị Tết & mùa trăng rằm sum vầy</div>
+                            </button>
+                            <button type="button" data-mood="wedding" class="js-mood-btn w-full text-left px-4 py-3 rounded-2xl border border-gold-bright/30 bg-white/5 text-cream hover:bg-gold-bright/15 transition">
+                                <div class="font-semibold text-sm"><i class="fa-solid fa-heart mr-2"></i>Lễ cưới hỏi & ngày chung đôi</div>
+                                <div class="text-xs text-white/60">Cặp đôi bánh cốm xanh & phu thê son sắt</div>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="lg:col-span-7">
+                        <div id="sommelierResult" class="rounded-3xl bg-[#FFFBF4]/10 backdrop-blur-md border border-gold-bright/35 p-6 transition-opacity duration-300"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- HÀNH TRÌNH BÁNH VIỆT 3 MIỀN -->
+    <section class="py-12">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8 reveal">
+                <div>
+                    <span class="text-xs font-bold uppercase tracking-[0.18em] text-crimson">Bản Đồ Ẩm Thực</span>
+                    <h2 class="font-serif text-4xl md:text-5xl font-bold text-crimson mt-1">Hành Trình Bánh Việt 3 Miền</h2>
+                </div>
+                <p class="text-sm text-ink-muted max-w-md">Mỗi vùng đất gửi gắm thổ nhưỡng và nếp sống vào thức bánh riêng. Chọn một miền để bắt đầu hành trình vị giác.</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+                <a href="products.html?region=bac" class="reveal group relative rounded-3xl overflow-hidden min-h-[340px] flex items-end border border-gold/30 shadow-heritage">
+                    <img src="assets/images/banh-com.jpg" alt="Bánh Bắc Bộ" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-gradient-to-t from-[#1C0B08]/95 via-[#1C0B08]/35 to-transparent"></div>
+                    <div class="relative z-10 p-6 transition-transform duration-300 group-hover:-translate-y-1">
+                        <span class="inline-block px-3 py-1 rounded-full bg-gold-bright text-ink text-xs font-bold mb-2">Thanh tao · Tinh tế</span>
+                        <h3 class="font-serif text-3xl font-bold text-white mb-1">Hương Vị Bắc Bộ</h3>
+                        <p class="text-xs text-white/70 mb-3">Bánh Chưng, Bánh Cốm Làng Vòng, Bánh Đậu Xanh Hải Dương, Bánh Phu Thê Đình Bảng.</p>
+                        <span class="text-xs font-semibold text-gold-bright">Khám phá ngay <i class="fa-solid fa-arrow-right ml-1"></i></span>
+                    </div>
+                </a>
+                <a href="products.html?region=trung" class="reveal group relative rounded-3xl overflow-hidden min-h-[340px] flex items-end border border-gold/30 shadow-heritage">
+                    <img src="assets/images/banh-dau-xanh.jpg" alt="Bánh Trung Bộ" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-gradient-to-t from-[#1C0B08]/95 via-[#1C0B08]/35 to-transparent"></div>
+                    <div class="relative z-10 p-6 transition-transform duration-300 group-hover:-translate-y-1">
+                        <span class="inline-block px-3 py-1 rounded-full bg-gold-bright text-ink text-xs font-bold mb-2">Cung đình · Đằm thắm</span>
+                        <h3 class="font-serif text-3xl font-bold text-white mb-1">Tinh Hoa Trung Bộ</h3>
+                        <p class="text-xs text-white/70 mb-3">Bánh In Hạt Sen Cố Đô Huế, Bánh Ít Lá Gai Bình Định cùng hộp tre đan thủ công.</p>
+                        <span class="text-xs font-semibold text-gold-bright">Khám phá ngay <i class="fa-solid fa-arrow-right ml-1"></i></span>
+                    </div>
+                </a>
+                <a href="products.html?region=nam" class="reveal group relative rounded-3xl overflow-hidden min-h-[340px] flex items-end border border-gold/30 shadow-heritage">
+                    <img src="assets/images/banh-tet.jpg" alt="Bánh Nam Bộ" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-gradient-to-t from-[#1C0B08]/95 via-[#1C0B08]/35 to-transparent"></div>
+                    <div class="relative z-10 p-6 transition-transform duration-300 group-hover:-translate-y-1">
+                        <span class="inline-block px-3 py-1 rounded-full bg-gold-bright text-ink text-xs font-bold mb-2">Phóng khoáng · Đậm đà</span>
+                        <h3 class="font-serif text-3xl font-bold text-white mb-1">Đặc Sản Nam Bộ</h3>
+                        <p class="text-xs text-white/70 mb-3">Bánh Tét Lá Cẩm Cần Thơ béo cốt dừa, Bánh Pía Sầu Riêng trứng muối Sóc Trăng.</p>
+                        <span class="text-xs font-semibold text-gold-bright">Khám phá ngay <i class="fa-solid fa-arrow-right ml-1"></i></span>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- BANNER HỘP QUÀ TỰ CHỌN -->
+    <section class="py-10">
+        <div class="max-w-7xl mx-auto px-4 reveal">
+            <div class="rounded-[28px] bg-gradient-to-br from-[#470C0C] via-crimson to-[#31120C] border border-gold-bright/30 p-7 md:p-12 text-white shadow-2xl">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                    <div class="lg:col-span-7">
+                        <span class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-[0.18em] text-gold-bright mb-2">
+                            <i class="fa-solid fa-wand-magic-sparkles"></i>Xưởng Quà Cá Nhân Hóa
+                        </span>
+                        <h2 class="font-serif text-4xl md:text-5xl font-bold mb-4">Tự Tay Thiết Kế Hộp Quà Biếu Di Sản</h2>
+                        <p class="text-sm text-white/75 leading-relaxed mb-5">Lựa chọn vỏ hộp Sơn Mài Đỏ Son hay Mây Tre Đan Phú Vinh, tự do ghép 4 hoặc 6 vị bánh bạn yêu thích, thêm hũ Trà Sen Tây Hồ và soạn <strong class="text-gold-bright">lời chúc trên thiệp thư pháp</strong> xem trước trực tiếp!</p>
+                        <div class="flex flex-wrap gap-4 text-xs text-white/85 mb-7">
+                            <span><i class="fa-solid fa-circle-check text-gold-bright mr-1"></i>Tùy chọn 4 hoặc 6 ngăn bánh</span>
+                            <span><i class="fa-solid fa-circle-check text-gold-bright mr-1"></i>Xem trước thiệp thư pháp</span>
+                            <span><i class="fa-solid fa-circle-check text-gold-bright mr-1"></i>Ưu đãi mã QUABIEU50K</span>
+                        </div>
+                        <a href="gift-box.html" class="inline-flex items-center px-7 py-3.5 rounded-full bg-gradient-to-r from-gold-bright to-gold text-ink font-semibold text-sm hover:shadow-gold transition btn-shimmer">
+                            <i class="fa-solid fa-gift mr-2"></i>Bắt đầu thiết kế hộp quà
+                        </a>
+                    </div>
+                    <div class="lg:col-span-5">
+                        <img src="assets/images/hop-qua.jpg" alt="Hộp quà bánh truyền thống sơn mài" class="w-full rounded-2xl shadow-xl border border-gold-bright/30">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CÂU CHUYỆN NGHỆ NHÂN -->
+    <section class="py-16">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div class="relative reveal">
+                    <img src="assets/images/nghe-nhan.jpg" alt="Nghệ nhân làm bánh truyền thống" class="w-full rounded-3xl shadow-xl">
+                    <div class="bg-cream-card border border-gold/40 rounded-2xl p-4 shadow-xl sm:absolute sm:bottom-5 sm:left-5 sm:max-w-xs mt-4 sm:mt-0">
+                        <div class="font-calligraphy text-2xl text-crimson leading-snug">“Làm bánh bằng cả tấm lòng, khách sẽ nhớ mãi hương vị quê nhà.”</div>
+                        <div class="text-xs text-ink-muted mt-1">— Nghệ nhân Nguyễn Văn Minh, sáng lập 1986</div>
+                    </div>
+                </div>
+                <div class="reveal">
+                    <span class="text-xs font-bold uppercase tracking-[0.18em] text-crimson">Bếp Bánh Gia Truyền</span>
+                    <h2 class="font-serif text-4xl md:text-5xl font-bold text-crimson mt-1 mb-4">40 Năm Giữ Lửa Cho Nếp Bánh Việt</h2>
+                    <p class="text-sm text-ink-muted leading-relaxed mb-3">Khởi đầu từ gian bếp nhỏ trên phố Hàng Điếu năm 1986, Hương Vị Xưa chọn đi con đường chậm rãi: không chạy theo sản xuất công nghiệp, không dùng chất bảo quản hay hương liệu tổng hợp.</p>
+                    <p class="text-sm text-ink-muted leading-relaxed mb-6">Mỗi mẻ nước đường bánh nướng được ủ đủ 365 ngày; mỗi chiếc bánh chưng vẫn gói tay bằng lá dong rừng và đỏ lửa suốt 12 giờ. Chính sự kiên nhẫn ấy tạo nên hương vị mộc mạc mà không dây chuyền nào sao chép được.</p>
+                    <div class="grid grid-cols-2 gap-4 mb-7">
+                        <div class="p-4 rounded-2xl bg-cream-soft border border-crimson/10">
+                            <div class="font-serif text-3xl font-bold text-crimson">3 Thế Hệ</div>
+                            <div class="text-xs text-ink-muted">Nghệ nhân kế thừa trực tiếp</div>
+                        </div>
+                        <div class="p-4 rounded-2xl bg-cream-soft border border-crimson/10">
+                            <div class="font-serif text-3xl font-bold text-crimson">50.000+</div>
+                            <div class="text-xs text-ink-muted">Hộp quà trao tay mỗi năm</div>
+                        </div>
+                    </div>
+                    <a href="about.html" class="inline-flex items-center px-6 py-3 rounded-full border border-crimson text-crimson text-sm font-semibold hover:bg-crimson hover:text-white transition">
+                        Đọc trọn câu chuyện của chúng tôi <i class="fa-solid fa-arrow-right ml-2"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CẢM NHẬN THỰC KHÁCH -->
+    <section class="py-16 heritage-pattern-bg">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-10 reveal">
+                <span class="text-xs font-bold uppercase tracking-[0.18em] text-crimson">Lời Khen Từ Thực Khách</span>
+                <h2 class="font-serif text-4xl md:text-5xl font-bold text-crimson mt-1">Khách Hàng Nói Gì Về Hương Vị Xưa</h2>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6" id="homeTestimonialsGrid"></div>
+        </div>
+    </section>
+
+    <!-- CHUYỆN NGHỀ BÁNH -->
+    <section class="py-16">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-2 mb-8 reveal">
+                <div>
+                    <span class="text-xs font-bold uppercase tracking-[0.18em] text-crimson">Tạp Chí Ẩm Thực</span>
+                    <h2 class="font-serif text-4xl md:text-5xl font-bold text-crimson mt-1">Chuyện Nghề Bánh & Văn Hóa Trà</h2>
+                </div>
+                <a href="blog.html" class="text-sm font-semibold text-crimson hover:underline">Xem tất cả bài viết <i class="fa-solid fa-arrow-right ml-1"></i></a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6" id="homeBlogGrid"></div>
+        </div>
+    </section>
+</main>
+
+<div id="site-footer-mount"></div>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/app.js"></script>
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+    // 1. Hero Spotlight Switcher
+    const spotProducts = ['HVX-02', 'HVX-01', 'HVX-04']
+        .map(id => HVX.DATA.products.find(p => p.id === id)).filter(Boolean);
+    let spotIdx = 0;
+    const spotDots = document.getElementById('spotDots');
+
+    function renderSpotlight(idx) {
+        const p = spotProducts[idx];
+        if (!p) return;
+        spotIdx = idx;
+        document.getElementById('spotImg').src = p.image;
+        document.getElementById('spotImg').alt = p.name;
+        document.getElementById('spotTag').textContent = `${p.badge || 'Tuyển chọn'} · ${HVX.DATA.regions[p.region]}`;
+        document.getElementById('spotRating').textContent = Number(p.rating).toFixed(1);
+        document.getElementById('spotTitle').textContent = p.name;
+        document.getElementById('spotDesc').textContent = p.short_desc;
+        document.getElementById('spotPrice').textContent = HVX.formatVnd(p.price);
+        document.getElementById('spotWeight').textContent = p.weight;
+        document.getElementById('spotAddBtn').onclick = () => HVX.addToCart(p.id, 0, 1, true);
+        document.getElementById('spotQuickView').onclick = () => HVX.openQuickView(p.id);
+
+        spotDots.innerHTML = spotProducts.map((_, i) => `
+            <button type="button" data-spot="${i}" aria-label="Xem bánh ${i + 1}" class="h-2 rounded-full transition-all duration-300 ${i === idx ? 'w-7 bg-gold-bright' : 'w-2.5 bg-white/35 hover:bg-white/60'}"></button>
+        `).join('');
+    }
+    spotDots.addEventListener('click', (e) => {
+        const b = e.target.closest('[data-spot]');
+        if (b) renderSpotlight(parseInt(b.dataset.spot, 10));
+    });
+    renderSpotlight(0);
+    setInterval(() => renderSpotlight((spotIdx + 1) % spotProducts.length), 5500);
+
+    // 2. Tabs lọc nhanh trên trang chủ
+    const prodGrid = document.getElementById('featuredProductsGrid');
+    function renderHomeProducts(cat) {
+        const items = cat === 'featured'
+            ? HVX.DATA.products.filter(p => p.featured).slice(0, 6)
+            : HVX.DATA.products.filter(p => p.category === cat);
+        prodGrid.innerHTML = items.map(p => HVX.renderProductCard(p)).join('');
+    }
+    document.getElementById('homeCatTabs').addEventListener('click', (e) => {
+        const btn = e.target.closest('.js-cat-pill');
+        if (!btn) return;
+        document.querySelectorAll('.js-cat-pill').forEach(b => {
+            b.className = 'js-cat-pill px-5 py-2 rounded-full text-sm font-medium bg-cream-card border border-crimson/15 text-ink hover:border-crimson hover:text-crimson transition';
+        });
+        btn.className = 'js-cat-pill px-5 py-2 rounded-full text-sm font-medium bg-gradient-to-r from-crimson to-crimson-dark text-white shadow-md transition';
+        renderHomeProducts(btn.dataset.cat);
+    });
+    renderHomeProducts('featured');
+
+    // 3. Tea & Cake Pairing Sommelier
+    const pairings = {
+        tea: { productId: 'HVX-05', tea: 'Trà Tân Cương Thái Nguyên', temp: '80°C · Hãm 45 giây', headline: 'Một viên đậu xanh tan mịn, một ngụm trà xanh hậu ngọt', story: 'Vị bùi béo tinh khiết của bột đậu xanh Hải Dương gặp hương cốm non và vị chát dịu của trà Tân Cương tạo nên buổi trà chiều thư thái chuẩn Bắc Bộ.' },
+        vip: { productId: 'HVX-11', tea: 'Trà Sen Ướp Gạo Tây Hồ (Đã kèm)', temp: '85°C · Hãm 60 giây', headline: 'Tuyệt tác Sơn Mài Đỏ Son — Quà biếu xứng tầm tri ân', story: 'Hội tụ 4 vị bánh trứ danh 3 miền cùng hũ đồng Trà Sen Tây Hồ và thiệp giấy dó thư pháp, hoàn hảo để gửi tặng đối tác và bậc trưởng bối.' },
+        family: { productId: 'HVX-01', tea: 'Trà Shan Tuyết Cổ Thụ Hà Giang', temp: '90°C · Hãm 50 giây', headline: 'Hương lá dong bếp củi 12 tiếng ấm áp gian nhà đoàn viên', story: 'Nếp cái hoa vàng rền dẻo quyện nhân đậu xanh và ba chỉ tiêu Bắc, thưởng thức cùng chén trà cổ thụ ấm nồng giúp cả nhà thêm trọn vẹn.' },
+        wedding: { productId: 'HVX-06', tea: 'Trà Hoa Cúc Đường Phèn', temp: '85°C · Hãm 2 phút', headline: 'Bánh Phu Thê Đình Bảng — Lời chúc trăm năm son sắt', story: 'Lớp vỏ trong veo ánh vàng dành dành ôm trọn nhân đậu xanh hạt sen, buộc dây lạt đỏ hồng như ước hẹn thủy chung của đôi uyên ương.' }
+    };
+    const sommelierMount = document.getElementById('sommelierResult');
+    function renderSommelier(key) {
+        const pair = pairings[key];
+        const p = HVX.DATA.products.find(x => x.id === pair.productId);
+        if (!p) return;
+        sommelierMount.classList.add('opacity-30');
+        setTimeout(() => {
+            sommelierMount.innerHTML = `
+                <div class="grid grid-cols-1 md:grid-cols-12 gap-6 items-center">
+                    <div class="md:col-span-5">
+                        <img src="${HVX.escapeHtml(p.image)}" alt="${HVX.escapeHtml(p.name)}" class="w-full aspect-square object-cover rounded-2xl border border-gold-bright/35 shadow-lg">
+                    </div>
+                    <div class="md:col-span-7">
+                        <div class="flex flex-wrap gap-2 mb-3">
+                            <span class="px-3 py-1 rounded-full bg-gold-bright text-ink text-xs font-bold"><i class="fa-solid fa-mug-hot mr-1"></i>${HVX.escapeHtml(pair.tea)}</span>
+                            <span class="px-3 py-1 rounded-full bg-white/10 text-gold-bright text-xs"><i class="fa-solid fa-temperature-half mr-1"></i>${HVX.escapeHtml(pair.temp)}</span>
+                        </div>
+                        <h3 class="font-serif text-3xl font-bold text-white mb-2">${HVX.escapeHtml(p.name)}</h3>
+                        <p class="text-gold-bright italic text-xs mb-2">“${HVX.escapeHtml(pair.headline)}”</p>
+                        <p class="text-xs text-white/70 leading-relaxed mb-5">${HVX.escapeHtml(pair.story)}</p>
+                        <div class="flex flex-wrap items-center justify-between gap-3 pt-4 border-t border-white/15">
+                            <div>
+                                <div class="text-2xl font-bold text-gold-bright leading-none">${HVX.formatVnd(p.price)}</div>
+                                <div class="text-xs text-white/60 mt-0.5">${HVX.escapeHtml(p.weight)}</div>
+                            </div>
+                            <div class="flex gap-2">
+                                <a href="product-detail.html?slug=${encodeURIComponent(p.slug)}" class="px-4 py-2 rounded-full border border-white/50 text-white text-xs font-medium hover:bg-white hover:text-ink transition">Chi tiết</a>
+                                <button type="button" class="px-4 py-2 rounded-full bg-gradient-to-r from-gold-bright to-gold text-ink text-xs font-bold js-quick-add" data-id="${p.id}"><i class="fa-solid fa-bag-shopping mr-1"></i>Thêm giỏ</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            `;
+            sommelierMount.classList.remove('opacity-30');
+        }, 120);
+    }
+    document.getElementById('sommelierMoods').addEventListener('click', (e) => {
+        const btn = e.target.closest('.js-mood-btn');
+        if (!btn) return;
+        document.querySelectorAll('.js-mood-btn').forEach(b => {
+            b.className = 'js-mood-btn w-full text-left px-4 py-3 rounded-2xl border border-gold-bright/30 bg-white/5 text-cream hover:bg-gold-bright/15 transition';
+            b.querySelector('div:last-child').className = 'text-xs text-white/60';
+        });
+        btn.className = 'js-mood-btn w-full text-left px-4 py-3 rounded-2xl border transition bg-gradient-to-r from-gold-bright to-gold text-ink border-transparent shadow-gold';
+        btn.querySelector('div:last-child').className = 'text-xs opacity-75';
+        renderSommelier(btn.dataset.mood);
+    });
+    renderSommelier('tea');
+
+    // 4. Reviews & Blog
+    document.getElementById('homeTestimonialsGrid').innerHTML = HVX.getAllReviews().slice(0, 3).map(rev => `
+        <div class="reveal bg-cream-card border border-crimson/15 rounded-2xl p-6 flex flex-col shadow-sm">
+            <div class="mb-3">${HVX.renderStars(rev.rating)}</div>
+            <p class="text-sm text-ink-muted italic flex-1 mb-5">“${HVX.escapeHtml(rev.comment)}”</p>
+            <div class="flex items-center justify-between pt-3 border-t border-crimson/10">
+                <div>
+                    <div class="font-semibold text-sm text-ink">${HVX.escapeHtml(rev.name)}</div>
+                    <div class="text-xs text-emerald-700"><i class="fa-solid fa-circle-check mr-1"></i>Đã mua hàng</div>
+                </div>
+                <div class="text-xs text-ink-muted">${HVX.formatDateVi(rev.date)}</div>
+            </div>
+        </div>
+    `).join('');
+
+    document.getElementById('homeBlogGrid').innerHTML = HVX.DATA.blog.slice(0, 3).map(post => `
+        <article class="reveal group bg-cream-card border border-crimson/15 rounded-2xl overflow-hidden flex flex-col shadow-sm hover:shadow-heritage-hover transition">
+            <a href="blog-detail.html?slug=${encodeURIComponent(post.slug)}" class="block aspect-[16/10] overflow-hidden">
+                <img src="${HVX.escapeHtml(post.image)}" alt="${HVX.escapeHtml(post.title)}" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+            </a>
+            <div class="p-5 flex flex-col flex-1">
+                <div class="flex justify-between text-xs text-ink-muted mb-2">
+                    <span class="text-crimson font-semibold">${HVX.escapeHtml(post.category)}</span>
+                    <span>${HVX.escapeHtml(post.read_time)}</span>
+                </div>
+                <h3 class="font-serif text-2xl font-bold text-ink mb-2 leading-snug">
+                    <a href="blog-detail.html?slug=${encodeURIComponent(post.slug)}" class="hover:text-crimson transition">${HVX.escapeHtml(post.title)}</a>
+                </h3>
+                <p class="text-xs text-ink-muted flex-1 mb-4 leading-relaxed">${HVX.escapeHtml(post.excerpt)}</p>
+                <a href="blog-detail.html?slug=${encodeURIComponent(post.slug)}" class="text-xs font-semibold text-crimson hover:underline">Đọc tiếp <i class="fa-solid fa-arrow-right ml-1"></i></a>
+            </div>
+        </article>
+    `).join('');
+
+    HVX.initScrollReveal();
+});
+</script>
+</body>
+</html>

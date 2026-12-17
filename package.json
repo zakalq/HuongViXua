@@ -1,0 +1,10 @@
+{
+  "name": "huong-vi-xua",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "test": "node db/pricing.js"
+  },
+  "engines": { "node": ">=22.5" }
+}

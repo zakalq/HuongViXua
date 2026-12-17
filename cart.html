@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giỏ Bánh Của Bạn — Hương Vị Xưa</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Dancing+Script:wght@500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="assets/js/tailwind-config.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="bg-cream text-ink font-sans antialiased overflow-x-hidden">
+<div id="site-header-mount"></div>
+
+<main>
+    <section class="relative bg-gradient-to-r from-[#430C0C] via-[#7C1818] to-[#341A12] text-cream py-12 border-b-[3px] border-gold heritage-dark-pattern">
+        <div class="max-w-7xl mx-auto px-4">
+            <nav class="text-xs text-white/70 mb-2 flex items-center gap-2">
+                <a href="index.html" class="hover:text-gold-bright">Trang chủ</a><span>/</span>
+                <span class="text-gold-bright">Giỏ hàng</span>
+            </nav>
+            <h1 class="font-serif text-4xl md:text-5xl font-bold mb-1">Giỏ Bánh Của Bạn</h1>
+            <p class="text-sm text-white/70">Kiểm tra lại các thức bánh và áp dụng mã ưu đãi trước khi đặt hàng.</p>
+        </div>
+    </section>
+
+    <section class="py-12">
+        <div class="max-w-7xl mx-auto px-4" id="cartPageMount"></div>
+    </section>
+</main>
+
+<div id="site-footer-mount"></div>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/app.js"></script>
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+    const mount = document.getElementById('cartPageMount');
+
+    function renderCartPage() {
+        const s = HVX.getCartSummary();
+        if (s.items.length === 0) {
+            mount.innerHTML = `
+                <div class="bg-cream-card border border-crimson/15 rounded-3xl p-12 text-center max-w-xl mx-auto shadow-sm">
+                    <i class="fa-solid fa-bag-shopping text-6xl text-gold/60"></i>
+                    <h2 class="font-serif text-3xl font-bold text-crimson mt-4 mb-2">Giỏ bánh của bạn đang trống</h2>
+                    <p class="text-sm text-ink-muted mb-7">Hãy chọn cho mình vài chiếc bánh truyền thống mới ra lò hoặc tự tay ghép một hộp quà biếu nhé.</p>
+                    <div class="flex flex-wrap justify-center gap-3">
+                        <a href="products.html" class="px-6 py-3 rounded-full bg-crimson text-white text-sm font-semibold hover:bg-crimson-dark transition">Khám phá tiệm bánh</a>
+                        <a href="gift-box.html" class="px-6 py-3 rounded-full border border-crimson text-crimson text-sm font-semibold hover:bg-crimson hover:text-white transition">Tự chọn hộp quà</a>
+                    </div>
+                </div>
+            `;
+            return;
+        }
+
+        const vouchersHtml = Object.values(HVX.DATA.vouchers).map(v => `
+            <div class="flex justify-between items-center gap-2">
+                <div>
+                    <span class="px-2 py-0.5 rounded bg-crimson text-white text-[11px] font-bold">${HVX.escapeHtml(v.code)}</span>
+                    <div class="text-[11px] text-ink-muted mt-0.5">${HVX.escapeHtml(v.label)}</div>
+                </div>
+                <button type="button" data-code="${HVX.escapeHtml(v.code)}" class="js-apply-voucher-btn shrink-0 px-3 py-1 rounded-full border border-crimson text-crimson text-xs font-semibold hover:bg-crimson hover:text-white transition">Dùng</button>
+            </div>
+        `).join('');
+
+        mount.innerHTML = `
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+                <div class="lg:col-span-8">
+                    <div class="bg-cream-card border border-crimson/15 rounded-3xl p-6 shadow-sm">
+                        <div class="flex items-center justify-between pb-4 mb-5 border-b border-crimson/10">
+                            <h4 class="font-serif text-3xl font-bold text-crimson">Danh sách món bánh (${s.count})</h4>
+                            <button type="button" id="btnClearCart" class="text-xs text-ink-muted hover:text-crimson transition">
+                                <i class="fa-regular fa-trash-can mr-1"></i>Xóa tất cả
+                            </button>
+                        </div>
+
+                        <div class="space-y-5">
+                            ${s.items.map(item => `
+                                <div class="grid grid-cols-12 gap-4 items-center pb-5 border-b border-crimson/10">
+                                    <div class="col-span-3 sm:col-span-2">
+                                        <img src="${HVX.escapeHtml(item.image)}" alt="${HVX.escapeHtml(item.name)}" class="w-full aspect-square object-cover rounded-2xl">
+                                    </div>
+                                    <div class="col-span-9 sm:col-span-5">
+                                        ${item.is_custom
+                                            ? `<span class="inline-block px-2.5 py-0.5 rounded-full bg-gold-bright text-ink text-[11px] font-bold mb-1">Hộp quà tự thiết kế</span><h6 class="font-bold text-sm">${HVX.escapeHtml(item.name)}</h6>`
+                                            : `<h6 class="font-bold text-sm"><a href="product-detail.html?slug=${encodeURIComponent(item.slug)}" class="text-ink hover:text-crimson">${HVX.escapeHtml(item.name)}</a></h6>`}
+                                        <div class="text-xs text-ink-muted mt-0.5">${HVX.escapeHtml(item.variant)}</div>
+                                        <div class="text-xs font-semibold text-crimson mt-1">${HVX.formatVnd(item.price)} / món</div>
+                                    </div>
+                                    <div class="col-span-7 sm:col-span-3">
+                                        <div class="inline-flex items-center rounded-full border border-crimson/20 bg-white overflow-hidden">
+                                            <button type="button" data-key="${HVX.escapeHtml(item.key)}" data-qty="${item.quantity - 1}" class="js-qty-change w-8 h-8 hover:bg-crimson-soft font-bold text-sm">−</button>
+                                            <span class="w-9 text-center text-xs font-bold">${item.quantity}</span>
+                                            <button type="button" data-key="${HVX.escapeHtml(item.key)}" data-qty="${item.quantity + 1}" class="js-qty-change w-8 h-8 hover:bg-crimson-soft font-bold text-sm">+</button>
+                                        </div>
+                                    </div>
+                                    <div class="col-span-5 sm:col-span-2 text-right">
+                                        <div class="font-bold text-crimson text-sm mb-1">${HVX.formatVnd(item.price * item.quantity)}</div>
+                                        <button type="button" data-key="${HVX.escapeHtml(item.key)}" class="js-item-del text-xs text-ink-muted hover:text-crimson transition">Xóa</button>
+                                    </div>
+                                </div>
+                            `).join('')}
+                        </div>
+
+                        <div class="mt-6 flex flex-wrap justify-between gap-3">
+                            <a href="products.html" class="px-5 py-2.5 rounded-full border border-crimson text-crimson text-xs font-semibold hover:bg-crimson hover:text-white transition"><i class="fa-solid fa-arrow-left mr-1.5"></i>Tiếp tục chọn bánh</a>
+                            <a href="gift-box.html" class="px-5 py-2.5 rounded-full border border-ink/20 text-ink-muted text-xs font-semibold hover:border-crimson hover:text-crimson transition"><i class="fa-solid fa-gift mr-1.5"></i>Thiết kế thêm hộp quà</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-4">
+                    <div class="bg-cream-card border border-crimson/15 rounded-3xl p-6 shadow-sm lg:sticky lg:top-24">
+                        <h4 class="font-serif text-3xl font-bold text-crimson mb-4">Tóm Tắt Đơn Hàng</h4>
+
+                        <form id="voucherForm" class="mb-4">
+                            <label class="block text-xs font-semibold mb-1.5">Mã ưu đãi</label>
+                            <div class="flex gap-2">
+                                <input type="text" id="voucherInput" value="${HVX.escapeHtml(s.voucher ? s.voucher.code : '')}" class="flex-1 px-3.5 py-2 rounded-xl border border-crimson/20 bg-white text-xs uppercase focus:outline-none focus:border-crimson" placeholder="VD: HUONGXUA10">
+                                <button type="submit" class="px-4 py-2 rounded-xl bg-crimson text-white text-xs font-semibold hover:bg-crimson-dark transition">Áp dụng</button>
+                            </div>
+                        </form>
+
+                        <div class="p-4 rounded-2xl bg-cream-soft mb-5 space-y-2.5">
+                            <div class="text-xs font-bold text-crimson"><i class="fa-solid fa-ticket mr-1"></i>Mã ưu đãi đang có:</div>
+                            ${vouchersHtml}
+                        </div>
+
+                        <div class="space-y-2 text-xs pb-4 border-b border-crimson/10">
+                            <div class="flex justify-between"><span class="text-ink-muted">Tạm tính</span><span class="font-semibold">${HVX.formatVnd(s.subtotal)}</span></div>
+                            <div class="flex justify-between"><span class="text-ink-muted">Phí vận chuyển</span><span>${s.shipping === 0 ? '<span class="text-emerald-700 font-semibold">Miễn phí</span>' : HVX.formatVnd(s.shipping)}</span></div>
+                            ${s.discount > 0 ? `<div class="flex justify-between text-emerald-700"><span>Ưu đãi (${HVX.escapeHtml(s.voucher.code)})</span><span class="font-semibold">-${HVX.formatVnd(s.discount)}</span></div>` : ''}
+                        </div>
+
+                        <div class="flex justify-between items-center my-4">
+                            <span class="font-bold text-base">Tổng thanh toán</span>
+                            <span class="text-2xl font-bold text-crimson">${HVX.formatVnd(s.total)}</span>
+                        </div>
+
+                        <a href="checkout.html" class="block w-full text-center py-3.5 rounded-full bg-gradient-to-r from-crimson to-crimson-dark text-white text-sm font-semibold hover:shadow-lg transition btn-shimmer">
+                            Tiến hành thanh toán <i class="fa-solid fa-arrow-right ml-1.5"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        `;
+    }
+
+    mount.addEventListener('click', (e) => {
+        const qtyBtn = e.target.closest('.js-qty-change');
+        if (qtyBtn) { HVX.updateCartQty(qtyBtn.dataset.key, parseInt(qtyBtn.dataset.qty, 10)); renderCartPage(); return; }
+        const delBtn = e.target.closest('.js-item-del');
+        if (delBtn) { HVX.removeFromCart(delBtn.dataset.key); renderCartPage(); return; }
+        if (e.target.closest('#btnClearCart')) { if (confirm('Bạn muốn xóa toàn bộ sản phẩm trong giỏ?')) { HVX.clearCart(); renderCartPage(); } return; }
+        const vBtn = e.target.closest('.js-apply-voucher-btn');
+        if (vBtn) { const r = HVX.applyVoucher(vBtn.dataset.code); HVX.showToast(r.message, r.ok); renderCartPage(); }
+    });
+
+    mount.addEventListener('submit', (e) => {
+        if (e.target.id === 'voucherForm') {
+            e.preventDefault();
+            const r = HVX.applyVoucher(document.getElementById('voucherInput').value);
+            HVX.showToast(r.message, r.ok);
+            renderCartPage();
+        }
+    });
+
+    window.onCartPageChanged = renderCartPage;
+    renderCartPage();
+});
+</script>
+</body>
+</html>

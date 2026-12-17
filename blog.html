@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chuyện Nghề Bánh & Văn Hóa Trà — Hương Vị Xưa</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Dancing+Script:wght@500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="assets/js/tailwind-config.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="bg-cream text-ink font-sans antialiased overflow-x-hidden">
+<div id="site-header-mount"></div>
+
+<main>
+    <section class="relative bg-gradient-to-r from-[#430C0C] via-[#7C1818] to-[#341A12] text-cream py-12 border-b-[3px] border-gold heritage-dark-pattern">
+        <div class="max-w-7xl mx-auto px-4">
+            <nav class="text-xs text-white/70 mb-2 flex items-center gap-2">
+                <a href="index.html" class="hover:text-gold-bright">Trang chủ</a><span>/</span>
+                <span class="text-gold-bright">Chuyện Nghề</span>
+            </nav>
+            <h1 class="font-serif text-4xl md:text-5xl font-bold mb-1">Chuyện Nghề Bánh & Văn Hóa Ẩm Thực</h1>
+            <p class="text-sm text-white/75">Góc ghi chép những bí quyết làm bánh cổ truyền, nghệ thuật ghép trà và phong tục đẹp của người Việt.</p>
+        </div>
+    </section>
+
+    <section class="py-12">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="flex flex-wrap gap-2 mb-8" id="blogCatTabs"></div>
+            <div id="blogListMount"></div>
+        </div>
+    </section>
+</main>
+
+<div id="site-footer-mount"></div>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/app.js"></script>
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+    const allPosts = HVX.DATA.blog;
+    const cats = [...new Set(allPosts.map(p => p.category))];
+    let activeCat = '';
+    const tabs = document.getElementById('blogCatTabs');
+    const mount = document.getElementById('blogListMount');
+
+    function render() {
+        const cls = (on) => on
+            ? 'js-blog-cat px-4 py-2 rounded-full text-xs font-semibold bg-crimson text-white shadow'
+            : 'js-blog-cat px-4 py-2 rounded-full text-xs font-semibold border border-crimson/25 text-crimson hover:bg-crimson-soft transition';
+        tabs.innerHTML = [`<button type="button" data-cat="" class="${cls(activeCat === '')}">Tất cả bài viết</button>`]
+            .concat(cats.map(c => `<button type="button" data-cat="${HVX.escapeHtml(c)}" class="${cls(activeCat === c)}">${HVX.escapeHtml(c)}</button>`))
+            .join('');
+
+        const posts = activeCat ? allPosts.filter(p => p.category === activeCat) : allPosts;
+        if (!posts.length) { mount.innerHTML = ''; return; }
+        const [lead, ...rest] = posts;
+
+        mount.innerHTML = `
+            <article class="bg-cream-card border border-crimson/15 rounded-3xl overflow-hidden shadow-heritage mb-10 grid grid-cols-1 lg:grid-cols-2 items-center">
+                <a href="blog-detail.html?slug=${encodeURIComponent(lead.slug)}" class="block h-full min-h-[300px]">
+                    <img src="${HVX.escapeHtml(lead.image)}" alt="${HVX.escapeHtml(lead.title)}" class="w-full h-full object-cover">
+                </a>
+                <div class="p-6 md:p-10">
+                    <span class="inline-block px-3 py-1 rounded-full bg-crimson text-white text-xs font-semibold mb-3">${HVX.escapeHtml(lead.category)}</span>
+                    <h2 class="font-serif text-3xl md:text-4xl font-bold text-ink mb-3 leading-tight">
+                        <a href="blog-detail.html?slug=${encodeURIComponent(lead.slug)}" class="hover:text-crimson transition">${HVX.escapeHtml(lead.title)}</a>
+                    </h2>
+                    <p class="text-sm text-ink-muted mb-5 leading-relaxed">${HVX.escapeHtml(lead.excerpt)}</p>
+                    <div class="flex flex-wrap justify-between gap-2 text-xs text-ink-muted mb-6">
+                        <span><i class="fa-regular fa-user text-crimson mr-1"></i>${HVX.escapeHtml(lead.author)}</span>
+                        <span><i class="fa-regular fa-calendar text-crimson mr-1"></i>${HVX.formatDateVi(lead.date)} · ${HVX.escapeHtml(lead.read_time)}</span>
+                    </div>
+                    <a href="blog-detail.html?slug=${encodeURIComponent(lead.slug)}" class="inline-flex items-center px-6 py-2.5 rounded-full bg-crimson text-white text-sm font-semibold hover:bg-crimson-dark transition">
+                        Đọc toàn bộ bài viết <i class="fa-solid fa-arrow-right ml-1.5"></i>
+                    </a>
+                </div>
+            </article>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                ${rest.map(post => `
+                    <article class="group bg-cream-card border border-crimson/15 rounded-2xl overflow-hidden flex flex-col shadow-sm hover:shadow-heritage-hover transition">
+                        <a href="blog-detail.html?slug=${encodeURIComponent(post.slug)}" class="block aspect-[16/10] overflow-hidden">
+                            <img src="${HVX.escapeHtml(post.image)}" alt="${HVX.escapeHtml(post.title)}" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                        </a>
+                        <div class="p-5 flex flex-col flex-1">
+                            <div class="flex justify-between text-xs text-ink-muted mb-2">
+                                <span class="text-crimson font-semibold">${HVX.escapeHtml(post.category)}</span>
+                                <span>${HVX.escapeHtml(post.read_time)}</span>
+                            </div>
+                            <h3 class="font-serif text-2xl font-bold text-ink mb-2 leading-snug">
+                                <a href="blog-detail.html?slug=${encodeURIComponent(post.slug)}" class="hover:text-crimson transition">${HVX.escapeHtml(post.title)}</a>
+                            </h3>
+                            <p class="text-xs text-ink-muted flex-1 mb-4">${HVX.escapeHtml(post.excerpt)}</p>
+                            <div class="flex justify-between items-center pt-3 border-t border-crimson/10 text-xs">
+                                <span class="text-ink-muted">${HVX.formatDateVi(post.date)}</span>
+                                <a href="blog-detail.html?slug=${encodeURIComponent(post.slug)}" class="font-semibold text-crimson hover:underline">Đọc tiếp →</a>
+                            </div>
+                        </div>
+                    </article>
+                `).join('')}
+            </div>
+        `;
+    }
+
+    tabs.addEventListener('click', (e) => {
+        const b = e.target.closest('.js-blog-cat');
+        if (!b) return;
+        activeCat = b.dataset.cat;
+        render();
+    });
+
+    render();
+});
+</script>
+</body>
+</html>

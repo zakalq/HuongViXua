@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tài Khoản — Hương Vị Xưa</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Dancing+Script:wght@500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="assets/js/tailwind-config.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="bg-cream text-ink font-sans antialiased overflow-x-hidden">
+<div id="site-header-mount"></div>
+
+<main class="py-12">
+    <div class="max-w-md mx-auto px-4">
+        <div id="authMount" class="bg-cream-card border border-crimson/15 rounded-3xl p-6 sm:p-8 shadow-heritage"></div>
+    </div>
+</main>
+
+<div id="site-footer-mount"></div>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/app.js"></script>
+<script>
+document.addEventListener('DOMContentLoaded', async () => {
+    const mount = document.getElementById('authMount');
+    const E = HVX.escapeHtml;
+    const input = 'w-full px-4 py-2.5 rounded-xl border border-crimson/20 bg-white text-sm focus:outline-none focus:border-crimson';
+    const api = async (path, body) => {
+        const res = await fetch(path, body === undefined ? {} : { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
+        const data = await res.json().catch(() => ({}));
+        if (!res.ok) throw new Error(data.error || 'Có lỗi xảy ra.');
+        return data;
+    };
+
+    function showForm(mode) {
+        const reg = mode === 'register';
+        mount.innerHTML = `
+            <h1 class="font-serif text-3xl font-bold text-crimson mb-1">${reg ? 'Tạo tài khoản' : 'Đăng nhập'}</h1>
+            <p class="text-xs text-ink-muted mb-6">${reg ? 'Lưu lịch sử đơn hàng và đặt bánh nhanh hơn.' : 'Xem lại các đơn bánh bạn đã đặt.'}</p>
+            <form id="authForm" class="space-y-4">
+                ${reg ? `<input name="name" required maxlength="100" placeholder="Họ và tên" autocomplete="name" class="${input}">
+                <input name="phone" maxlength="30" placeholder="Số điện thoại (không bắt buộc)" autocomplete="tel" class="${input}">` : ''}
+                <input name="email" type="email" required placeholder="Email" autocomplete="email" class="${input}">
+                <input name="password" type="password" required minlength="${reg ? 8 : 1}" placeholder="Mật khẩu${reg ? ' (từ 8 ký tự)' : ''}" autocomplete="${reg ? 'new-password' : 'current-password'}" class="${input}">
+                <p id="authError" class="hidden text-xs text-red-700" role="alert"></p>
+                <button class="w-full py-3 rounded-full bg-gradient-to-r from-crimson to-crimson-dark text-white text-sm font-semibold hover:shadow-lg transition">${reg ? 'Đăng ký' : 'Đăng nhập'}</button>
+            </form>
+            <button id="switchMode" class="mt-5 text-xs text-crimson hover:underline">${reg ? 'Đã có tài khoản? Đăng nhập' : 'Chưa có tài khoản? Đăng ký'}</button>`;
+        document.getElementById('switchMode').onclick = () => showForm(reg ? 'login' : 'register');
+        document.getElementById('authForm').onsubmit = async (e) => {
+            e.preventDefault();
+            const err = document.getElementById('authError');
+            try {
+                const { user } = await api(reg ? '/api/register' : '/api/login', Object.fromEntries(new FormData(e.target)));
+                showAccount(user);
+                document.getElementById('navAccountLabel').textContent = user.name.split(' ').pop();
+            } catch (ex) { err.textContent = ex.message; err.classList.remove('hidden'); }
+        };
+    }
+
+    async function showAccount(user) {
+        const { orders } = await api('/api/my-orders').catch(() => ({ orders: [] }));
+        mount.innerHTML = `
+            <h1 class="font-serif text-3xl font-bold text-crimson">Xin chào, ${E(user.name)}</h1>
+            <p class="text-xs text-ink-muted mb-6">${E(user.email)}</p>
+            <h2 class="text-sm font-bold uppercase tracking-widest text-crimson mb-3">Đơn hàng của bạn</h2>
+            <div class="space-y-2 mb-6">${orders.length ? orders.map(o => `
+                <a href="order-tracking.html?code=${encodeURIComponent(o.order_code)}" class="flex justify-between items-center gap-3 p-3 rounded-xl bg-cream-soft text-xs hover:bg-crimson-soft transition">
+                    <span><strong class="text-crimson">${E(o.order_code)}</strong><br>${E(o.status)} · ${HVX.formatDateTimeVi(o.created_at)}</span>
+                    <strong>${HVX.formatVnd(o.total)}</strong>
+                </a>`).join('') : '<p class="text-xs text-ink-muted">Bạn chưa có đơn hàng nào.</p>'}</div>
+            <button id="btnLogout" class="w-full py-2.5 rounded-full border border-crimson text-crimson text-sm font-semibold hover:bg-crimson-soft transition">Đăng xuất</button>`;
+        document.getElementById('btnLogout').onclick = async () => {
+            await api('/api/logout', {}).catch(() => {});
+            document.getElementById('navAccountLabel').textContent = 'Đăng nhập';
+            showForm('login');
+        };
+    }
+
+    try { const { user } = await api('/api/me'); user ? showAccount(user) : showForm('login'); }
+    catch { mount.innerHTML = '<p class="text-sm text-ink-muted">Đăng nhập cần chạy qua máy chủ: <code>node server.js</code> rồi mở http://localhost:3000.</p>'; }
+});
+</script>
+</body>
+</html>

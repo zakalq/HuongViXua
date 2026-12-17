@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chi Tiết Bài Viết — Hương Vị Xưa</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Dancing+Script:wght@500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="assets/js/tailwind-config.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="bg-cream text-ink font-sans antialiased overflow-x-hidden">
+<div id="site-header-mount"></div>
+
+<main>
+    <section class="py-4 bg-cream-soft border-b border-crimson/10">
+        <div class="max-w-7xl mx-auto px-4">
+            <nav class="text-xs flex items-center gap-2 text-ink-muted" id="blogBreadcrumb"></nav>
+        </div>
+    </section>
+
+    <article class="py-12">
+        <div class="max-w-7xl mx-auto px-4" id="blogArticleMount"></div>
+    </article>
+</main>
+
+<div id="site-footer-mount"></div>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/app.js"></script>
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+    const slug = HVX.getQueryParam('slug');
+    const post = HVX.DATA.blog.find(p => p.slug === slug) || HVX.DATA.blog[0];
+    document.title = `${post.title} — Hương Vị Xưa`;
+
+    document.getElementById('blogBreadcrumb').innerHTML = `
+        <a href="index.html" class="text-crimson hover:underline">Trang chủ</a><span>/</span>
+        <a href="blog.html" class="text-crimson hover:underline">Chuyện Nghề</a><span>/</span>
+        <span class="text-ink font-medium">${HVX.escapeHtml(post.category)}</span>
+    `;
+
+    const related = (post.related_products || []).map(s => HVX.DATA.products.find(p => p.slug === s)).filter(Boolean);
+
+    document.getElementById('blogArticleMount').innerHTML = `
+        <div class="max-w-3xl mx-auto">
+            <span class="inline-block px-3.5 py-1 rounded-full bg-crimson text-white text-xs font-semibold mb-4">${HVX.escapeHtml(post.category)}</span>
+            <h1 class="font-serif text-4xl sm:text-5xl font-bold text-crimson leading-tight mb-4">${HVX.escapeHtml(post.title)}</h1>
+            <div class="flex flex-wrap gap-4 text-xs text-ink-muted pb-5 mb-6 border-b border-crimson/15">
+                <span><i class="fa-regular fa-circle-user text-crimson mr-1"></i>${HVX.escapeHtml(post.author)}</span>
+                <span><i class="fa-regular fa-calendar text-crimson mr-1"></i>${HVX.formatDateVi(post.date)}</span>
+                <span><i class="fa-regular fa-clock text-crimson mr-1"></i>${HVX.escapeHtml(post.read_time)}</span>
+            </div>
+
+            <img src="${HVX.escapeHtml(post.image)}" alt="${HVX.escapeHtml(post.title)}" class="w-full max-h-[440px] object-cover rounded-3xl shadow-md mb-6">
+            <p class="text-base font-medium text-ink leading-relaxed mb-6">${HVX.escapeHtml(post.excerpt)}</p>
+
+            <div class="space-y-4 text-sm text-ink-muted leading-loose">
+                ${post.content.map(para => `<p>${HVX.escapeHtml(para)}</p>`).join('')}
+            </div>
+
+            <div class="mt-10 pt-6 border-t border-crimson/15 flex flex-wrap justify-between items-center gap-3">
+                <a href="blog.html" class="px-5 py-2.5 rounded-full border border-crimson text-crimson text-xs font-semibold hover:bg-crimson hover:text-white transition"><i class="fa-solid fa-arrow-left mr-1.5"></i>Quay lại Chuyện Nghề</a>
+                <a href="gift-box.html" class="px-5 py-2.5 rounded-full bg-crimson text-white text-xs font-semibold hover:bg-crimson-dark transition"><i class="fa-solid fa-gift mr-1.5"></i>Tự thiết kế hộp quà di sản</a>
+            </div>
+        </div>
+
+        ${related.length ? `
+            <div class="mt-16 pt-12 border-t border-crimson/15">
+                <h3 class="font-serif text-3xl font-bold text-crimson text-center mb-8">Thức Bánh Được Nhắc Tới Trong Bài</h3>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-5xl mx-auto">
+                    ${related.map(p => HVX.renderProductCard(p)).join('')}
+                </div>
+            </div>
+        ` : ''}
+    `;
+});
+</script>
+</body>
+</html>

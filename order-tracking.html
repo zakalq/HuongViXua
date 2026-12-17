@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tra Cứu Đơn Hàng — Hương Vị Xưa</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Dancing+Script:wght@500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="assets/js/tailwind-config.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="bg-cream text-ink font-sans antialiased overflow-x-hidden">
+<div id="site-header-mount"></div>
+
+<main>
+    <section class="relative bg-gradient-to-r from-[#430C0C] via-[#7C1818] to-[#341A12] text-cream py-12 border-b-[3px] border-gold heritage-dark-pattern">
+        <div class="max-w-7xl mx-auto px-4">
+            <nav class="text-xs text-white/70 mb-2 flex items-center gap-2">
+                <a href="index.html" class="hover:text-gold-bright">Trang chủ</a><span>/</span>
+                <span class="text-gold-bright">Tra cứu đơn hàng</span>
+            </nav>
+            <h1 class="font-serif text-4xl md:text-5xl font-bold mb-1">Tra Cứu Hành Trình Đơn Bánh</h1>
+            <p class="text-sm text-white/70">Nhập mã đơn hàng hoặc số điện thoại để kiểm tra tình trạng ra lò và giao nhận.</p>
+        </div>
+    </section>
+
+    <section class="py-12">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="bg-cream-card border border-crimson/15 rounded-3xl p-6 sm:p-8 max-w-2xl mx-auto mb-10 shadow-sm">
+                <form id="trackingForm">
+                    <label class="block text-sm font-semibold mb-2">Mã đơn hàng hoặc Số điện thoại đặt hàng</label>
+                    <div class="flex flex-col sm:flex-row gap-2">
+                        <input type="text" id="trackingQuery" class="flex-1 px-4 py-3 rounded-xl border border-crimson/20 bg-white text-sm focus:outline-none focus:border-crimson" placeholder="Ví dụ: HVX-20260001 hoặc 0912345678" required>
+                        <button type="submit" class="px-6 py-3 rounded-xl bg-crimson text-white text-sm font-semibold hover:bg-crimson-dark transition"><i class="fa-solid fa-magnifying-glass mr-1.5"></i>Tra cứu</button>
+                    </div>
+                    <div class="text-xs text-ink-muted mt-2.5">
+                        Thử ngay với mã đơn mẫu: <button type="button" id="btnSampleOrder" class="text-crimson font-semibold hover:underline">HVX-20260001</button>
+                    </div>
+                </form>
+            </div>
+            <div id="trackingResultsMount"></div>
+        </div>
+    </section>
+</main>
+
+<div id="site-footer-mount"></div>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/app.js"></script>
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+    const input = document.getElementById('trackingQuery');
+    const mount = document.getElementById('trackingResultsMount');
+    const steps = [
+        { num: 1, icon: 'fa-clipboard-check', label: 'Đã tiếp nhận' },
+        { num: 2, icon: 'fa-fire-burner', label: 'Bếp đang làm bánh' },
+        { num: 3, icon: 'fa-truck-fast', label: 'Đang giao hàng' },
+        { num: 4, icon: 'fa-house-chimney-user', label: 'Giao thành công' }
+    ];
+
+    async function searchOrder(rawQuery) {
+        const q = (rawQuery || '').trim();
+        if (!q) return;
+        input.value = q;
+        const qLower = q.toLowerCase();
+        const qDigits = q.replace(/\D+/g, '');
+
+        const remote = await fetch('/api/track?code=' + encodeURIComponent(q)).then(r => r.json()).then(d => d.orders).catch(() => []);
+        const local = HVX.getAllOrders().filter(ord => {
+            const codeOk = (ord.order_code || '').toLowerCase() === qLower;
+            const phoneDigits = (ord.customer?.phone || '').replace(/\D+/g, '');
+            return codeOk || (qDigits.length >= 9 && phoneDigits === qDigits);
+        });
+        const matches = [...remote, ...local.filter(l => !remote.some(r => r.order_code === l.order_code))];
+
+        if (!matches.length) {
+            mount.innerHTML = `
+                <div class="bg-cream-card border border-crimson/15 rounded-3xl p-12 text-center max-w-xl mx-auto">
+                    <i class="fa-solid fa-box-open text-5xl text-gold"></i>
+                    <h4 class="font-serif text-3xl font-bold text-crimson mt-4 mb-2">Không tìm thấy đơn hàng "${HVX.escapeHtml(q)}"</h4>
+                    <p class="text-sm text-ink-muted">Vui lòng kiểm tra lại mã đơn hoặc liên hệ hotline <strong>${HVX.escapeHtml(HVX.DATA.site.phone)}</strong>.</p>
+                </div>
+            `;
+            return;
+        }
+
+        mount.innerHTML = `<div class="space-y-6 max-w-4xl mx-auto">` + matches.map(order => {
+            const cur = order.status_step || 1;
+            return `
+                <div class="bg-cream-card border border-crimson/15 rounded-3xl p-6 sm:p-8 shadow-sm">
+                    <div class="flex flex-wrap justify-between items-center gap-3 pb-4 mb-6 border-b border-crimson/10">
+                        <div>
+                            <div class="text-xs text-ink-muted">Mã đơn hàng</div>
+                            <h3 class="font-serif text-3xl font-bold text-crimson">${HVX.escapeHtml(order.order_code)}</h3>
+                        </div>
+                        <div class="sm:text-right">
+                            <span class="inline-block px-4 py-1.5 rounded-full bg-crimson text-white text-xs font-semibold">${HVX.escapeHtml(order.status)}</span>
+                            <div class="text-xs text-ink-muted mt-1">Đặt lúc: ${HVX.formatDateTimeVi(order.created_at)}</div>
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mb-6">
+                        ${steps.map(st => `
+                            <div class="text-center">
+                                <div class="w-12 h-12 rounded-full mx-auto mb-2 flex items-center justify-center text-lg border-2 ${cur >= st.num ? 'bg-gradient-to-br from-crimson to-crimson-dark text-white border-gold shadow-lg' : 'bg-cream-soft text-ink-muted border-crimson/15'}">
+                                    <i class="fa-solid ${st.icon}"></i>
+                                </div>
+                                <div class="text-xs font-semibold ${cur >= st.num ? 'text-crimson' : 'text-ink-muted'}">${st.label}</div>
+                            </div>
+                        `).join('')}
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-4 p-4 rounded-2xl bg-cream-soft text-xs mb-6">
+                        <div><div class="text-ink-muted">Người nhận</div><div class="font-semibold mt-0.5">${HVX.escapeHtml(order.customer.name)}</div></div>
+                        <div><div class="text-ink-muted">Số điện thoại</div><div class="font-semibold mt-0.5">${HVX.escapeHtml(order.customer.phone)}</div></div>
+                        <div><div class="text-ink-muted">Thanh toán</div><div class="font-semibold mt-0.5">${HVX.escapeHtml(order.payment_method)}</div></div>
+                        <div class="md:col-span-3"><div class="text-ink-muted">Địa chỉ giao bánh</div><div class="font-semibold mt-0.5">${HVX.escapeHtml(order.customer.address)}</div></div>
+                    </div>
+
+                    <div class="space-y-3 text-xs">
+                        ${order.items.map(it => `
+                            <div class="flex justify-between items-center gap-3 py-2 border-b border-crimson/10">
+                                <div class="flex items-center gap-3">
+                                    <img src="${HVX.escapeHtml(it.image)}" alt="${HVX.escapeHtml(it.name)}" class="w-12 h-12 rounded-xl object-cover shrink-0">
+                                    <div>
+                                        <div class="font-semibold text-sm">${HVX.escapeHtml(it.name)} × ${it.quantity}</div>
+                                        <div class="text-ink-muted">${HVX.escapeHtml(it.variant)}</div>
+                                    </div>
+                                </div>
+                                <div class="font-bold text-crimson whitespace-nowrap">${HVX.formatVnd(it.price * it.quantity)}</div>
+                            </div>
+                        `).join('')}
+                        <div class="flex justify-between text-lg font-bold text-crimson pt-3">
+                            <span>Tổng giá trị đơn</span>
+                            <span>${HVX.formatVnd(order.total)}</span>
+                        </div>
+                    </div>
+                </div>
+            `;
+        }).join('') + `</div>`;
+    }
+
+    document.getElementById('trackingForm').addEventListener('submit', (e) => { e.preventDefault(); searchOrder(input.value); });
+    document.getElementById('btnSampleOrder').addEventListener('click', () => searchOrder('HVX-20260001'));
+    const initialCode = HVX.getQueryParam('code');
+    if (initialCode) searchOrder(initialCode);
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tự Chọn Hộp Quà Biếu Di Sản — Hương Vị Xưa</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Dancing+Script:wght@500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="assets/js/tailwind-config.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="bg-cream text-ink font-sans antialiased overflow-x-hidden">
+<div id="site-header-mount"></div>
+
+<main>
+    <section class="relative bg-gradient-to-r from-[#430C0C] via-[#7C1818] to-[#341A12] text-cream py-12 border-b-[3px] border-gold heritage-dark-pattern">
+        <div class="max-w-7xl mx-auto px-4">
+            <nav class="text-xs text-white/70 mb-2 flex items-center gap-2">
+                <a href="index.html" class="hover:text-gold-bright">Trang chủ</a><span>/</span>
+                <span class="text-gold-bright">Tự Chọn Hộp Quà</span>
+            </nav>
+            <span class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-[0.18em] text-gold-bright mb-1">
+                <i class="fa-solid fa-sparkles"></i>Xưởng Quà Cá Nhân Hóa
+            </span>
+            <h1 class="font-serif text-4xl md:text-5xl font-bold mb-2">Tự Tay Thiết Kế Hộp Quà Biếu Di Sản</h1>
+            <p class="text-sm text-white/75 max-w-2xl">Chọn dáng hộp thủ công, phối 4 hoặc 6 thức bánh bạn tâm đắc và soạn lời chúc viết tay trên thiệp giấy dó — gửi trọn tấm chân tình đến người thương và đối tác.</p>
+        </div>
+    </section>
+
+    <section class="py-12">
+        <div class="max-w-7xl mx-auto px-4">
+            <form id="giftBuilderForm" class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+                <!-- Cột Trái: 3 bước cấu hình -->
+                <div class="lg:col-span-7 space-y-6">
+                    <!-- Bước 1 -->
+                    <div class="bg-cream-card border border-crimson/15 rounded-3xl p-6 shadow-sm">
+                        <div class="flex items-center gap-3 mb-4">
+                            <span class="px-3 py-1 rounded-full bg-crimson text-white text-xs font-bold">Bước 1</span>
+                            <h3 class="font-serif text-3xl font-bold text-crimson">Chọn Kiểu Hộp Thủ Công</h3>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-5">
+                            <label data-box-size-label="4" class="cursor-pointer p-4 rounded-2xl border-2 border-crimson bg-crimson-soft transition">
+                                <input type="radio" name="box_type" value="4" class="hidden js-box-size" checked>
+                                <div class="flex justify-between items-center font-bold text-sm">
+                                    <span>Hộp Tứ Quý (4 bánh)</span>
+                                    <span class="text-crimson">+85.000đ</span>
+                                </div>
+                                <div class="text-xs text-ink-muted mt-1">Gọn gàng, tinh tế · Kèm túi giấy & thiệp</div>
+                            </label>
+                            <label data-box-size-label="6" class="cursor-pointer p-4 rounded-2xl border-2 border-crimson/15 bg-white hover:border-crimson transition">
+                                <input type="radio" name="box_type" value="6" class="hidden js-box-size">
+                                <div class="flex justify-between items-center font-bold text-sm">
+                                    <span>Hộp Lục Bảo (6 bánh)</span>
+                                    <span class="text-crimson">+110.000đ</span>
+                                </div>
+                                <div class="text-xs text-ink-muted mt-1">Đầy đặn, sang trọng · Biếu gia đình & VIP</div>
+                            </label>
+                        </div>
+
+                        <div class="text-xs font-semibold mb-2">Chất liệu vỏ hộp</div>
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+                            <label class="cursor-pointer p-3 rounded-xl border-2 border-crimson bg-crimson-soft transition js-style-label">
+                                <input type="radio" name="box_style" value="Sơn Mài Đỏ Son" class="hidden js-box-style" checked>
+                                <div class="font-semibold text-xs">Sơn Mài Đỏ Son</div>
+                                <div class="text-[11px] text-ink-muted">Đỏ son khắc nhũ vàng</div>
+                            </label>
+                            <label class="cursor-pointer p-3 rounded-xl border-2 border-crimson/15 bg-white hover:border-crimson transition js-style-label">
+                                <input type="radio" name="box_style" value="Mây Tre Đan Phú Vinh" class="hidden js-box-style">
+                                <div class="font-semibold text-xs">Mây Tre Đan Phú Vinh</div>
+                                <div class="text-[11px] text-ink-muted">Mộc mạc thủ công xanh</div>
+                            </label>
+                            <label class="cursor-pointer p-3 rounded-xl border-2 border-crimson/15 bg-white hover:border-crimson transition js-style-label">
+                                <input type="radio" name="box_style" value="Giấy Dó Hoa Sen" class="hidden js-box-style">
+                                <div class="font-semibold text-xs">Giấy Dó Hoa Sen</div>
+                                <div class="text-[11px] text-ink-muted">Giấy dó ép hoa sen</div>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Bước 2 -->
+                    <div class="bg-cream-card border border-crimson/15 rounded-3xl p-6 shadow-sm">
+                        <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+                            <div class="flex items-center gap-3">
+                                <span class="px-3 py-1 rounded-full bg-crimson text-white text-xs font-bold">Bước 2</span>
+                                <h3 class="font-serif text-3xl font-bold text-crimson">Chọn Vị Bánh Cho Từng Ngăn</h3>
+                            </div>
+                            <button type="button" id="btnAutoCombo" class="px-3.5 py-1.5 rounded-full border border-crimson text-crimson text-xs font-semibold hover:bg-crimson hover:text-white transition">
+                                <i class="fa-solid fa-wand-magic-sparkles mr-1"></i>Gợi ý combo 3 miền tự động
+                            </button>
+                        </div>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3" id="eligibleCakesGrid"></div>
+                    </div>
+
+                    <!-- Bước 3 -->
+                    <div class="bg-cream-card border border-crimson/15 rounded-3xl p-6 shadow-sm space-y-4">
+                        <div class="flex items-center gap-3">
+                            <span class="px-3 py-1 rounded-full bg-crimson text-white text-xs font-bold">Bước 3</span>
+                            <h3 class="font-serif text-3xl font-bold text-crimson">Thêm Trà & Soạn Thiệp Thư Pháp</h3>
+                        </div>
+
+                        <label for="includeTeaSwitch" class="flex items-center justify-between gap-3 p-4 rounded-2xl bg-cream-soft cursor-pointer">
+                            <div class="flex items-center gap-3">
+                                <input type="checkbox" id="includeTeaSwitch" class="w-5 h-5 accent-crimson rounded">
+                                <div>
+                                    <div class="font-bold text-sm">Kèm hũ Trà Sen Tây Hồ 50g</div>
+                                    <div class="text-xs text-ink-muted">Ướp gạo sen tươi thủ công, đựng hũ thiếc vàng đồng sang trọng</div>
+                                </div>
+                            </div>
+                            <span class="font-bold text-crimson text-sm whitespace-nowrap">+95.000đ</span>
+                        </label>
+
+                        <div>
+                            <label for="cardMessageInput" class="block text-xs font-semibold mb-1.5">Lời chúc viết lên thiệp giấy dó (miễn phí)</label>
+                            <textarea id="cardMessageInput" rows="2" maxlength="120" class="w-full px-3.5 py-2.5 rounded-xl border border-crimson/20 bg-white text-sm focus:outline-none focus:border-crimson" placeholder="Ví dụ: Kính chúc gia đình một mùa đoàn viên an khang, tròn đầy yêu thương!"></textarea>
+                            <div class="flex flex-wrap gap-1.5 mt-2">
+                                <button type="button" class="js-sample-wish px-3 py-1 rounded-full bg-cream-soft text-xs text-ink hover:bg-crimson hover:text-white transition">Chúc gia đình bình an, sum vầy!</button>
+                                <button type="button" class="js-sample-wish px-3 py-1 rounded-full bg-cream-soft text-xs text-ink hover:bg-crimson hover:text-white transition">Tri ân đối tác — Vạn sự hanh thông!</button>
+                                <button type="button" class="js-sample-wish px-3 py-1 rounded-full bg-cream-soft text-xs text-ink hover:bg-crimson hover:text-white transition">Gửi trọn hương vị quê nhà đến người thương.</button>
+                            </div>
+                        </div>
+
+                        <div>
+                            <label for="cardSenderInput" class="block text-xs font-semibold mb-1.5">Ký tên người tặng</label>
+                            <input type="text" id="cardSenderInput" maxlength="40" class="w-full px-3.5 py-2.5 rounded-xl border border-crimson/20 bg-white text-sm focus:outline-none focus:border-crimson" placeholder="Ví dụ: Gia đình Minh Anh">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Cột Phải: Xem trước hộp quà & thiệp -->
+                <div class="lg:col-span-5">
+                    <div class="bg-cream-card border border-crimson/15 rounded-3xl p-6 shadow-heritage lg:sticky lg:top-24">
+                        <div class="flex items-center justify-between mb-1">
+                            <h4 class="font-serif text-3xl font-bold text-crimson">Hộp Quà Của Bạn</h4>
+                            <span id="slotCounterBadge" class="px-3 py-1 rounded-full bg-cream-soft border border-crimson/15 text-crimson text-xs font-bold">0 / 4 bánh</span>
+                        </div>
+                        <p class="text-xs text-ink-muted mb-4">Chất liệu: <strong id="previewBoxStyle" class="text-ink">Sơn Mài Đỏ Son</strong></p>
+
+                        <!-- Khay ngăn hộp quà -->
+                        <div class="p-3.5 rounded-2xl bg-gradient-to-br from-[#6E1616] to-[#8F2222] border-2 border-gold mb-4">
+                            <div id="giftSlotGrid" class="grid grid-cols-2 gap-3"></div>
+                        </div>
+
+                        <!-- Thiệp thư pháp trực tiếp -->
+                        <div class="rounded-2xl bg-gradient-to-br from-[#981E1E] to-[#681212] border-2 border-gold p-5 text-[#FBF1DC] ring-4 ring-inset ring-gold-bright/20 shadow-lg mb-5">
+                            <div class="flex justify-between items-center text-[10px] uppercase tracking-[0.16em] text-gold-bright mb-2">
+                                <span>Thiệp Giấy Dó · Hương Vị Xưa</span>
+                                <i class="fa-solid fa-fan"></i>
+                            </div>
+                            <div id="previewCardMessage" class="font-calligraphy text-2xl leading-snug mb-2">
+                                Kính chúc gia đình một mùa đoàn viên an khang, tròn đầy yêu thương!
+                            </div>
+                            <div id="previewCardSender" class="text-right text-xs text-gold-bright italic">— Người gửi thương mến</div>
+                        </div>
+
+                        <div class="space-y-2 text-xs border-t border-crimson/10 pt-4 mb-5">
+                            <div class="flex justify-between"><span class="text-ink-muted">Vỏ hộp & thiệp thư pháp</span><span id="priceBoxFee">85.000đ</span></div>
+                            <div class="flex justify-between"><span class="text-ink-muted">Các vị bánh đã chọn</span><span id="priceCakesTotal">0đ</span></div>
+                            <div id="priceTeaRow" class="hidden flex justify-between"><span class="text-ink-muted">Trà Sen Tây Hồ 50g</span><span>95.000đ</span></div>
+                            <div class="flex justify-between items-center border-t border-crimson/10 pt-3 mt-1">
+                                <span class="font-bold text-sm text-ink">Tổng giá hộp quà</span>
+                                <span id="priceGrandTotal" class="text-2xl font-bold text-crimson">85.000đ</span>
+                            </div>
+                        </div>
+
+                        <div class="space-y-2">
+                            <button type="submit" id="btnSubmitGiftBox" disabled class="w-full py-3.5 rounded-full bg-gradient-to-r from-crimson to-crimson-dark text-white text-sm font-semibold disabled:opacity-45 disabled:cursor-not-allowed hover:shadow-lg transition">
+                                <i class="fa-solid fa-bag-shopping mr-2"></i>Chọn thêm 4 bánh để hoàn tất
+                            </button>
+                            <button type="button" id="btnClearSlots" class="w-full py-2 rounded-full border border-ink/20 text-ink-muted text-xs font-medium hover:border-crimson hover:text-crimson transition">
+                                <i class="fa-solid fa-rotate-left mr-1"></i>Xếp lại từ đầu
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </section>
+</main>
+
+<div id="site-footer-mount"></div>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/app.js"></script>
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+    const eligible = HVX.DATA.products.filter(p => p.gift_eligible);
+    const grid = document.getElementById('eligibleCakesGrid');
+    grid.innerHTML = eligible.map(cake => `
+        <div class="flex items-center gap-3 p-2.5 rounded-2xl border border-crimson/15 bg-white hover:border-gold transition">
+            <img src="${HVX.escapeHtml(cake.image)}" alt="${HVX.escapeHtml(cake.name)}" class="w-16 h-16 rounded-xl object-cover shrink-0">
+            <div class="min-w-0 flex-1">
+                <div class="font-semibold text-xs truncate" title="${HVX.escapeHtml(cake.name)}">${HVX.escapeHtml(cake.name)}</div>
+                <div class="text-[11px] text-ink-muted">${HVX.escapeHtml(HVX.DATA.regions[cake.region])} · ${HVX.escapeHtml(cake.weight)}</div>
+                <div class="flex justify-between items-center mt-1.5">
+                    <span class="font-bold text-crimson text-xs">${HVX.formatVnd(cake.price)}</span>
+                    <button type="button" data-id="${cake.id}" class="js-add-slot-btn px-3 py-1 rounded-full bg-crimson text-white text-[11px] font-semibold hover:bg-crimson-dark transition">+ Chọn</button>
+                </div>
+            </div>
+        </div>
+    `).join('');
+
+    const slotGrid = document.getElementById('giftSlotGrid');
+    const slotCounterBadge = document.getElementById('slotCounterBadge');
+    const priceBoxFee = document.getElementById('priceBoxFee');
+    const priceCakesTotal = document.getElementById('priceCakesTotal');
+    const priceTeaRow = document.getElementById('priceTeaRow');
+    const priceGrandTotal = document.getElementById('priceGrandTotal');
+    const submitBtn = document.getElementById('btnSubmitGiftBox');
+    const includeTeaSwitch = document.getElementById('includeTeaSwitch');
+    const previewBoxStyle = document.getElementById('previewBoxStyle');
+    const msgInput = document.getElementById('cardMessageInput');
+    const senderInput = document.getElementById('cardSenderInput');
+    const previewMsg = document.getElementById('previewCardMessage');
+    const previewSender = document.getElementById('previewCardSender');
+
+    let maxSlots = 4;
+    let selectedStyle = 'Sơn Mài Đỏ Son';
+    let selectedCakes = [];
+
+    function renderBuilder() {
+        slotGrid.className = maxSlots === 6 ? 'grid grid-cols-2 sm:grid-cols-3 gap-3' : 'grid grid-cols-2 gap-3';
+        slotGrid.innerHTML = '';
+        for (let i = 0; i < maxSlots; i++) {
+            const cake = selectedCakes[i];
+            const el = document.createElement('div');
+            if (cake) {
+                el.className = 'relative aspect-square rounded-2xl border-2 border-gold-bright bg-white p-2 flex flex-col items-center justify-center text-center shadow-md';
+                el.innerHTML = `
+                    <button type="button" data-index="${i}" class="gift-slot-remove absolute top-1.5 right-1.5 w-6 h-6 rounded-full bg-crimson text-white text-xs flex items-center justify-center hover:bg-crimson-dark" title="Bỏ vị này">&times;</button>
+                    <img src="${HVX.escapeHtml(cake.image)}" alt="${HVX.escapeHtml(cake.name)}" class="w-2/3 h-2/3 object-cover rounded-xl">
+                    <div class="text-[11px] font-semibold truncate w-full mt-1">${HVX.escapeHtml(cake.name)}</div>
+                `;
+            } else {
+                el.className = 'aspect-square rounded-2xl border-2 border-dashed border-gold-bright/55 bg-cream/70 p-2 flex flex-col items-center justify-center text-center';
+                el.innerHTML = `<i class="fa-solid fa-circle-plus text-gold text-xl opacity-80"></i><span class="text-[11px] text-ink-muted mt-1">Ngăn ${i + 1}</span>`;
+            }
+            slotGrid.appendChild(el);
+        }
+
+        const boxFee = maxSlots === 6 ? 110000 : 85000;
+        const teaFee = includeTeaSwitch.checked ? 95000 : 0;
+        const cakesSum = selectedCakes.reduce((s, c) => s + c.price, 0);
+        const total = boxFee + teaFee + cakesSum;
+
+        slotCounterBadge.textContent = `${selectedCakes.length} / ${maxSlots} bánh`;
+        priceBoxFee.textContent = HVX.formatVnd(boxFee);
+        priceCakesTotal.textContent = HVX.formatVnd(cakesSum);
+        priceTeaRow.classList.toggle('hidden', !includeTeaSwitch.checked);
+        priceGrandTotal.textContent = HVX.formatVnd(total);
+
+        const rem = maxSlots - selectedCakes.length;
+        submitBtn.disabled = rem > 0;
+        submitBtn.innerHTML = rem > 0
+            ? `<i class="fa-solid fa-bag-shopping mr-2"></i>Chọn thêm ${rem} bánh để hoàn tất`
+            : `<i class="fa-solid fa-circle-check mr-2"></i>Thêm hộp quà vào giỏ (${HVX.formatVnd(total)})`;
+    }
+
+    document.querySelectorAll('.js-box-size').forEach(r => {
+        r.addEventListener('change', () => {
+            document.querySelectorAll('[data-box-size-label]').forEach(l => {
+                l.classList.remove('border-crimson', 'bg-crimson-soft');
+                l.classList.add('border-crimson/15', 'bg-white');
+            });
+            r.closest('label').classList.remove('border-crimson/15', 'bg-white');
+            r.closest('label').classList.add('border-crimson', 'bg-crimson-soft');
+            maxSlots = parseInt(r.value, 10);
+            if (selectedCakes.length > maxSlots) selectedCakes = selectedCakes.slice(0, maxSlots);
+            renderBuilder();
+        });
+    });
+
+    document.querySelectorAll('.js-box-style').forEach(r => {
+        r.addEventListener('change', () => {
+            document.querySelectorAll('.js-style-label').forEach(l => {
+                l.classList.remove('border-crimson', 'bg-crimson-soft');
+                l.classList.add('border-crimson/15', 'bg-white');
+            });
+            r.closest('label').classList.remove('border-crimson/15', 'bg-white');
+            r.closest('label').classList.add('border-crimson', 'bg-crimson-soft');
+            selectedStyle = r.value;
+            previewBoxStyle.textContent = selectedStyle;
+        });
+    });
+
+    grid.addEventListener('click', (e) => {
+        const btn = e.target.closest('.js-add-slot-btn');
+        if (!btn) return;
+        if (selectedCakes.length >= maxSlots) {
+            HVX.showToast(`Hộp ${maxSlots} ngăn đã đầy! Bỏ bớt 1 ngăn hoặc đổi sang hộp 6 ngăn nhé.`, false);
+            return;
+        }
+        const cake = eligible.find(c => c.id === btn.dataset.id);
+        if (cake) { selectedCakes.push(cake); renderBuilder(); }
+    });
+
+    slotGrid.addEventListener('click', (e) => {
+        const rm = e.target.closest('.gift-slot-remove');
+        if (!rm) return;
+        selectedCakes.splice(parseInt(rm.dataset.index, 10), 1);
+        renderBuilder();
+    });
+
+    document.getElementById('btnClearSlots').addEventListener('click', () => { selectedCakes = []; renderBuilder(); });
+    document.getElementById('btnAutoCombo').addEventListener('click', () => {
+        selectedCakes = [];
+        for (let i = 0; i < maxSlots; i++) selectedCakes.push(eligible[i % eligible.length]);
+        renderBuilder();
+        HVX.showToast('Đã tự động phối hợp vị bánh đặc sản 3 miền vào hộp quà!', true);
+    });
+
+    includeTeaSwitch.addEventListener('change', renderBuilder);
+    msgInput.addEventListener('input', () => { previewMsg.textContent = msgInput.value.trim() || 'Kính chúc gia đình một mùa đoàn viên an khang, tròn đầy yêu thương!'; });
+    senderInput.addEventListener('input', () => { previewSender.textContent = senderInput.value.trim() ? '— ' + senderInput.value.trim() : '— Người gửi thương mến'; });
+    document.querySelectorAll('.js-sample-wish').forEach(b => {
+        b.addEventListener('click', () => { msgInput.value = b.textContent.trim(); msgInput.dispatchEvent(new Event('input')); });
+    });
+
+    document.getElementById('giftBuilderForm').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const res = HVX.addCustomGiftBox({
+            boxType: String(maxSlots),
+            boxStyle: selectedStyle,
+            includeTea: includeTeaSwitch.checked,
+            cardMessage: msgInput.value,
+            cardSender: senderInput.value,
+            cakeIds: selectedCakes.map(c => c.id)
+        });
+        if (!res.ok) { HVX.showToast(res.message, false); return; }
+        window.location.href = 'cart.html';
+    });
+
+    renderBuilder();
+});
+</script>
+</body>
+</html>

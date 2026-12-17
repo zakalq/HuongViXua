@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thanh Toán & Đặt Bánh — Hương Vị Xưa</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Dancing+Script:wght@500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="assets/js/tailwind-config.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="bg-cream text-ink font-sans antialiased overflow-x-hidden">
+<div id="site-header-mount"></div>
+
+<main>
+    <section class="relative bg-gradient-to-r from-[#430C0C] via-[#7C1818] to-[#341A12] text-cream py-12 border-b-[3px] border-gold heritage-dark-pattern">
+        <div class="max-w-7xl mx-auto px-4">
+            <nav class="text-xs text-white/70 mb-2 flex items-center gap-2">
+                <a href="index.html" class="hover:text-gold-bright">Trang chủ</a><span>/</span>
+                <a href="cart.html" class="hover:text-gold-bright">Giỏ hàng</a><span>/</span>
+                <span class="text-gold-bright">Thanh toán</span>
+            </nav>
+            <h1 class="font-serif text-4xl md:text-5xl font-bold mb-1">Hoàn Tất Đặt Bánh</h1>
+            <p class="text-sm text-white/70">Bánh được đóng gói mới mỗi sáng và giao tận tay đúng hẹn.</p>
+        </div>
+    </section>
+
+    <section class="py-12">
+        <div class="max-w-7xl mx-auto px-4" id="checkoutMount"></div>
+    </section>
+</main>
+
+<div id="site-footer-mount"></div>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/app.js"></script>
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+    const mount = document.getElementById('checkoutMount');
+    const summary = HVX.getCartSummary();
+
+    function renderReceipt(order) {
+        mount.innerHTML = `
+            <div class="bg-cream-card border border-crimson/15 rounded-3xl p-6 sm:p-10 max-w-3xl mx-auto shadow-heritage">
+                <div class="text-center mb-8">
+                    <div class="w-16 h-16 rounded-full bg-emerald-100 text-emerald-700 text-3xl flex items-center justify-center mx-auto mb-4">
+                        <i class="fa-solid fa-check"></i>
+                    </div>
+                    <span class="text-xs font-bold uppercase tracking-[0.18em] text-crimson">Đặt Hàng Thành Công</span>
+                    <h2 class="font-serif text-4xl font-bold text-crimson mt-1 mb-2">Cảm Ơn Bạn Đã Chọn Hương Vị Xưa!</h2>
+                    <p class="text-sm text-ink-muted mb-4">Đơn hàng đã được chuyển tới bếp bánh. Chúng tôi sẽ gọi xác nhận trong vòng 15 phút.</p>
+                    <div class="inline-block px-5 py-2 rounded-full bg-cream-soft border border-gold font-bold text-crimson text-lg">
+                        Mã đơn hàng: ${HVX.escapeHtml(order.order_code)}
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4 p-4 rounded-2xl bg-cream-soft text-xs mb-6">
+                    <div><div class="text-ink-muted">Người nhận</div><div class="font-semibold mt-0.5">${HVX.escapeHtml(order.customer.name)} · ${HVX.escapeHtml(order.customer.phone)}</div></div>
+                    <div><div class="text-ink-muted">Phương thức thanh toán</div><div class="font-semibold mt-0.5">${HVX.escapeHtml(order.payment_method)}</div></div>
+                    <div class="md:col-span-2"><div class="text-ink-muted">Địa chỉ giao hàng</div><div class="font-semibold mt-0.5">${HVX.escapeHtml(order.customer.address)}</div></div>
+                </div>
+
+                <h6 class="font-bold text-sm mb-3">Chi tiết món bánh</h6>
+                <div class="space-y-2.5 text-xs mb-8">
+                    ${order.items.map(it => `
+                        <div class="flex justify-between gap-4 py-2 border-b border-crimson/10">
+                            <div><div class="font-semibold">${HVX.escapeHtml(it.name)} × ${it.quantity}</div><div class="text-ink-muted">${HVX.escapeHtml(it.variant)}</div></div>
+                            <div class="font-bold text-crimson whitespace-nowrap">${HVX.formatVnd(it.price * it.quantity)}</div>
+                        </div>
+                    `).join('')}
+                    <div class="flex justify-between pt-2"><span class="text-ink-muted">Phí vận chuyển</span><span>${order.shipping === 0 ? 'Miễn phí' : HVX.formatVnd(order.shipping)}</span></div>
+                    ${order.discount > 0 ? `<div class="flex justify-between text-emerald-700"><span>Giảm giá (${HVX.escapeHtml(order.voucher)})</span><span>-${HVX.formatVnd(order.discount)}</span></div>` : ''}
+                    <div class="flex justify-between text-lg font-bold text-crimson pt-3 border-t border-crimson/15"><span>Tổng thanh toán</span><span>${HVX.formatVnd(order.total)}</span></div>
+                </div>
+
+                <div class="flex flex-wrap justify-center gap-3">
+                    <a href="order-tracking.html?code=${encodeURIComponent(order.order_code)}" class="px-6 py-3 rounded-full bg-crimson text-white text-sm font-semibold hover:bg-crimson-dark transition"><i class="fa-solid fa-truck-fast mr-2"></i>Theo dõi đơn</a>
+                    <button type="button" onclick="window.print()" class="px-6 py-3 rounded-full border border-ink/25 text-ink text-sm font-semibold hover:border-crimson hover:text-crimson transition"><i class="fa-solid fa-print mr-1.5"></i>In phiếu đặt</button>
+                    <a href="products.html" class="px-6 py-3 rounded-full border border-crimson text-crimson text-sm font-semibold hover:bg-crimson hover:text-white transition">Tiếp tục mua sắm</a>
+                </div>
+            </div>
+        `;
+    }
+
+    if (summary.items.length === 0) {
+        mount.innerHTML = `
+            <div class="bg-cream-card border border-crimson/15 rounded-3xl p-12 text-center max-w-lg mx-auto">
+                <h3 class="font-serif text-3xl font-bold text-crimson mb-2">Giỏ hàng của bạn đang trống</h3>
+                <p class="text-sm text-ink-muted mb-6">Vui lòng chọn bánh trước khi tiến hành thanh toán.</p>
+                <a href="products.html" class="inline-flex px-6 py-3 rounded-full bg-crimson text-white text-sm font-semibold">Quay lại tiệm bánh</a>
+            </div>
+        `;
+        return;
+    }
+
+    const cities = ['Hà Nội', 'TP. Hồ Chí Minh', 'Đà Nẵng', 'Hải Phòng', 'Huế', 'Cần Thơ', 'Bắc Ninh', 'Hải Dương', 'Tỉnh thành khác'];
+    mount.innerHTML = `
+        <form id="checkoutForm" class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+            <div class="lg:col-span-7 space-y-6">
+                <div class="bg-cream-card border border-crimson/15 rounded-3xl p-6 shadow-sm">
+                    <h4 class="font-serif text-3xl font-bold text-crimson mb-5">1. Thông Tin Người Nhận</h4>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div><label class="block text-xs font-semibold mb-1.5">Họ và tên *</label><input type="text" id="coName" class="w-full px-3.5 py-2.5 rounded-xl border border-crimson/20 bg-white text-sm focus:outline-none focus:border-crimson" placeholder="Nguyễn Văn An" required></div>
+                        <div><label class="block text-xs font-semibold mb-1.5">Số điện thoại *</label><input type="tel" id="coPhone" class="w-full px-3.5 py-2.5 rounded-xl border border-crimson/20 bg-white text-sm focus:outline-none focus:border-crimson" placeholder="09xx xxx xxx" required></div>
+                        <div><label class="block text-xs font-semibold mb-1.5">Email (nhận hóa đơn)</label><input type="email" id="coEmail" class="w-full px-3.5 py-2.5 rounded-xl border border-crimson/20 bg-white text-sm focus:outline-none focus:border-crimson" placeholder="email@example.com"></div>
+                        <div>
+                            <label class="block text-xs font-semibold mb-1.5">Tỉnh / Thành phố *</label>
+                            <select id="coCity" class="w-full px-3.5 py-2.5 rounded-xl border border-crimson/20 bg-white text-sm focus:outline-none focus:border-crimson" required>
+                                <option value="">Chọn Tỉnh / Thành phố</option>
+                                ${cities.map(c => `<option value="${c}">${c}</option>`).join('')}
+                            </select>
+                        </div>
+                        <div class="sm:col-span-2"><label class="block text-xs font-semibold mb-1.5">Địa chỉ chi tiết (Số nhà, đường, phường/xã) *</label><input type="text" id="coAddress" class="w-full px-3.5 py-2.5 rounded-xl border border-crimson/20 bg-white text-sm focus:outline-none focus:border-crimson" placeholder="Số 38 Hàng Điếu, Hoàn Kiếm..." required></div>
+                        <div class="sm:col-span-2"><label class="block text-xs font-semibold mb-1.5">Ghi chú giao hàng</label><textarea id="coNote" rows="2" class="w-full px-3.5 py-2.5 rounded-xl border border-crimson/20 bg-white text-sm focus:outline-none focus:border-crimson" placeholder="Ví dụ: Giao trước 17h, gọi điện trước khi đến..."></textarea></div>
+                    </div>
+                </div>
+
+                <div class="bg-cream-card border border-crimson/15 rounded-3xl p-6 shadow-sm">
+                    <h4 class="font-serif text-3xl font-bold text-crimson mb-5">2. Phương Thức Thanh Toán</h4>
+                    <div class="space-y-3">
+                        <label class="js-pay-lbl flex items-start gap-3 p-4 rounded-2xl border-2 border-crimson bg-crimson-soft cursor-pointer transition">
+                            <input type="radio" name="payment_method" value="Thanh toán khi nhận hàng (COD)" class="mt-1 accent-crimson" checked>
+                            <div><div class="font-semibold text-sm"><i class="fa-solid fa-money-bill-wave text-crimson mr-2"></i>Thanh toán khi nhận hàng (COD)</div><div class="text-xs text-ink-muted">Kiểm tra nguyên vẹn hộp bánh trước khi thanh toán.</div></div>
+                        </label>
+                        <label class="js-pay-lbl flex items-start gap-3 p-4 rounded-2xl border-2 border-crimson/15 bg-white hover:border-crimson cursor-pointer transition">
+                            <input type="radio" name="payment_method" value="Chuyển khoản ngân hàng (VietQR)" class="mt-1 accent-crimson">
+                            <div><div class="font-semibold text-sm"><i class="fa-solid fa-qrcode text-crimson mr-2"></i>Chuyển khoản ngân hàng (VietQR)</div><div class="text-xs text-ink-muted">MB Bank · STK: 8686 9868 1986 · Chủ TK: TIEM BANH HUONG VI XUA.</div></div>
+                        </label>
+                        <label class="js-pay-lbl flex items-start gap-3 p-4 rounded-2xl border-2 border-crimson/15 bg-white hover:border-crimson cursor-pointer transition">
+                            <input type="radio" name="payment_method" value="Ví điện tử MoMo / VNPay" class="mt-1 accent-crimson">
+                            <div><div class="font-semibold text-sm"><i class="fa-solid fa-wallet text-crimson mr-2"></i>Ví điện tử MoMo / VNPay</div><div class="text-xs text-ink-muted">Nhanh chóng, xác nhận đơn tức thì.</div></div>
+                        </label>
+                    </div>
+                </div>
+            </div>
+
+            <div class="lg:col-span-5">
+                <div class="bg-cream-card border border-crimson/15 rounded-3xl p-6 shadow-sm lg:sticky lg:top-24">
+                    <h4 class="font-serif text-3xl font-bold text-crimson mb-4">Đơn Hàng Của Bạn</h4>
+                    <div class="space-y-3 max-h-72 overflow-y-auto pb-4 mb-4 border-b border-crimson/10">
+                        ${summary.items.map(it => `
+                            <div class="flex gap-3 items-start">
+                                <img src="${HVX.escapeHtml(it.image)}" alt="${HVX.escapeHtml(it.name)}" class="w-14 h-14 rounded-xl object-cover shrink-0">
+                                <div class="flex-1 text-xs">
+                                    <div class="font-semibold text-ink">${HVX.escapeHtml(it.name)}</div>
+                                    <div class="text-ink-muted line-clamp-2">${HVX.escapeHtml(it.variant)}</div>
+                                    <div class="flex justify-between mt-1"><span class="text-ink-muted">SL: ${it.quantity}</span><span class="font-bold text-crimson">${HVX.formatVnd(it.price * it.quantity)}</span></div>
+                                </div>
+                            </div>
+                        `).join('')}
+                    </div>
+                    <div class="space-y-2 text-xs pb-4 border-b border-crimson/10">
+                        <div class="flex justify-between"><span class="text-ink-muted">Tạm tính</span><span>${HVX.formatVnd(summary.subtotal)}</span></div>
+                        <div class="flex justify-between"><span class="text-ink-muted">Phí vận chuyển</span><span>${summary.shipping === 0 ? '<span class="text-emerald-700 font-semibold">Miễn phí</span>' : HVX.formatVnd(summary.shipping)}</span></div>
+                        ${summary.discount > 0 ? `<div class="flex justify-between text-emerald-700"><span>Mã ưu đãi (${HVX.escapeHtml(summary.voucher.code)})</span><span>-${HVX.formatVnd(summary.discount)}</span></div>` : ''}
+                    </div>
+                    <div class="flex justify-between items-center my-4">
+                        <span class="font-bold text-base">Tổng cộng</span>
+                        <span class="text-2xl font-bold text-crimson">${HVX.formatVnd(summary.total)}</span>
+                    </div>
+                    <button type="submit" class="w-full py-3.5 rounded-full bg-gradient-to-r from-crimson to-crimson-dark text-white text-sm font-semibold hover:shadow-lg transition btn-shimmer mb-2">
+                        <i class="fa-solid fa-circle-check mr-2"></i>Xác nhận đặt bánh
+                    </button>
+                    <a href="cart.html" class="block text-center text-xs text-ink-muted hover:text-crimson">← Quay lại chỉnh sửa giỏ hàng</a>
+                </div>
+            </div>
+        </form>
+    `;
+
+    document.querySelectorAll('input[name="payment_method"]').forEach(r => {
+        r.addEventListener('change', () => {
+            document.querySelectorAll('.js-pay-lbl').forEach(l => { l.classList.remove('border-crimson', 'bg-crimson-soft'); l.classList.add('border-crimson/15', 'bg-white'); });
+            r.closest('.js-pay-lbl')?.classList.remove('border-crimson/15', 'bg-white');
+            r.closest('.js-pay-lbl')?.classList.add('border-crimson', 'bg-crimson-soft');
+        });
+    });
+
+    document.getElementById('checkoutForm').addEventListener('submit', async (e) => {
+        e.preventDefault();
+        const phone = document.getElementById('coPhone').value.trim();
+        if (!/^[0-9\s\+\-\.]{9,15}$/.test(phone)) { HVX.showToast('Số điện thoại chưa đúng định dạng (9–15 chữ số).', false); return; }
+        const existingOrders = HVX.getAllOrders();
+        const order = {
+            order_code: `HVX-${new Date().getFullYear()}${String(existingOrders.length + 1).padStart(4, '0')}`,
+            created_at: new Date().toISOString().slice(0, 19).replace('T', ' '),
+            status: 'Đã tiếp nhận đơn',
+            status_step: 1,
+            customer: {
+                name: document.getElementById('coName').value.trim(),
+                phone,
+                email: document.getElementById('coEmail').value.trim(),
+                address: `${document.getElementById('coAddress').value.trim()}, ${document.getElementById('coCity').value}`,
+                note: document.getElementById('coNote').value.trim()
+            },
+            payment_method: document.querySelector('input[name="payment_method"]:checked')?.value || 'COD',
+            items: summary.items.map(it => ({ name: it.name, variant: it.variant, price: it.price, quantity: it.quantity, image: it.image })),
+            subtotal: summary.subtotal, shipping: summary.shipping, discount: summary.discount,
+            voucher: summary.voucher ? summary.voucher.code : null, total: summary.total
+        };
+        const payload = {
+            customer: order.customer, payment_method: order.payment_method, voucher: order.voucher,
+            lines: summary.items.map(it => ({ product_id: it.product_id, variant: it.variant, quantity: it.quantity, name: it.name, box_type: it.box_type, include_tea: it.include_tea, cake_ids: it.cake_ids }))
+        };
+        const btn = e.target.querySelector('button[type="submit"]');
+        btn.disabled = true;
+        try {
+            const saved = await HVX.placeOrder(payload, order);
+            HVX.clearCart();
+            renderReceipt(saved);
+        } catch (err) {
+            btn.disabled = false;
+            HVX.showToast(err.message || 'Không đặt được đơn, vui lòng thử lại.', false);
+            return;
+        }
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+});
+</script>
+</body>
+</html>

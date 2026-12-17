@@ -1,0 +1,26 @@
+-- Cột khoá để truy vấn; `data` giữ nguyên JSON gốc của từng bản ghi để front-end dùng lại không đổi.
+CREATE TABLE IF NOT EXISTS settings   (key TEXT PRIMARY KEY, value TEXT NOT NULL);
+CREATE TABLE IF NOT EXISTS categories (slug TEXT PRIMARY KEY, name TEXT NOT NULL);
+CREATE TABLE IF NOT EXISTS regions    (slug TEXT PRIMARY KEY, name TEXT NOT NULL);
+CREATE TABLE IF NOT EXISTS vouchers   (code TEXT PRIMARY KEY, type TEXT NOT NULL, value INTEGER NOT NULL,
+  max_discount INTEGER NOT NULL, min_order INTEGER NOT NULL, label TEXT NOT NULL);
+CREATE TABLE IF NOT EXISTS products (
+  id TEXT PRIMARY KEY, slug TEXT UNIQUE NOT NULL, name TEXT NOT NULL,
+  category TEXT REFERENCES categories(slug), region TEXT REFERENCES regions(slug),
+  price INTEGER NOT NULL, featured INTEGER NOT NULL DEFAULT 0, data TEXT NOT NULL);
+CREATE TABLE IF NOT EXISTS blog_posts (slug TEXT PRIMARY KEY, title TEXT NOT NULL, date TEXT NOT NULL, data TEXT NOT NULL);
+CREATE TABLE IF NOT EXISTS reviews (
+  id TEXT PRIMARY KEY, product_slug TEXT NOT NULL REFERENCES products(slug), name TEXT NOT NULL,
+  rating INTEGER NOT NULL CHECK (rating BETWEEN 1 AND 5), comment TEXT NOT NULL, date TEXT NOT NULL);
+CREATE TABLE IF NOT EXISTS users (
+  id INTEGER PRIMARY KEY AUTOINCREMENT, email TEXT UNIQUE NOT NULL, name TEXT NOT NULL, phone TEXT,
+  password_hash TEXT NOT NULL, created_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP);
+CREATE TABLE IF NOT EXISTS sessions (token_hash TEXT PRIMARY KEY, user_id INTEGER NOT NULL REFERENCES users(id) ON DELETE CASCADE, expires_at INTEGER NOT NULL);
+CREATE TABLE IF NOT EXISTS orders (
+  order_code TEXT PRIMARY KEY, created_at TEXT NOT NULL, status TEXT NOT NULL, status_step INTEGER NOT NULL,
+  customer TEXT NOT NULL, payment_method TEXT NOT NULL, items TEXT NOT NULL,
+  subtotal INTEGER NOT NULL, shipping INTEGER NOT NULL, discount INTEGER NOT NULL,
+  voucher TEXT, total INTEGER NOT NULL, is_demo INTEGER NOT NULL DEFAULT 0,
+  user_id INTEGER REFERENCES users(id));
+CREATE TABLE IF NOT EXISTS contacts (
+  id TEXT PRIMARY KEY, name TEXT NOT NULL, phone TEXT, email TEXT, subject TEXT, message TEXT NOT NULL, created_at TEXT NOT NULL);
