@@ -1,0 +1,4227 @@
+[
+  {
+    "_id": 1,
+    "ten_san_pham": "Bánh Chưng Truyền Thống",
+    "slug": "banh-chung-truyen-thong",
+    "gia": {
+      "$numberDecimal": "165000.00"
+    },
+    "sku": "HVX-0001",
+    "so_luong_ton_kho": 17,
+    "noi_bat": false,
+    "so_lan_xem": 261,
+    "trang_thai": "hien",
+    "hinh_chinh": "/images/products/banh-chung-truyen-thong.jpg",
+    "id_danh_muc": 2,
+    "id_thuong_hieu": 33,
+    "mo_ta_ngan": "Bánh Chưng Truyền Thống làm thủ công từ nếp cái hoa vàng, đậu xanh, thịt ba chỉ.",
+    "mo_ta_dai": "Bánh Chưng Truyền Thống mang hương vị Bắc Bộ xưa, làm thủ công mỗi ngày từ nếp cái hoa vàng, đậu xanh, thịt ba chỉ. Phù hợp trung thu.",
+    "mui_huong_chinh": "nếp cái hoa vàng",
+    "huong_dan_su_dung": "Dùng ngay hoặc hâm nóng nhẹ, dùng kèm trà nóng.",
+    "canh_bao_an_toan": "Không dùng khi bánh có mùi lạ hoặc nấm mốc.",
+    "thanh_phan_tong_quan": "nếp cái hoa vàng, đậu xanh, thịt ba chỉ",
+    "ghi_chu_bao_quan": "Bảo quản nơi khô mát, sau khi mở nên dùng trong 3 ngày; ngăn mát 14 ngày.",
+    "do_toa_mui": "manh",
+    "tao_cam_xuc": [
+      "trang trọng",
+      "vui vẻ"
+    ],
+    "dip_su_dung": [
+      "Trung Thu",
+      "Quà Biếu"
+    ],
+    "mua_phu_hop": [
+      "Thu"
+    ],
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 2,
+    "ten_san_pham": "Bánh Tét Truyền Thống",
+    "slug": "banh-tet-truyen-thong",
+    "gia": {
+      "$numberDecimal": "600000.00"
+    },
+    "sku": "HVX-0002",
+    "so_luong_ton_kho": 186,
+    "noi_bat": false,
+    "so_lan_xem": 152,
+    "trang_thai": "hien",
+    "hinh_chinh": "/images/products/banh-tet-truyen-thong.jpg",
+    "id_danh_muc": 5,
+    "id_thuong_hieu": 84,
+    "mo_ta_ngan": "Bánh Tét Truyền Thống làm thủ công từ nếp, chuối, đậu xanh.",
+    "mo_ta_dai": "Bánh Tét Truyền Thống mang hương vị Nam Bộ xưa, làm thủ công mỗi ngày từ nếp, chuối, đậu xanh. Phù hợp tết nguyên đán.",
+    "mui_huong_chinh": "nếp",
+    "huong_dan_su_dung": "Dùng ngay hoặc hâm nóng nhẹ, dùng kèm trà nóng.",
+    "canh_bao_an_toan": "Không dùng khi bánh có mùi lạ hoặc nấm mốc.",
+    "thanh_phan_tong_quan": "nếp, chuối, đậu xanh",
+    "ghi_chu_bao_quan": "Bảo quản nơi khô mát, sau khi mở nên dùng trong 3 ngày; ngăn mát 14 ngày.",
+    "do_toa_mui": "manh",
+    "tao_cam_xuc": [
+      "vui vẻ",
+      "hoài niệm"
+    ],
+    "dip_su_dung": [
+      "Tết Nguyên Đán",
+      "Cúng Gia Tiên"
+    ],
+    "mua_phu_hop": [
+      "Xuân",
+      "Đông"
+    ],
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 3,
+    "ten_san_pham": "Bánh Pía Truyền Thống",
+    "slug": "banh-pia-truyen-thong",
+    "gia": {
+      "$numberDecimal": "615000.00"
+    },
+    "sku": "HVX-0003",
+    "so_luong_ton_kho": 165,
+    "noi_bat": false,
+    "so_lan_xem": 1119,
+    "trang_thai": "hien",
+    "hinh_chinh": "/images/products/banh-pia-truyen-thong.jpg",
+    "id_danh_muc": 12,
+    "id_thuong_hieu": 23,
+    "mo_ta_ngan": "Bánh Pía Truyền Thống làm thủ công từ đậu xanh, sầu riêng, trứng muối.",
+    "mo_ta_dai": "Bánh Pía Truyền Thống mang hương vị Nam Bộ xưa, làm thủ công mỗi ngày từ đậu xanh, sầu riêng, trứng muối. Phù hợp trà chiều.",
+    "mui_huong_chinh": "đậu xanh",
+    "huong_dan_su_dung": "Dùng ngay hoặc hâm nóng nhẹ, dùng kèm trà nóng.",
+    "canh_bao_an_toan": "Không dùng khi bánh có mùi lạ hoặc nấm mốc.",
+    "thanh_phan_tong_quan": "đậu xanh, sầu riêng, trứng muối",
+    "ghi_chu_bao_quan": "Bảo quản nơi khô mát, sau khi mở nên dùng trong 3 ngày; ngăn mát 14 ngày.",
+    "do_toa_mui": "manh",
+    "tao_cam_xuc": [
+      "hoài niệm",
+      "vui vẻ"
+    ],
+    "dip_su_dung": [
+      "Trà Chiều",
+      "Tiếp Khách"
+    ],
+    "mua_phu_hop": [
+      "Thu",
+      "Đông"
+    ],
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 4,
+    "ten_san_pham": "Bánh Dẻo Truyền Thống",
+    "slug": "banh-deo-truyen-thong",
+    "gia": {
+      "$numberDecimal": "450000.00"
+    },
+    "sku": "HVX-0004",
+    "so_luong_ton_kho": 64,
+    "noi_bat": false,
+    "so_lan_xem": 1706,
+    "trang_thai": "hien",
+    "hinh_chinh": "/images/products/banh-deo-truyen-thong.jpg",
+    "id_danh_muc": 15,
+    "id_thuong_hieu": 94,
+    "mo_ta_ngan": "Bánh Dẻo Truyền Thống làm thủ công từ bột nếp rang, đường, hương bưởi.",
+    "mo_ta_dai": "Bánh Dẻo Truyền Thống mang hương vị Bắc Bộ xưa, làm thủ công mỗi ngày từ bột nếp rang, đường, hương bưởi. Phù hợp đám cưới.",
+    "mui_huong_chinh": "bột nếp rang",
+    "huong_dan_su_dung": "Dùng ngay hoặc hâm nóng nhẹ, dùng kèm trà nóng.",
+    "canh_bao_an_toan": "Không dùng khi bánh có mùi lạ hoặc nấm mốc.",
+    "thanh_phan_tong_quan": "bột nếp rang, đường, hương bưởi",
+    "ghi_chu_bao_quan": "Bảo quản nơi khô mát, sau khi mở nên dùng trong 3 ngày; ngăn mát 14 ngày.",
+    "do_toa_mui": "vua",
+    "tao_cam_xuc": [
+      "vui vẻ",
+      "ấm áp"
+    ],
+    "dip_su_dung": [
+      "Đám Cưới",
+      "Lễ Hỏi"
+    ],
+    "mua_phu_hop": [
+      "Xuân",
+      "Hè",
+      "Thu",
+      "Đông"
+    ],
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 5,
+    "ten_san_pham": "Bánh Nướng Truyền Thống",
+    "slug": "banh-nuong-truyen-thong",
+    "gia": {
+      "$numberDecimal": "65000.00"
+    },
+    "sku": "HVX-0005",
+    "so_luong_ton_kho": 103,
+    "noi_bat": false,
+    "so_lan_xem": 201,
+    "trang_thai": "hien",
+    "hinh_chinh": "/images/products/banh-nuong-truyen-thong.jpg",
+    "id_danh_muc": 18,
+    "id_thuong_hieu": 81,
+    "mo_ta_ngan": "Bánh Nướng Truyền Thống làm thủ công từ hạt sen, trứng muối, mứt bí.",
+    "mo_ta_dai": "Bánh Nướng Truyền Thống mang hương vị Bắc Bộ xưa, làm thủ công mỗi ngày từ hạt sen, trứng muối, mứt bí. Phù hợp trung thu.",
+    "mui_huong_chinh": "hạt sen",
+    "huong_dan_su_dung": "Dùng ngay hoặc hâm nóng nhẹ, dùng kèm trà nóng.",
+    "canh_bao_an_toan": "Không dùng khi bánh có mùi lạ hoặc nấm mốc.",
+    "thanh_phan_tong_quan": "hạt sen, trứng muối, mứt bí",
+    "ghi_chu_bao_quan": "Bảo quản nơi khô mát, sau khi mở nên dùng trong 3 ngày; ngăn mát 14 ngày.",
+    "do_toa_mui": "manh",
+    "tao_cam_xuc": [
+      "ấm áp",
+      "thư thái"
+    ],
+    "dip_su_dung": [
+      "Trung Thu",
+      "Quà Biếu"
+    ],
+    "mua_phu_hop": [
+      "Thu"
+    ],
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 6,
+    "ten_san_pham": "Bánh Cốm Truyền Thống",
+    "slug": "banh-com-truyen-thong",
+    "gia": {
+      "$numberDecimal": "460000.00"
+    },
+    "sku": "HVX-0006",
+    "so_luong_ton_kho": 70,
+    "noi_bat": false,
+    "so_lan_xem": 1148,
+    "trang_thai": "hien",
+    "hinh_chinh": "/images/products/banh-com-truyen-thong.jpg",
+    "id_danh_muc": 21,
+    "id_thuong_hieu": 64,
+    "mo_ta_ngan": "Bánh Cốm Truyền Thống làm thủ công từ cốm Vòng, đậu xanh, dừa.",
+    "mo_ta_dai": "Bánh Cốm Truyền Thống mang hương vị Bắc Bộ xưa, làm thủ công mỗi ngày từ cốm Vòng, đậu xanh, dừa. Phù hợp tết nguyên đán.",
+    "mui_huong_chinh": "cốm Vòng",
+    "huong_dan_su_dung": "Dùng ngay hoặc hâm nóng nhẹ, dùng kèm trà nóng.",
+    "canh_bao_an_toan": "Không dùng khi bánh có mùi lạ hoặc nấm mốc.",
+    "thanh_phan_tong_quan": "cốm Vòng, đậu xanh, dừa",
+    "ghi_chu_bao_quan": "Bảo quản nơi khô mát, sau khi mở nên dùng trong 3 ngày; ngăn mát 14 ngày.",
+    "do_toa_mui": "vua",
+    "tao_cam_xuc": [
+      "thư thái",
+      "trang trọng"
+    ],
+    "dip_su_dung": [
+      "Tết Nguyên Đán",
+      "Cúng Gia Tiên"
+    ],
+    "mua_phu_hop": [
+      "Xuân",
+      "Đông"
+    ],
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 7,
+    "ten_san_pham": "Bánh Phu Thê Truyền Thống",
+    "slug": "banh-phu-the-truyen-thong",
+    "gia": {
+      "$numberDecimal": "75000.00"
+    },
+    "sku": "HVX-0007",
+    "so_luong_ton_kho": 191,
+    "noi_bat": true,
+    "so_lan_xem": 1427,
+    "trang_thai": "hien",
+    "hinh_chinh": "/images/products/banh-phu-the-truyen-thong.jpg",
+    "id_danh_muc": 28,
+    "id_thuong_hieu": 7,
+    "mo_ta_ngan": "Bánh Phu Thê Truyền Thống làm thủ công từ bột gạo, đậu xanh, dừa nạo.",
+    "mo_ta_dai": "Bánh Phu Thê Truyền Thống mang hương vị Bắc Bộ xưa, làm thủ công mỗi ngày từ bột gạo, đậu xanh, dừa nạo. Phù hợp trà chiều.",
+    "mui_huong_chinh": "bột gạo",
+    "huong_dan_su_dung": "Dùng ngay hoặc hâm nóng nhẹ, dùng kèm trà nóng.",
+    "canh_bao_an_toan": "Không dùng khi bánh có mùi lạ hoặc nấm mốc.",
+    "thanh_phan_tong_quan": "bột gạo, đậu xanh, dừa nạo",
+    "ghi_chu_bao_quan": "Bảo quản nơi khô mát, sau khi mở nên dùng trong 3 ngày; ngăn mát 14 ngày.",
+    "do_toa_mui": "vua",
+    "tao_cam_xuc": [
+      "trang trọng",
+      "thư thái"
+    ],
+    "dip_su_dung": [
+      "Trà Chiều",
+      "Tiếp Khách"
+    ],
+    "mua_phu_hop": [
+      "Thu",
+      "Đông"
+    ],
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 8,
+    "ten_san_pham": "Bánh Đậu Xanh Truyền Thống",
+    "slug": "banh-dau-xanh-truyen-thong",
+    "gia": {
+      "$numberDecimal": "390000.00"
+    },
+    "sku": "HVX-0008",
+    "so_luong_ton_kho": 158,
+    "noi_bat": false,
+    "so_lan_xem": 862,
+    "trang_thai": "hien",
+    "hinh_chinh": "/images/products/banh-dau-xanh-truyen-thong.jpg",
+    "id_danh_muc": 31,
+    "id_thuong_hieu": 38,
+    "mo_ta_ngan": "Bánh Đậu Xanh Truyền Thống làm thủ công từ đậu xanh, đường, dầu thực vật.",
+    "mo_ta_dai": "Bánh Đậu Xanh Truyền Thống mang hương vị Bắc Bộ xưa, làm thủ công mỗi ngày từ đậu xanh, đường, dầu thực vật. Phù hợp đám cưới.",
+    "mui_huong_chinh": "đậu xanh",
+    "huong_dan_su_dung": "Dùng ngay hoặc hâm nóng nhẹ, dùng kèm trà nóng.",
+    "canh_bao_an_toan": "Không dùng khi bánh có mùi lạ hoặc nấm mốc.",
+    "thanh_phan_tong_quan": "đậu xanh, đường, dầu thực vật",
+    "ghi_chu_bao_quan": "Bảo quản nơi khô mát, sau khi mở nên dùng trong 3 ngày; ngăn mát 14 ngày.",
+    "do_toa_mui": "vua",
+    "tao_cam_xuc": [
+      "vui vẻ",
+      "trang trọng"
+    ],
+    "dip_su_dung": [
+      "Đám Cưới",
+      "Lễ Hỏi"
+    ],
+    "mua_phu_hop": [
+      "Xuân",
+      "Hè",
+      "Thu",
+      "Đông"
+    ],
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 9,
+    "ten_san_pham": "Bánh Gai Truyền Thống",
+    "slug": "banh-gai-truyen-thong",
+    "gia": {
+      "$numberDecimal": "325000.00"
+    },
+    "sku": "HVX-0009",
+    "so_luong_ton_kho": 127,
+    "noi_bat": false,
+    "so_lan_xem": 157,
+    "trang_thai": "hien",
+    "hinh_chinh": "/images/products/banh-gai-truyen-thong.jpg",
+    "id_danh_muc": 34,
+    "id_thuong_hieu": 45,
+    "mo_ta_ngan": "Bánh Gai Truyền Thống làm thủ công từ lá gai, đậu xanh, mỡ phần.",
+    "mo_ta_dai": "Bánh Gai Truyền Thống mang hương vị Bắc Bộ xưa, làm thủ công mỗi ngày từ lá gai, đậu xanh, mỡ phần. Phù hợp trung thu.",
+    "mui_huong_chinh": "lá gai",
+    "huong_dan_su_dung": "Dùng ngay hoặc hâm nóng nhẹ, dùng kèm trà nóng.",
+    "canh_bao_an_toan": "Không dùng khi bánh có mùi lạ hoặc nấm mốc.",
+    "thanh_phan_tong_quan": "lá gai, đậu xanh, mỡ phần",
+    "ghi_chu_bao_quan": "Bảo quản nơi khô mát, sau khi mở nên dùng trong 3 ngày; ngăn mát 14 ngày.",
+    "do_toa_mui": "manh",
+    "tao_cam_xuc": [
+      "ấm áp",
+      "sum vầy"
+    ],
+    "dip_su_dung": [
+      "Trung Thu",
+      "Quà Biếu"
+    ],
+    "mua_phu_hop": [
+      "Thu"
+    ],
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 10,
+    "ten_san_pham": "Bánh Ít Truyền Thống",
+    "slug": "banh-it-truyen-thong",
+    "gia": {
+      "$numberDecimal": "320000.00"
+    },
+    "sku": "HVX-0010",
+    "so_luong_ton_kho": 28,
+    "noi_bat": false,
+    "so_lan_xem": 912,
+    "trang_thai": "hien",
+    "hinh_chinh": "/images/products/banh-it-truyen-thong.jpg",
+    "id_danh_muc": 37,
+    "id_thuong_hieu": 60,
+    "mo_ta_ngan": "Bánh Ít Truyền Thống làm thủ công từ nếp, nhân dừa, lá chuối.",
+    "mo_ta_dai": "Bánh Ít Truyền Thống mang hương vị Trung Bộ xưa, làm thủ công mỗi ngày từ nếp, nhân dừa, lá chuối. Phù hợp tết nguyên đán.",
+    "mui_huong_chinh": "nếp",
+    "huong_dan_su_dung": "Dùng ngay hoặc hâm nóng nhẹ, dùng kèm trà nóng.",
+    "canh_bao_an_toan": "Không dùng khi bánh có mùi lạ hoặc nấm mốc.",
+    "thanh_phan_tong_quan": "nếp, nhân dừa, lá chuối",
+    "ghi_chu_bao_quan": "Bảo quản nơi khô mát, sau khi mở nên dùng trong 3 ngày; ngăn mát 14 ngày.",
+    "do_toa_mui": "nhe",
+    "tao_cam_xuc": [
+      "vui vẻ",
+      "ấm áp"
+    ],
+    "dip_su_dung": [
+      "Tết Nguyên Đán",
+      "Cúng Gia Tiên"
+    ],
+    "mua_phu_hop": [
+      "Xuân",
+      "Đông"
+    ],
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 11,
+    "ten_san_pham": "Bánh Bèo Truyền Thống",
+    "slug": "banh-beo-truyen-thong",
+    "gia": {
+      "$numberDecimal": "615000.00"
+    },
+    "sku": "HVX-0011",
+    "so_luong_ton_kho": 81,
+    "noi_bat": false,
+    "so_lan_xem": 631,
+    "trang_thai": "hien",
+    "hinh_chinh": "/images/products/banh-beo-truyen-thong.jpg",
+    "id_danh_muc": 44,
+    "id_thuong_hieu": 51,
+    "mo_ta_ngan": "Bánh Bèo Truyền Thống làm thủ công từ bột gạo, tôm chấy, mỡ hành.",
+    "mo_ta_dai": "Bánh Bèo Truyền Thống mang hương vị Trung Bộ xưa, làm thủ công mỗi ngày từ bột gạo, tôm chấy, mỡ hành. Phù hợp trà chiều.",
+    "mui_huong_chinh": "bột gạo",
+    "huong_dan_su_dung": "Dùng ngay hoặc hâm nóng nhẹ, dùng kèm trà nóng.",
+    "canh_bao_an_toan": "Không dùng khi bánh có mùi lạ hoặc nấm mốc.",
+    "thanh_phan_tong_quan": "bột gạo, tôm chấy, mỡ hành",
+    "ghi_chu_bao_quan": "Bảo quản nơi khô mát, sau khi mở nên dùng trong 3 ngày; ngăn mát 14 ngày.",
+    "do_toa_mui": "vua",
+    "tao_cam_xuc": [
+      "trang trọng",
+      "thư thái"
+    ],
+    "dip_su_dung": [
+      "Trà Chiều",
+      "Tiếp Khách"
+    ],
+    "mua_phu_hop": [
+      "Thu",
+      "Đông"
+    ],
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 12,
+    "ten_san_pham": "Bánh Nậm Truyền Thống",
+    "slug": "banh-nam-truyen-thong",
+    "gia": {
+      "$numberDecimal": "530000.00"
+    },
+    "sku": "HVX-0012",
+    "so_luong_ton_kho": 16,
+    "noi_bat": false,
+    "so_lan_xem": 402,
+    "trang_thai": "hien",
+    "hinh_chinh": "/images/products/banh-nam-truyen-thong.jpg",
+    "id_danh_muc": 47,
+    "id_thuong_hieu": 34,
+    "mo_ta_ngan": "Bánh Nậm Truyền Thống làm thủ công từ bột gạo, tôm, thịt băm.",
+    "mo_ta_dai": "Bánh Nậm Truyền Thống mang hương vị Trung Bộ xưa, làm thủ công mỗi ngày từ bột gạo, tôm, thịt băm. Phù hợp đám cưới.",
+    "mui_huong_chinh": "bột gạo",
+    "huong_dan_su_dung": "Dùng ngay hoặc hâm nóng nhẹ, dùng kèm trà nóng.",
+    "canh_bao_an_toan": "Không dùng khi bánh có mùi lạ hoặc nấm mốc.",
+    "thanh_phan_tong_quan": "bột gạo, tôm, thịt băm",
+    "ghi_chu_bao_quan": "Bảo quản nơi khô mát, sau khi mở nên dùng trong 3 ngày; ngăn mát 14 ngày.",
+    "do_toa_mui": "vua",
+    "tao_cam_xuc": [
+      "sum vầy",
+      "ấm áp"
+    ],
+    "dip_su_dung": [
+      "Đám Cưới",
+      "Lễ Hỏi"
+    ],
+    "mua_phu_hop": [
+      "Xuân",
+      "Hè",
+      "Thu",
+      "Đông"
+    ],
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 13,
+    "ten_san_pham": "Bánh Ram Truyền Thống",
+    "slug": "banh-ram-truyen-thong",
+    "gia": {
+      "$numberDecimal": "265000.00"
+    },
+    "sku": "HVX-0013",
+    "so_luong_ton_kho": 179,
+    "noi_bat": false,
+    "so_lan_xem": 1473,
+    "trang_thai": "hien",
+    "hinh_chinh": "/images/products/banh-ram-truyen-thong.jpg",
+    "id_danh_muc": 50,
+    "id_thuong_hieu": 81,
+    "mo_ta_ngan": "Bánh Ram Truyền Thống làm thủ công từ bột nếp, tôm thịt, dầu ăn.",
+    "mo_ta_dai": "Bánh Ram Truyền Thống mang hương vị Trung Bộ xưa, làm thủ công mỗi ngày từ bột nếp, tôm thịt, dầu ăn. Phù hợp trung thu.",
+    "mui_huong_chinh": "bột nếp",
+    "huong_dan_su_dung": "Dùng ngay hoặc hâm nóng nhẹ, dùng kèm trà nóng.",
+    "canh_bao_an_toan": "Không dùng khi bánh có mùi lạ hoặc nấm mốc.",
+    "thanh_phan_tong_quan": "bột nếp, tôm thịt, dầu ăn",
+    "ghi_chu_bao_quan": "Bảo quản nơi khô mát, sau khi mở nên dùng trong 3 ngày; ngăn mát 14 ngày.",
+    "do_toa_mui": "nhe",
+    "tao_cam_xuc": [
+      "ấm áp",
+      "sum vầy"
+    ],
+    "dip_su_dung": [
+      "Trung Thu",
+      "Quà Biếu"
+    ],
+    "mua_phu_hop": [
+      "Thu"
+    ],
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 14,
+    "ten_san_pham": "Bánh In Truyền Thống",
+    "slug": "banh-in-truyen-thong",
+    "gia": {
+      "$numberDecimal": "180000.00"
+    },
+    "sku": "HVX-0014",
+    "so_luong_ton_kho": 70,
+    "noi_bat": false,
+    "so_lan_xem": 1972,
+    "trang_thai": "hien",
+    "hinh_chinh": "/images/products/banh-in-truyen-thong.jpg",
+    "id_danh_muc": 53,
+    "id_thuong_hieu": 60,
+    "mo_ta_ngan": "Bánh In Truyền Thống làm thủ công từ bột nếp, đường, mè.",
+    "mo_ta_dai": "Bánh In Truyền Thống mang hương vị Nam Bộ xưa, làm thủ công mỗi ngày từ bột nếp, đường, mè. Phù hợp tết nguyên đán.",
+    "mui_huong_chinh": "bột nếp",
+    "huong_dan_su_dung": "Dùng ngay hoặc hâm nóng nhẹ, dùng kèm trà nóng.",
+    "canh_bao_an_toan": "Không dùng khi bánh có mùi lạ hoặc nấm mốc.",
+    "thanh_phan_tong_quan": "bột nếp, đường, mè",
+    "ghi_chu_bao_quan": "Bảo quản nơi khô mát, sau khi mở nên dùng trong 3 ngày; ngăn mát 14 ngày.",
+    "do_toa_mui": "nhe",
+    "tao_cam_xuc": [
+      "thư thái",
+      "hoài niệm"
+    ],
+    "dip_su_dung": [
+      "Tết Nguyên Đán",
+      "Cúng Gia Tiên"
+    ],
+    "mua_phu_hop": [
+      "Xuân",
+      "Đông"
+    ],
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 15,
+    "ten_san_pham": "Bánh Tổ Truyền Thống",
+    "slug": "banh-to-truyen-thong",
+    "gia": {
+      "$numberDecimal": "355000.00"
+    },
+    "sku": "HVX-0015",
+    "so_luong_ton_kho": 23,
+    "noi_bat": false,
+    "so_lan_xem": 1115,
+    "trang_thai": "hien",
+    "hinh_chinh": "/images/products/banh-to-truyen-thong.jpg",
+    "id_danh_muc": 60,
+    "id_thuong_hieu": 63,
+    "mo_ta_ngan": "Bánh Tổ Truyền Thống làm thủ công từ nếp, đường thốt nốt, mè.",
+    "mo_ta_dai": "Bánh Tổ Truyền Thống mang hương vị Nam Bộ xưa, làm thủ công mỗi ngày từ nếp, đường thốt nốt, mè. Phù hợp trà chiều.",
+    "mui_huong_chinh": "nếp",
+    "huong_dan_su_dung": "Dùng ngay hoặc hâm nóng nhẹ, dùng kèm trà nóng.",
+    "canh_bao_an_toan": "Không dùng khi bánh có mùi lạ hoặc nấm mốc.",
+    "thanh_phan_tong_quan": "nếp, đường thốt nốt, mè",
+    "ghi_chu_bao_quan": "Bảo quản nơi khô mát, sau khi mở nên dùng trong 3 ngày; ngăn mát 14 ngày.",
+    "do_toa_mui": "vua",
+    "tao_cam_xuc": [
+      "ấm áp",
+      "sum vầy"
+    ],
+    "dip_su_dung": [
+      "Trà Chiều",
+      "Tiếp Khách"
+    ],
+    "mua_phu_hop": [
+      "Thu",
+      "Đông"
+    ],
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 16,
+    "ten_san_pham": "Bánh Lọt Truyền Thống",
+    "slug": "banh-lot-truyen-thong",
+    "gia": {
+      "$numberDecimal": "590000.00"
+    },
+    "sku": "HVX-0016",
+    "so_luong_ton_kho": 110,
+    "noi_bat": true,
+    "so_lan_xem": 662,
+    "trang_thai": "hien",
+    "hinh_chinh": "/images/products/banh-lot-truyen-thong.jpg",
+    "id_danh_muc": 63,
+    "id_thuong_hieu": 94,
+    "mo_ta_ngan": "Bánh Lọt Truyền Thống làm thủ công từ bột gạo, nước cốt dừa, lá dứa.",
+    "mo_ta_dai": "Bánh Lọt Truyền Thống mang hương vị Nam Bộ xưa, làm thủ công mỗi ngày từ bột gạo, nước cốt dừa, lá dứa. Phù hợp đám cưới.",
+    "mui_huong_chinh": "bột gạo",
+    "huong_dan_su_dung": "Dùng ngay hoặc hâm nóng nhẹ, dùng kèm trà nóng.",
+    "canh_bao_an_toan": "Không dùng khi bánh có mùi lạ hoặc nấm mốc.",
+    "thanh_phan_tong_quan": "bột gạo, nước cốt dừa, lá dứa",
+    "ghi_chu_bao_quan": "Bảo quản nơi khô mát, sau khi mở nên dùng trong 3 ngày; ngăn mát 14 ngày.",
+    "do_toa_mui": "vua",
+    "tao_cam_xuc": [
+      "sum vầy",
+      "hoài niệm"
+    ],
+    "dip_su_dung": [
+      "Đám Cưới",
+      "Lễ Hỏi"
+    ],
+    "mua_phu_hop": [
+      "Xuân",
+      "Hè",
+      "Thu",
+      "Đông"
+    ],
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 17,
+    "ten_san_pham": "Bánh Da Lợn Truyền Thống",
+    "slug": "banh-da-lon-truyen-thong",
+    "gia": {
+      "$numberDecimal": "365000.00"
+    },
+    "sku": "HVX-0017",
+    "so_luong_ton_kho": 67,
+    "noi_bat": false,
+    "so_lan_xem": 165,
+    "trang_thai": "hien",
+    "hinh_chinh": "/images/products/banh-da-lon-truyen-thong.jpg",
+    "id_danh_muc": 66,
+    "id_thuong_hieu": 29,
+    "mo_ta_ngan": "Bánh Da Lợn Truyền Thống làm thủ công từ bột năng, đậu xanh, sầu riêng.",
+    "mo_ta_dai": "Bánh Da Lợn Truyền Thống mang hương vị Nam Bộ xưa, làm thủ công mỗi ngày từ bột năng, đậu xanh, sầu riêng. Phù hợp trung thu.",
+    "mui_huong_chinh": "bột năng",
+    "huong_dan_su_dung": "Dùng ngay hoặc hâm nóng nhẹ, dùng kèm trà nóng.",
+    "canh_bao_an_toan": "Không dùng khi bánh có mùi lạ hoặc nấm mốc.",
+    "thanh_phan_tong_quan": "bột năng, đậu xanh, sầu riêng",
+    "ghi_chu_bao_quan": "Bảo quản nơi khô mát, sau khi mở nên dùng trong 3 ngày; ngăn mát 14 ngày.",
+    "do_toa_mui": "vua",
+    "tao_cam_xuc": [
+      "hoài niệm",
+      "sum vầy"
+    ],
+    "dip_su_dung": [
+      "Trung Thu",
+      "Quà Biếu"
+    ],
+    "mua_phu_hop": [
+      "Thu"
+    ],
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 18,
+    "ten_san_pham": "Bánh Ú Truyền Thống",
+    "slug": "banh-u-truyen-thong",
+    "gia": {
+      "$numberDecimal": "360000.00"
+    },
+    "sku": "HVX-0018",
+    "so_luong_ton_kho": 128,
+    "noi_bat": false,
+    "so_lan_xem": 1896,
+    "trang_thai": "hien",
+    "hinh_chinh": "/images/products/banh-u-truyen-thong.jpg",
+    "id_danh_muc": 69,
+    "id_thuong_hieu": 16,
+    "mo_ta_ngan": "Bánh Ú Truyền Thống làm thủ công từ nếp, đậu xanh, thịt, nước tro.",
+    "mo_ta_dai": "Bánh Ú Truyền Thống mang hương vị Nam Bộ xưa, làm thủ công mỗi ngày từ nếp, đậu xanh, thịt, nước tro. Phù hợp tết nguyên đán.",
+    "mui_huong_chinh": "nếp",
+    "huong_dan_su_dung": "Dùng ngay hoặc hâm nóng nhẹ, dùng kèm trà nóng.",
+    "canh_bao_an_toan": "Không dùng khi bánh có mùi lạ hoặc nấm mốc.",
+    "thanh_phan_tong_quan": "nếp, đậu xanh, thịt, nước tro",
+    "ghi_chu_bao_quan": "Bảo quản nơi khô mát, sau khi mở nên dùng trong 3 ngày; ngăn mát 14 ngày.",
+    "do_toa_mui": "vua",
+    "tao_cam_xuc": [
+      "vui vẻ",
+      "ấm áp"
+    ],
+    "dip_su_dung": [
+      "Tết Nguyên Đán",
+      "Cúng Gia Tiên"
+    ],
+    "mua_phu_hop": [
+      "Xuân",
+      "Đông"
+    ],
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 19,
+    "ten_san_pham": "Bánh Su Sê Truyền Thống",
+    "slug": "banh-su-se-truyen-thong",
+    "gia": {
+      "$numberDecimal": "55000.00"
+    },
+    "sku": "HVX-0019",
+    "so_luong_ton_kho": 155,
+    "noi_bat": false,
+    "so_lan_xem": 1887,
+    "trang_thai": "hien",
+    "hinh_chinh": "/images/products/banh-su-se-truyen-thong.jpg",
+    "id_danh_muc": 76,
+    "id_thuong_hieu": 59,
+    "mo_ta_ngan": "Bánh Su Sê Truyền Thống làm thủ công từ bột nếp, dừa nạo, lá dứa.",
+    "mo_ta_dai": "Bánh Su Sê Truyền Thống mang hương vị Bắc Bộ xưa, làm thủ công mỗi ngày từ bột nếp, dừa nạo, lá dứa. Phù hợp trà chiều.",
+    "mui_huong_chinh": "bột nếp",
+    "huong_dan_su_dung": "Dùng ngay hoặc hâm nóng nhẹ, dùng kèm trà nóng.",
+    "canh_bao_an_toan": "Không dùng khi bánh có mùi lạ hoặc nấm mốc.",
+    "thanh_phan_tong_quan": "bột nếp, dừa nạo, lá dứa",
+    "ghi_chu_bao_quan": "Bảo quản nơi khô mát, sau khi mở nên dùng trong 3 ngày; ngăn mát 14 ngày.",
+    "do_toa_mui": "vua",
+    "tao_cam_xuc": [
+      "hoài niệm",
+      "vui vẻ"
+    ],
+    "dip_su_dung": [
+      "Trà Chiều",
+      "Tiếp Khách"
+    ],
+    "mua_phu_hop": [
+      "Thu",
+      "Đông"
+    ],
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 20,
+    "ten_san_pham": "Bánh Mè Xửng Truyền Thống",
+    "slug": "banh-me-xung-truyen-thong",
+    "gia": {
+      "$numberDecimal": "490000.00"
+    },
+    "sku": "HVX-0020",
+    "so_luong_ton_kho": 136,
+    "noi_bat": false,
+    "so_lan_xem": 1034,
+    "trang_thai": "hien",
+    "hinh_chinh": "/images/products/banh-me-xung-truyen-thong.jpg",
+    "id_danh_muc": 79,
+    "id_thuong_hieu": 70,
+    "mo_ta_ngan": "Bánh Mè Xửng Truyền Thống làm thủ công từ mè, mạch nha, đường.",
+    "mo_ta_dai": "Bánh Mè Xửng Truyền Thống mang hương vị Trung Bộ xưa, làm thủ công mỗi ngày từ mè, mạch nha, đường. Phù hợp đám cưới.",
+    "mui_huong_chinh": "mè",
+    "huong_dan_su_dung": "Dùng ngay hoặc hâm nóng nhẹ, dùng kèm trà nóng.",
+    "canh_bao_an_toan": "Không dùng khi bánh có mùi lạ hoặc nấm mốc.",
+    "thanh_phan_tong_quan": "mè, mạch nha, đường",
+    "ghi_chu_bao_quan": "Bảo quản nơi khô mát, sau khi mở nên dùng trong 3 ngày; ngăn mát 14 ngày.",
+    "do_toa_mui": "vua",
+    "tao_cam_xuc": [
+      "sum vầy",
+      "ấm áp"
+    ],
+    "dip_su_dung": [
+      "Đám Cưới",
+      "Lễ Hỏi"
+    ],
+    "mua_phu_hop": [
+      "Xuân",
+      "Hè",
+      "Thu",
+      "Đông"
+    ],
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 21,
+    "ten_san_pham": "Bánh Tráng Nướng Truyền Thống",
+    "slug": "banh-trang-nuong-truyen-thong",
+    "gia": {
+      "$numberDecimal": "465000.00"
+    },
+    "sku": "HVX-0021",
+    "so_luong_ton_kho": 83,
+    "noi_bat": false,
+    "so_lan_xem": 1849,
+    "trang_thai": "hien",
+    "hinh_chinh": "/images/products/banh-trang-nuong-truyen-thong.jpg",
+    "id_danh_muc": 82,
+    "id_thuong_hieu": 21,
+    "mo_ta_ngan": "Bánh Tráng Nướng Truyền Thống làm thủ công từ bột gạo, mè, hành phi.",
+    "mo_ta_dai": "Bánh Tráng Nướng Truyền Thống mang hương vị Trung Bộ xưa, làm thủ công mỗi ngày từ bột gạo, mè, hành phi. Phù hợp trung thu.",
+    "mui_huong_chinh": "bột gạo",
+    "huong_dan_su_dung": "Dùng ngay hoặc hâm nóng nhẹ, dùng kèm trà nóng.",
+    "canh_bao_an_toan": "Không dùng khi bánh có mùi lạ hoặc nấm mốc.",
+    "thanh_phan_tong_quan": "bột gạo, mè, hành phi",
+    "ghi_chu_bao_quan": "Bảo quản nơi khô mát, sau khi mở nên dùng trong 3 ngày; ngăn mát 14 ngày.",
+    "do_toa_mui": "nhe",
+    "tao_cam_xuc": [
+      "hoài niệm",
+      "sum vầy"
+    ],
+    "dip_su_dung": [
+      "Trung Thu",
+      "Quà Biếu"
+    ],
+    "mua_phu_hop": [
+      "Thu"
+    ],
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 22,
+    "ten_san_pham": "Bánh Khoai Mì Truyền Thống",
+    "slug": "banh-khoai-mi-truyen-thong",
+    "gia": {
+      "$numberDecimal": "340000.00"
+    },
+    "sku": "HVX-0022",
+    "so_luong_ton_kho": 188,
+    "noi_bat": false,
+    "so_lan_xem": 92,
+    "trang_thai": "hien",
+    "hinh_chinh": "/images/products/banh-khoai-mi-truyen-thong.jpg",
+    "id_danh_muc": 85,
+    "id_thuong_hieu": 40,
+    "mo_ta_ngan": "Bánh Khoai Mì Truyền Thống làm thủ công từ khoai mì, dừa, đường.",
+    "mo_ta_dai": "Bánh Khoai Mì Truyền Thống mang hương vị Nam Bộ xưa, làm thủ công mỗi ngày từ khoai mì, dừa, đường. Phù hợp tết nguyên đán.",
+    "mui_huong_chinh": "khoai mì",
+    "huong_dan_su_dung": "Dùng ngay hoặc hâm nóng nhẹ, dùng kèm trà nóng.",
+    "canh_bao_an_toan": "Không dùng khi bánh có mùi lạ hoặc nấm mốc.",
+    "thanh_phan_tong_quan": "khoai mì, dừa, đường",
+    "ghi_chu_bao_quan": "Bảo quản nơi khô mát, sau khi mở nên dùng trong 3 ngày; ngăn mát 14 ngày.",
+    "do_toa_mui": "nhe",
+    "tao_cam_xuc": [
+      "vui vẻ",
+      "hoài niệm"
+    ],
+    "dip_su_dung": [
+      "Tết Nguyên Đán",
+      "Cúng Gia Tiên"
+    ],
+    "mua_phu_hop": [
+      "Xuân",
+      "Đông"
+    ],
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 23,
+    "ten_san_pham": "Bánh Rán Truyền Thống",
+    "slug": "banh-ran-truyen-thong",
+    "gia": {
+      "$numberDecimal": "595000.00"
+    },
+    "sku": "HVX-0023",
+    "so_luong_ton_kho": 135,
+    "noi_bat": false,
+    "so_lan_xem": 1955,
+    "trang_thai": "hien",
+    "hinh_chinh": "/images/products/banh-ran-truyen-thong.jpg",
+    "id_danh_muc": 92,
+    "id_thuong_hieu": 75,
+    "mo_ta_ngan": "Bánh Rán Truyền Thống làm thủ công từ bột nếp, đậu xanh, đường, mè.",
+    "mo_ta_dai": "Bánh Rán Truyền Thống mang hương vị Bắc Bộ xưa, làm thủ công mỗi ngày từ bột nếp, đậu xanh, đường, mè. Phù hợp trà chiều.",
+    "mui_huong_chinh": "bột nếp",
+    "huong_dan_su_dung": "Dùng ngay hoặc hâm nóng nhẹ, dùng kèm trà nóng.",
+    "canh_bao_an_toan": "Không dùng khi bánh có mùi lạ hoặc nấm mốc.",
+    "thanh_phan_tong_quan": "bột nếp, đậu xanh, đường, mè",
+    "ghi_chu_bao_quan": "Bảo quản nơi khô mát, sau khi mở nên dùng trong 3 ngày; ngăn mát 14 ngày.",
+    "do_toa_mui": "manh",
+    "tao_cam_xuc": [
+      "hoài niệm",
+      "sum vầy"
+    ],
+    "dip_su_dung": [
+      "Trà Chiều",
+      "Tiếp Khách"
+    ],
+    "mua_phu_hop": [
+      "Thu",
+      "Đông"
+    ],
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 24,
+    "ten_san_pham": "Bánh Cuốn Ngọt Truyền Thống",
+    "slug": "banh-cuon-ngot-truyen-thong",
+    "gia": {
+      "$numberDecimal": "230000.00"
+    },
+    "sku": "HVX-0024",
+    "so_luong_ton_kho": 62,
+    "noi_bat": false,
+    "so_lan_xem": 1198,
+    "trang_thai": "hien",
+    "hinh_chinh": "/images/products/banh-cuon-ngot-truyen-thong.jpg",
+    "id_danh_muc": 95,
+    "id_thuong_hieu": 14,
+    "mo_ta_ngan": "Bánh Cuốn Ngọt Truyền Thống làm thủ công từ bột gạo, đậu xanh, dừa.",
+    "mo_ta_dai": "Bánh Cuốn Ngọt Truyền Thống mang hương vị Bắc Bộ xưa, làm thủ công mỗi ngày từ bột gạo, đậu xanh, dừa. Phù hợp đám cưới.",
+    "mui_huong_chinh": "bột gạo",
+    "huong_dan_su_dung": "Dùng ngay hoặc hâm nóng nhẹ, dùng kèm trà nóng.",
+    "canh_bao_an_toan": "Không dùng khi bánh có mùi lạ hoặc nấm mốc.",
+    "thanh_phan_tong_quan": "bột gạo, đậu xanh, dừa",
+    "ghi_chu_bao_quan": "Bảo quản nơi khô mát, sau khi mở nên dùng trong 3 ngày; ngăn mát 14 ngày.",
+    "do_toa_mui": "nhe",
+    "tao_cam_xuc": [
+      "vui vẻ",
+      "ấm áp"
+    ],
+    "dip_su_dung": [
+      "Đám Cưới",
+      "Lễ Hỏi"
+    ],
+    "mua_phu_hop": [
+      "Xuân",
+      "Hè",
+      "Thu",
+      "Đông"
+    ],
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 25,
+    "ten_san_pham": "Bánh Quy Bơ Truyền Thống",
+    "slug": "banh-quy-bo-truyen-thong",
+    "gia": {
+      "$numberDecimal": "405000.00"
+    },
+    "sku": "HVX-0025",
+    "so_luong_ton_kho": 167,
+    "noi_bat": false,
+    "so_lan_xem": 221,
+    "trang_thai": "hien",
+    "hinh_chinh": "/images/products/banh-quy-bo-truyen-thong.jpg",
+    "id_danh_muc": 98,
+    "id_thuong_hieu": 25,
+    "mo_ta_ngan": "Bánh Quy Bơ Truyền Thống làm thủ công từ bột mì, bơ, trứng.",
+    "mo_ta_dai": "Bánh Quy Bơ Truyền Thống mang hương vị Nam Bộ xưa, làm thủ công mỗi ngày từ bột mì, bơ, trứng. Phù hợp trung thu.",
+    "mui_huong_chinh": "bột mì",
+    "huong_dan_su_dung": "Dùng ngay hoặc hâm nóng nhẹ, dùng kèm trà nóng.",
+    "canh_bao_an_toan": "Không dùng khi bánh có mùi lạ hoặc nấm mốc.",
+    "thanh_phan_tong_quan": "bột mì, bơ, trứng",
+    "ghi_chu_bao_quan": "Bảo quản nơi khô mát, sau khi mở nên dùng trong 3 ngày; ngăn mát 14 ngày.",
+    "do_toa_mui": "nhe",
+    "tao_cam_xuc": [
+      "trang trọng",
+      "sum vầy"
+    ],
+    "dip_su_dung": [
+      "Trung Thu",
+      "Quà Biếu"
+    ],
+    "mua_phu_hop": [
+      "Thu"
+    ],
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 26,
+    "ten_san_pham": "Bánh Chưng Thập Cẩm",
+    "slug": "banh-chung-thap-cam",
+    "gia": {
+      "$numberDecimal": "520000.00"
+    },
+    "sku": "HVX-0026",
+    "so_luong_ton_kho": 134,
+    "noi_bat": false,
+    "so_lan_xem": 672,
+    "trang_thai": "hien",
+    "hinh_chinh": "/images/products/banh-chung-thap-cam.jpg",
+    "id_danh_muc": 1,
+    "id_thuong_hieu": 36,
+    "mo_ta_ngan": "Bánh Chưng Thập Cẩm làm thủ công từ nếp cái hoa vàng, đậu xanh, thịt ba chỉ.",
+    "mo_ta_dai": "Bánh Chưng Thập Cẩm mang hương vị Bắc Bộ xưa, làm thủ công mỗi ngày từ nếp cái hoa vàng, đậu xanh, thịt ba chỉ. Phù hợp tết nguyên đán.",
+    "mui_huong_chinh": "nếp cái hoa vàng",
+    "huong_dan_su_dung": "Dùng ngay hoặc hâm nóng nhẹ, dùng kèm trà nóng.",
+    "canh_bao_an_toan": "Không dùng khi bánh có mùi lạ hoặc nấm mốc.",
+    "thanh_phan_tong_quan": "nếp cái hoa vàng, đậu xanh, thịt ba chỉ",
+    "ghi_chu_bao_quan": "Bảo quản nơi khô mát, sau khi mở nên dùng trong 3 ngày; ngăn mát 14 ngày.",
+    "do_toa_mui": "nhe",
+    "tao_cam_xuc": [
+      "thư thái",
+      "trang trọng"
+    ],
+    "dip_su_dung": [
+      "Tết Nguyên Đán",
+      "Cúng Gia Tiên"
+    ],
+    "mua_phu_hop": [
+      "Xuân",
+      "Đông"
+    ],
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 27,
+    "ten_san_pham": "Bánh Tét Thập Cẩm",
+    "slug": "banh-tet-thap-cam",
+    "gia": {
+      "$numberDecimal": "255000.00"
+    },
+    "sku": "HVX-0027",
+    "so_luong_ton_kho": 109,
+    "noi_bat": false,
+    "so_lan_xem": 471,
+    "trang_thai": "hien",
+    "hinh_chinh": "/images/products/banh-tet-thap-cam.jpg",
+    "id_danh_muc": 8,
+    "id_thuong_hieu": 87,
+    "mo_ta_ngan": "Bánh Tét Thập Cẩm làm thủ công từ nếp, chuối, đậu xanh.",
+    "mo_ta_dai": "Bánh Tét Thập Cẩm mang hương vị Nam Bộ xưa, làm thủ công mỗi ngày từ nếp, chuối, đậu xanh. Phù hợp trà chiều.",
+    "mui_huong_chinh": "nếp",
+    "huong_dan_su_dung": "Dùng ngay hoặc hâm nóng nhẹ, dùng kèm trà nóng.",
+    "canh_bao_an_toan": "Không dùng khi bánh có mùi lạ hoặc nấm mốc.",
+    "thanh_phan_tong_quan": "nếp, chuối, đậu xanh",
+    "ghi_chu_bao_quan": "Bảo quản nơi khô mát, sau khi mở nên dùng trong 3 ngày; ngăn mát 14 ngày.",
+    "do_toa_mui": "vua",
+    "tao_cam_xuc": [
+      "hoài niệm",
+      "vui vẻ"
+    ],
+    "dip_su_dung": [
+      "Trà Chiều",
+      "Tiếp Khách"
+    ],
+    "mua_phu_hop": [
+      "Thu",
+      "Đông"
+    ],
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 28,
+    "ten_san_pham": "Bánh Pía Thập Cẩm",
+    "slug": "banh-pia-thap-cam",
+    "gia": {
+      "$numberDecimal": "490000.00"
+    },
+    "sku": "HVX-0028",
+    "so_luong_ton_kho": 74,
+    "noi_bat": false,
+    "so_lan_xem": 1778,
+    "trang_thai": "hien",
+    "hinh_chinh": "/images/products/banh-pia-thap-cam.jpg",
+    "id_danh_muc": 11,
+    "id_thuong_hieu": 86,
+    "mo_ta_ngan": "Bánh Pía Thập Cẩm làm thủ công từ đậu xanh, sầu riêng, trứng muối.",
+    "mo_ta_dai": "Bánh Pía Thập Cẩm mang hương vị Nam Bộ xưa, làm thủ công mỗi ngày từ đậu xanh, sầu riêng, trứng muối. Phù hợp đám cưới.",
+    "mui_huong_chinh": "đậu xanh",
+    "huong_dan_su_dung": "Dùng ngay hoặc hâm nóng nhẹ, dùng kèm trà nóng.",
+    "canh_bao_an_toan": "Không dùng khi bánh có mùi lạ hoặc nấm mốc.",
+    "thanh_phan_tong_quan": "đậu xanh, sầu riêng, trứng muối",
+    "ghi_chu_bao_quan": "Bảo quản nơi khô mát, sau khi mở nên dùng trong 3 ngày; ngăn mát 14 ngày.",
+    "do_toa_mui": "vua",
+    "tao_cam_xuc": [
+      "thư thái",
+      "ấm áp"
+    ],
+    "dip_su_dung": [
+      "Đám Cưới",
+      "Lễ Hỏi"
+    ],
+    "mua_phu_hop": [
+      "Xuân",
+      "Hè",
+      "Thu",
+      "Đông"
+    ],
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 29,
+    "ten_san_pham": "Bánh Dẻo Thập Cẩm",
+    "slug": "banh-deo-thap-cam",
+    "gia": {
+      "$numberDecimal": "545000.00"
+    },
+    "sku": "HVX-0029",
+    "so_luong_ton_kho": 123,
+    "noi_bat": true,
+    "so_lan_xem": 641,
+    "trang_thai": "hien",
+    "hinh_chinh": "/images/products/banh-deo-thap-cam.jpg",
+    "id_danh_muc": 14,
+    "id_thuong_hieu": 73,
+    "mo_ta_ngan": "Bánh Dẻo Thập Cẩm làm thủ công từ bột nếp rang, đường, hương bưởi.",
+    "mo_ta_dai": "Bánh Dẻo Thập Cẩm mang hương vị Bắc Bộ xưa, làm thủ công mỗi ngày từ bột nếp rang, đường, hương bưởi. Phù hợp trung thu.",
+    "mui_huong_chinh": "bột nếp rang",
+    "huong_dan_su_dung": "Dùng ngay hoặc hâm nóng nhẹ, dùng kèm trà nóng.",
+    "canh_bao_an_toan": "Không dùng khi bánh có mùi lạ hoặc nấm mốc.",
+    "thanh_phan_tong_quan": "bột nếp rang, đường, hương bưởi",
+    "ghi_chu_bao_quan": "Bảo quản nơi khô mát, sau khi mở nên dùng trong 3 ngày; ngăn mát 14 ngày.",
+    "do_toa_mui": "vua",
+    "tao_cam_xuc": [
+      "hoài niệm",
+      "thư thái"
+    ],
+    "dip_su_dung": [
+      "Trung Thu",
+      "Quà Biếu"
+    ],
+    "mua_phu_hop": [
+      "Thu"
+    ],
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 30,
+    "ten_san_pham": "Bánh Nướng Thập Cẩm",
+    "slug": "banh-nuong-thap-cam",
+    "gia": {
+      "$numberDecimal": "340000.00"
+    },
+    "sku": "HVX-0030",
+    "so_luong_ton_kho": 114,
+    "noi_bat": false,
+    "so_lan_xem": 628,
+    "trang_thai": "hien",
+    "hinh_chinh": "/images/products/banh-nuong-thap-cam.jpg",
+    "id_danh_muc": 17,
+    "id_thuong_hieu": 24,
+    "mo_ta_ngan": "Bánh Nướng Thập Cẩm làm thủ công từ hạt sen, trứng muối, mứt bí.",
+    "mo_ta_dai": "Bánh Nướng Thập Cẩm mang hương vị Bắc Bộ xưa, làm thủ công mỗi ngày từ hạt sen, trứng muối, mứt bí. Phù hợp tết nguyên đán.",
+    "mui_huong_chinh": "hạt sen",
+    "huong_dan_su_dung": "Dùng ngay hoặc hâm nóng nhẹ, dùng kèm trà nóng.",
+    "canh_bao_an_toan": "Không dùng khi bánh có mùi lạ hoặc nấm mốc.",
+    "thanh_phan_tong_quan": "hạt sen, trứng muối, mứt bí",
+    "ghi_chu_bao_quan": "Bảo quản nơi khô mát, sau khi mở nên dùng trong 3 ngày; ngăn mát 14 ngày.",
+    "do_toa_mui": "manh",
+    "tao_cam_xuc": [
+      "thư thái",
+      "ấm áp"
+    ],
+    "dip_su_dung": [
+      "Tết Nguyên Đán",
+      "Cúng Gia Tiên"
+    ],
+    "mua_phu_hop": [
+      "Xuân",
+      "Đông"
+    ],
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 31,
+    "ten_san_pham": "Bánh Cốm Thập Cẩm",
+    "slug": "banh-com-thap-cam",
+    "gia": {
+      "$numberDecimal": "155000.00"
+    },
+    "sku": "HVX-0031",
+    "so_luong_ton_kho": 141,
+    "noi_bat": false,
+    "so_lan_xem": 1867,
+    "trang_thai": "hien",
+    "hinh_chinh": "/images/products/banh-com-thap-cam.jpg",
+    "id_danh_muc": 24,
+    "id_thuong_hieu": 3,
+    "mo_ta_ngan": "Bánh Cốm Thập Cẩm làm thủ công từ cốm Vòng, đậu xanh, dừa.",
+    "mo_ta_dai": "Bánh Cốm Thập Cẩm mang hương vị Bắc Bộ xưa, làm thủ công mỗi ngày từ cốm Vòng, đậu xanh, dừa. Phù hợp trà chiều.",
+    "mui_huong_chinh": "cốm Vòng",
+    "huong_dan_su_dung": "Dùng ngay hoặc hâm nóng nhẹ, dùng kèm trà nóng.",
+    "canh_bao_an_toan": "Không dùng khi bánh có mùi lạ hoặc nấm mốc.",
+    "thanh_phan_tong_quan": "cốm Vòng, đậu xanh, dừa",
+    "ghi_chu_bao_quan": "Bảo quản nơi khô mát, sau khi mở nên dùng trong 3 ngày; ngăn mát 14 ngày.",
+    "do_toa_mui": "manh",
+    "tao_cam_xuc": [
+      "ấm áp",
+      "thư thái"
+    ],
+    "dip_su_dung": [
+      "Trà Chiều",
+      "Tiếp Khách"
+    ],
+    "mua_phu_hop": [
+      "Thu",
+      "Đông"
+    ],
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 32,
+    "ten_san_pham": "Bánh Phu Thê Thập Cẩm",
+    "slug": "banh-phu-the-thap-cam",
+    "gia": {
+      "$numberDecimal": "510000.00"
+    },
+    "sku": "HVX-0032",
+    "so_luong_ton_kho": 74,
+    "noi_bat": false,
+    "so_lan_xem": 150,
+    "trang_thai": "hien",
+    "hinh_chinh": "/images/products/banh-phu-the-thap-cam.jpg",
+    "id_danh_muc": 27,
+    "id_thuong_hieu": 98,
+    "mo_ta_ngan": "Bánh Phu Thê Thập Cẩm làm thủ công từ bột gạo, đậu xanh, dừa nạo.",
+    "mo_ta_dai": "Bánh Phu Thê Thập Cẩm mang hương vị Bắc Bộ xưa, làm thủ công mỗi ngày từ bột gạo, đậu xanh, dừa nạo. Phù hợp đám cưới.",
+    "mui_huong_chinh": "bột gạo",
+    "huong_dan_su_dung": "Dùng ngay hoặc hâm nóng nhẹ, dùng kèm trà nóng.",
+    "canh_bao_an_toan": "Không dùng khi bánh có mùi lạ hoặc nấm mốc.",
+    "thanh_phan_tong_quan": "bột gạo, đậu xanh, dừa nạo",
+    "ghi_chu_bao_quan": "Bảo quản nơi khô mát, sau khi mở nên dùng trong 3 ngày; ngăn mát 14 ngày.",
+    "do_toa_mui": "vua",
+    "tao_cam_xuc": [
+      "thư thái",
+      "hoài niệm"
+    ],
+    "dip_su_dung": [
+      "Đám Cưới",
+      "Lễ Hỏi"
+    ],
+    "mua_phu_hop": [
+      "Xuân",
+      "Hè",
+      "Thu",
+      "Đông"
+    ],
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 33,
+    "ten_san_pham": "Bánh Đậu Xanh Thập Cẩm",
+    "slug": "banh-dau-xanh-thap-cam",
+    "gia": {
+      "$numberDecimal": "485000.00"
+    },
+    "sku": "HVX-0033",
+    "so_luong_ton_kho": 117,
+    "noi_bat": true,
+    "so_lan_xem": 533,
+    "trang_thai": "hien",
+    "hinh_chinh": "/images/products/banh-dau-xanh-thap-cam.jpg",
+    "id_danh_muc": 30,
+    "id_thuong_hieu": 73,
+    "mo_ta_ngan": "Bánh Đậu Xanh Thập Cẩm làm thủ công từ đậu xanh, đường, dầu thực vật.",
+    "mo_ta_dai": "Bánh Đậu Xanh Thập Cẩm mang hương vị Bắc Bộ xưa, làm thủ công mỗi ngày từ đậu xanh, đường, dầu thực vật. Phù hợp trung thu.",
+    "mui_huong_chinh": "đậu xanh",
+    "huong_dan_su_dung": "Dùng ngay hoặc hâm nóng nhẹ, dùng kèm trà nóng.",
+    "canh_bao_an_toan": "Không dùng khi bánh có mùi lạ hoặc nấm mốc.",
+    "thanh_phan_tong_quan": "đậu xanh, đường, dầu thực vật",
+    "ghi_chu_bao_quan": "Bảo quản nơi khô mát, sau khi mở nên dùng trong 3 ngày; ngăn mát 14 ngày.",
+    "do_toa_mui": "vua",
+    "tao_cam_xuc": [
+      "trang trọng",
+      "sum vầy"
+    ],
+    "dip_su_dung": [
+      "Trung Thu",
+      "Quà Biếu"
+    ],
+    "mua_phu_hop": [
+      "Thu"
+    ],
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 34,
+    "ten_san_pham": "Bánh Gai Thập Cẩm",
+    "slug": "banh-gai-thap-cam",
+    "gia": {
+      "$numberDecimal": "360000.00"
+    },
+    "sku": "HVX-0034",
+    "so_luong_ton_kho": 34,
+    "noi_bat": false,
+    "so_lan_xem": 1848,
+    "trang_thai": "hien",
+    "hinh_chinh": "/images/products/banh-gai-thap-cam.jpg",
+    "id_danh_muc": 33,
+    "id_thuong_hieu": 20,
+    "mo_ta_ngan": "Bánh Gai Thập Cẩm làm thủ công từ lá gai, đậu xanh, mỡ phần.",
+    "mo_ta_dai": "Bánh Gai Thập Cẩm mang hương vị Bắc Bộ xưa, làm thủ công mỗi ngày từ lá gai, đậu xanh, mỡ phần. Phù hợp tết nguyên đán.",
+    "mui_huong_chinh": "lá gai",
+    "huong_dan_su_dung": "Dùng ngay hoặc hâm nóng nhẹ, dùng kèm trà nóng.",
+    "canh_bao_an_toan": "Không dùng khi bánh có mùi lạ hoặc nấm mốc.",
+    "thanh_phan_tong_quan": "lá gai, đậu xanh, mỡ phần",
+    "ghi_chu_bao_quan": "Bảo quản nơi khô mát, sau khi mở nên dùng trong 3 ngày; ngăn mát 14 ngày.",
+    "do_toa_mui": "manh",
+    "tao_cam_xuc": [
+      "vui vẻ",
+      "trang trọng"
+    ],
+    "dip_su_dung": [
+      "Tết Nguyên Đán",
+      "Cúng Gia Tiên"
+    ],
+    "mua_phu_hop": [
+      "Xuân",
+      "Đông"
+    ],
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 35,
+    "ten_san_pham": "Bánh Ít Thập Cẩm",
+    "slug": "banh-it-thap-cam",
+    "gia": {
+      "$numberDecimal": "615000.00"
+    },
+    "sku": "HVX-0035",
+    "so_luong_ton_kho": 59,
+    "noi_bat": false,
+    "so_lan_xem": 1215,
+    "trang_thai": "hien",
+    "hinh_chinh": "/images/products/banh-it-thap-cam.jpg",
+    "id_danh_muc": 40,
+    "id_thuong_hieu": 31,
+    "mo_ta_ngan": "Bánh Ít Thập Cẩm làm thủ công từ nếp, nhân dừa, lá chuối.",
+    "mo_ta_dai": "Bánh Ít Thập Cẩm mang hương vị Trung Bộ xưa, làm thủ công mỗi ngày từ nếp, nhân dừa, lá chuối. Phù hợp trà chiều.",
+    "mui_huong_chinh": "nếp",
+    "huong_dan_su_dung": "Dùng ngay hoặc hâm nóng nhẹ, dùng kèm trà nóng.",
+    "canh_bao_an_toan": "Không dùng khi bánh có mùi lạ hoặc nấm mốc.",
+    "thanh_phan_tong_quan": "nếp, nhân dừa, lá chuối",
+    "ghi_chu_bao_quan": "Bảo quản nơi khô mát, sau khi mở nên dùng trong 3 ngày; ngăn mát 14 ngày.",
+    "do_toa_mui": "nhe",
+    "tao_cam_xuc": [
+      "hoài niệm",
+      "sum vầy"
+    ],
+    "dip_su_dung": [
+      "Trà Chiều",
+      "Tiếp Khách"
+    ],
+    "mua_phu_hop": [
+      "Thu",
+      "Đông"
+    ],
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 36,
+    "ten_san_pham": "Bánh Bèo Thập Cẩm",
+    "slug": "banh-beo-thap-cam",
+    "gia": {
+      "$numberDecimal": "90000.00"
+    },
+    "sku": "HVX-0036",
+    "so_luong_ton_kho": 94,
+    "noi_bat": false,
+    "so_lan_xem": 1722,
+    "trang_thai": "hien",
+    "hinh_chinh": "/images/products/banh-beo-thap-cam.jpg",
+    "id_danh_muc": 43,
+    "id_thuong_hieu": 6,
+    "mo_ta_ngan": "Bánh Bèo Thập Cẩm làm thủ công từ bột gạo, tôm chấy, mỡ hành.",
+    "mo_ta_dai": "Bánh Bèo Thập Cẩm mang hương vị Trung Bộ xưa, làm thủ công mỗi ngày từ bột gạo, tôm chấy, mỡ hành. Phù hợp đám cưới.",
+    "mui_huong_chinh": "bột gạo",
+    "huong_dan_su_dung": "Dùng ngay hoặc hâm nóng nhẹ, dùng kèm trà nóng.",
+    "canh_bao_an_toan": "Không dùng khi bánh có mùi lạ hoặc nấm mốc.",
+    "thanh_phan_tong_quan": "bột gạo, tôm chấy, mỡ hành",
+    "ghi_chu_bao_quan": "Bảo quản nơi khô mát, sau khi mở nên dùng trong 3 ngày; ngăn mát 14 ngày.",
+    "do_toa_mui": "vua",
+    "tao_cam_xuc": [
+      "sum vầy",
+      "hoài niệm"
+    ],
+    "dip_su_dung": [
+      "Đám Cưới",
+      "Lễ Hỏi"
+    ],
+    "mua_phu_hop": [
+      "Xuân",
+      "Hè",
+      "Thu",
+      "Đông"
+    ],
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 37,
+    "ten_san_pham": "Bánh Nậm Thập Cẩm",
+    "slug": "banh-nam-thap-cam",
+    "gia": {
+      "$numberDecimal": "345000.00"
+    },
+    "sku": "HVX-0037",
+    "so_luong_ton_kho": 35,
+    "noi_bat": false,
+    "so_lan_xem": 137,
+    "trang_thai": "hien",
+    "hinh_chinh": "/images/products/banh-nam-thap-cam.jpg",
+    "id_danh_muc": 46,
+    "id_thuong_hieu": 41,
+    "mo_ta_ngan": "Bánh Nậm Thập Cẩm làm thủ công từ bột gạo, tôm, thịt băm.",
+    "mo_ta_dai": "Bánh Nậm Thập Cẩm mang hương vị Trung Bộ xưa, làm thủ công mỗi ngày từ bột gạo, tôm, thịt băm. Phù hợp trung thu.",
+    "mui_huong_chinh": "bột gạo",
+    "huong_dan_su_dung": "Dùng ngay hoặc hâm nóng nhẹ, dùng kèm trà nóng.",
+    "canh_bao_an_toan": "Không dùng khi bánh có mùi lạ hoặc nấm mốc.",
+    "thanh_phan_tong_quan": "bột gạo, tôm, thịt băm",
+    "ghi_chu_bao_quan": "Bảo quản nơi khô mát, sau khi mở nên dùng trong 3 ngày; ngăn mát 14 ngày.",
+    "do_toa_mui": "manh",
+    "tao_cam_xuc": [
+      "hoài niệm",
+      "thư thái"
+    ],
+    "dip_su_dung": [
+      "Trung Thu",
+      "Quà Biếu"
+    ],
+    "mua_phu_hop": [
+      "Thu"
+    ],
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 38,
+    "ten_san_pham": "Bánh Ram Thập Cẩm",
+    "slug": "banh-ram-thap-cam",
+    "gia": {
+      "$numberDecimal": "180000.00"
+    },
+    "sku": "HVX-0038",
+    "so_luong_ton_kho": 80,
+    "noi_bat": false,
+    "so_lan_xem": 1468,
+    "trang_thai": "hien",
+    "hinh_chinh": "/images/products/banh-ram-thap-cam.jpg",
+    "id_danh_muc": 49,
+    "id_thuong_hieu": 32,
+    "mo_ta_ngan": "Bánh Ram Thập Cẩm làm thủ công từ bột nếp, tôm thịt, dầu ăn.",
+    "mo_ta_dai": "Bánh Ram Thập Cẩm mang hương vị Trung Bộ xưa, làm thủ công mỗi ngày từ bột nếp, tôm thịt, dầu ăn. Phù hợp tết nguyên đán.",
+    "mui_huong_chinh": "bột nếp",
+    "huong_dan_su_dung": "Dùng ngay hoặc hâm nóng nhẹ, dùng kèm trà nóng.",
+    "canh_bao_an_toan": "Không dùng khi bánh có mùi lạ hoặc nấm mốc.",
+    "thanh_phan_tong_quan": "bột nếp, tôm thịt, dầu ăn",
+    "ghi_chu_bao_quan": "Bảo quản nơi khô mát, sau khi mở nên dùng trong 3 ngày; ngăn mát 14 ngày.",
+    "do_toa_mui": "nhe",
+    "tao_cam_xuc": [
+      "thư thái",
+      "hoài niệm"
+    ],
+    "dip_su_dung": [
+      "Tết Nguyên Đán",
+      "Cúng Gia Tiên"
+    ],
+    "mua_phu_hop": [
+      "Xuân",
+      "Đông"
+    ],
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 39,
+    "ten_san_pham": "Bánh In Thập Cẩm",
+    "slug": "banh-in-thap-cam",
+    "gia": {
+      "$numberDecimal": "355000.00"
+    },
+    "sku": "HVX-0039",
+    "so_luong_ton_kho": 37,
+    "noi_bat": false,
+    "so_lan_xem": 1171,
+    "trang_thai": "hien",
+    "hinh_chinh": "/images/products/banh-in-thap-cam.jpg",
+    "id_danh_muc": 56,
+    "id_thuong_hieu": 43,
+    "mo_ta_ngan": "Bánh In Thập Cẩm làm thủ công từ bột nếp, đường, mè.",
+    "mo_ta_dai": "Bánh In Thập Cẩm mang hương vị Nam Bộ xưa, làm thủ công mỗi ngày từ bột nếp, đường, mè. Phù hợp trà chiều.",
+    "mui_huong_chinh": "bột nếp",
+    "huong_dan_su_dung": "Dùng ngay hoặc hâm nóng nhẹ, dùng kèm trà nóng.",
+    "canh_bao_an_toan": "Không dùng khi bánh có mùi lạ hoặc nấm mốc.",
+    "thanh_phan_tong_quan": "bột nếp, đường, mè",
+    "ghi_chu_bao_quan": "Bảo quản nơi khô mát, sau khi mở nên dùng trong 3 ngày; ngăn mát 14 ngày.",
+    "do_toa_mui": "vua",
+    "tao_cam_xuc": [
+      "hoài niệm",
+      "sum vầy"
+    ],
+    "dip_su_dung": [
+      "Trà Chiều",
+      "Tiếp Khách"
+    ],
+    "mua_phu_hop": [
+      "Thu",
+      "Đông"
+    ],
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 40,
+    "ten_san_pham": "Bánh Tổ Thập Cẩm",
+    "slug": "banh-to-thap-cam",
+    "gia": {
+      "$numberDecimal": "150000.00"
+    },
+    "sku": "HVX-0040",
+    "so_luong_ton_kho": 128,
+    "noi_bat": false,
+    "so_lan_xem": 1694,
+    "trang_thai": "hien",
+    "hinh_chinh": "/images/products/banh-to-thap-cam.jpg",
+    "id_danh_muc": 59,
+    "id_thuong_hieu": 26,
+    "mo_ta_ngan": "Bánh Tổ Thập Cẩm làm thủ công từ nếp, đường thốt nốt, mè.",
+    "mo_ta_dai": "Bánh Tổ Thập Cẩm mang hương vị Nam Bộ xưa, làm thủ công mỗi ngày từ nếp, đường thốt nốt, mè. Phù hợp đám cưới.",
+    "mui_huong_chinh": "nếp",
+    "huong_dan_su_dung": "Dùng ngay hoặc hâm nóng nhẹ, dùng kèm trà nóng.",
+    "canh_bao_an_toan": "Không dùng khi bánh có mùi lạ hoặc nấm mốc.",
+    "thanh_phan_tong_quan": "nếp, đường thốt nốt, mè",
+    "ghi_chu_bao_quan": "Bảo quản nơi khô mát, sau khi mở nên dùng trong 3 ngày; ngăn mát 14 ngày.",
+    "do_toa_mui": "manh",
+    "tao_cam_xuc": [
+      "vui vẻ",
+      "ấm áp"
+    ],
+    "dip_su_dung": [
+      "Đám Cưới",
+      "Lễ Hỏi"
+    ],
+    "mua_phu_hop": [
+      "Xuân",
+      "Hè",
+      "Thu",
+      "Đông"
+    ],
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 41,
+    "ten_san_pham": "Bánh Lọt Thập Cẩm",
+    "slug": "banh-lot-thap-cam",
+    "gia": {
+      "$numberDecimal": "405000.00"
+    },
+    "sku": "HVX-0041",
+    "so_luong_ton_kho": 175,
+    "noi_bat": false,
+    "so_lan_xem": 1933,
+    "trang_thai": "hien",
+    "hinh_chinh": "/images/products/banh-lot-thap-cam.jpg",
+    "id_danh_muc": 62,
+    "id_thuong_hieu": 37,
+    "mo_ta_ngan": "Bánh Lọt Thập Cẩm làm thủ công từ bột gạo, nước cốt dừa, lá dứa.",
+    "mo_ta_dai": "Bánh Lọt Thập Cẩm mang hương vị Nam Bộ xưa, làm thủ công mỗi ngày từ bột gạo, nước cốt dừa, lá dứa. Phù hợp trung thu.",
+    "mui_huong_chinh": "bột gạo",
+    "huong_dan_su_dung": "Dùng ngay hoặc hâm nóng nhẹ, dùng kèm trà nóng.",
+    "canh_bao_an_toan": "Không dùng khi bánh có mùi lạ hoặc nấm mốc.",
+    "thanh_phan_tong_quan": "bột gạo, nước cốt dừa, lá dứa",
+    "ghi_chu_bao_quan": "Bảo quản nơi khô mát, sau khi mở nên dùng trong 3 ngày; ngăn mát 14 ngày.",
+    "do_toa_mui": "manh",
+    "tao_cam_xuc": [
+      "trang trọng",
+      "sum vầy"
+    ],
+    "dip_su_dung": [
+      "Trung Thu",
+      "Quà Biếu"
+    ],
+    "mua_phu_hop": [
+      "Thu"
+    ],
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 42,
+    "ten_san_pham": "Bánh Da Lợn Thập Cẩm",
+    "slug": "banh-da-lon-thap-cam",
+    "gia": {
+      "$numberDecimal": "240000.00"
+    },
+    "sku": "HVX-0042",
+    "so_luong_ton_kho": 116,
+    "noi_bat": false,
+    "so_lan_xem": 1728,
+    "trang_thai": "hien",
+    "hinh_chinh": "/images/products/banh-da-lon-thap-cam.jpg",
+    "id_danh_muc": 65,
+    "id_thuong_hieu": 12,
+    "mo_ta_ngan": "Bánh Da Lợn Thập Cẩm làm thủ công từ bột năng, đậu xanh, sầu riêng.",
+    "mo_ta_dai": "Bánh Da Lợn Thập Cẩm mang hương vị Nam Bộ xưa, làm thủ công mỗi ngày từ bột năng, đậu xanh, sầu riêng. Phù hợp tết nguyên đán.",
+    "mui_huong_chinh": "bột năng",
+    "huong_dan_su_dung": "Dùng ngay hoặc hâm nóng nhẹ, dùng kèm trà nóng.",
+    "canh_bao_an_toan": "Không dùng khi bánh có mùi lạ hoặc nấm mốc.",
+    "thanh_phan_tong_quan": "bột năng, đậu xanh, sầu riêng",
+    "ghi_chu_bao_quan": "Bảo quản nơi khô mát, sau khi mở nên dùng trong 3 ngày; ngăn mát 14 ngày.",
+    "do_toa_mui": "vua",
+    "tao_cam_xuc": [
+      "thư thái",
+      "trang trọng"
+    ],
+    "dip_su_dung": [
+      "Tết Nguyên Đán",
+      "Cúng Gia Tiên"
+    ],
+    "mua_phu_hop": [
+      "Xuân",
+      "Đông"
+    ],
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 43,
+    "ten_san_pham": "Bánh Ú Thập Cẩm",
+    "slug": "banh-u-thap-cam",
+    "gia": {
+      "$numberDecimal": "375000.00"
+    },
+    "sku": "HVX-0043",
+    "so_luong_ton_kho": 171,
+    "noi_bat": true,
+    "so_lan_xem": 1303,
+    "trang_thai": "hien",
+    "hinh_chinh": "/images/products/banh-u-thap-cam.jpg",
+    "id_danh_muc": 72,
+    "id_thuong_hieu": 75,
+    "mo_ta_ngan": "Bánh Ú Thập Cẩm làm thủ công từ nếp, đậu xanh, thịt, nước tro.",
+    "mo_ta_dai": "Bánh Ú Thập Cẩm mang hương vị Nam Bộ xưa, làm thủ công mỗi ngày từ nếp, đậu xanh, thịt, nước tro. Phù hợp trà chiều.",
+    "mui_huong_chinh": "nếp",
+    "huong_dan_su_dung": "Dùng ngay hoặc hâm nóng nhẹ, dùng kèm trà nóng.",
+    "canh_bao_an_toan": "Không dùng khi bánh có mùi lạ hoặc nấm mốc.",
+    "thanh_phan_tong_quan": "nếp, đậu xanh, thịt, nước tro",
+    "ghi_chu_bao_quan": "Bảo quản nơi khô mát, sau khi mở nên dùng trong 3 ngày; ngăn mát 14 ngày.",
+    "do_toa_mui": "manh",
+    "tao_cam_xuc": [
+      "hoài niệm",
+      "sum vầy"
+    ],
+    "dip_su_dung": [
+      "Trà Chiều",
+      "Tiếp Khách"
+    ],
+    "mua_phu_hop": [
+      "Thu",
+      "Đông"
+    ],
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 44,
+    "ten_san_pham": "Bánh Su Sê Thập Cẩm",
+    "slug": "banh-su-se-thap-cam",
+    "gia": {
+      "$numberDecimal": "290000.00"
+    },
+    "sku": "HVX-0044",
+    "so_luong_ton_kho": 78,
+    "noi_bat": false,
+    "so_lan_xem": 1074,
+    "trang_thai": "hien",
+    "hinh_chinh": "/images/products/banh-su-se-thap-cam.jpg",
+    "id_danh_muc": 75,
+    "id_thuong_hieu": 50,
+    "mo_ta_ngan": "Bánh Su Sê Thập Cẩm làm thủ công từ bột nếp, dừa nạo, lá dứa.",
+    "mo_ta_dai": "Bánh Su Sê Thập Cẩm mang hương vị Bắc Bộ xưa, làm thủ công mỗi ngày từ bột nếp, dừa nạo, lá dứa. Phù hợp đám cưới.",
+    "mui_huong_chinh": "bột nếp",
+    "huong_dan_su_dung": "Dùng ngay hoặc hâm nóng nhẹ, dùng kèm trà nóng.",
+    "canh_bao_an_toan": "Không dùng khi bánh có mùi lạ hoặc nấm mốc.",
+    "thanh_phan_tong_quan": "bột nếp, dừa nạo, lá dứa",
+    "ghi_chu_bao_quan": "Bảo quản nơi khô mát, sau khi mở nên dùng trong 3 ngày; ngăn mát 14 ngày.",
+    "do_toa_mui": "vua",
+    "tao_cam_xuc": [
+      "thư thái",
+      "trang trọng"
+    ],
+    "dip_su_dung": [
+      "Đám Cưới",
+      "Lễ Hỏi"
+    ],
+    "mua_phu_hop": [
+      "Xuân",
+      "Hè",
+      "Thu",
+      "Đông"
+    ],
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 45,
+    "ten_san_pham": "Bánh Mè Xửng Thập Cẩm",
+    "slug": "banh-me-xung-thap-cam",
+    "gia": {
+      "$numberDecimal": "385000.00"
+    },
+    "sku": "HVX-0045",
+    "so_luong_ton_kho": 175,
+    "noi_bat": false,
+    "so_lan_xem": 145,
+    "trang_thai": "hien",
+    "hinh_chinh": "/images/products/banh-me-xung-thap-cam.jpg",
+    "id_danh_muc": 78,
+    "id_thuong_hieu": 5,
+    "mo_ta_ngan": "Bánh Mè Xửng Thập Cẩm làm thủ công từ mè, mạch nha, đường.",
+    "mo_ta_dai": "Bánh Mè Xửng Thập Cẩm mang hương vị Trung Bộ xưa, làm thủ công mỗi ngày từ mè, mạch nha, đường. Phù hợp trung thu.",
+    "mui_huong_chinh": "mè",
+    "huong_dan_su_dung": "Dùng ngay hoặc hâm nóng nhẹ, dùng kèm trà nóng.",
+    "canh_bao_an_toan": "Không dùng khi bánh có mùi lạ hoặc nấm mốc.",
+    "thanh_phan_tong_quan": "mè, mạch nha, đường",
+    "ghi_chu_bao_quan": "Bảo quản nơi khô mát, sau khi mở nên dùng trong 3 ngày; ngăn mát 14 ngày.",
+    "do_toa_mui": "manh",
+    "tao_cam_xuc": [
+      "ấm áp",
+      "thư thái"
+    ],
+    "dip_su_dung": [
+      "Trung Thu",
+      "Quà Biếu"
+    ],
+    "mua_phu_hop": [
+      "Thu"
+    ],
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 46,
+    "ten_san_pham": "Bánh Tráng Nướng Thập Cẩm",
+    "slug": "banh-trang-nuong-thap-cam",
+    "gia": {
+      "$numberDecimal": "300000.00"
+    },
+    "sku": "HVX-0046",
+    "so_luong_ton_kho": 52,
+    "noi_bat": false,
+    "so_lan_xem": 148,
+    "trang_thai": "hien",
+    "hinh_chinh": "/images/products/banh-trang-nuong-thap-cam.jpg",
+    "id_danh_muc": 81,
+    "id_thuong_hieu": 96,
+    "mo_ta_ngan": "Bánh Tráng Nướng Thập Cẩm làm thủ công từ bột gạo, mè, hành phi.",
+    "mo_ta_dai": "Bánh Tráng Nướng Thập Cẩm mang hương vị Trung Bộ xưa, làm thủ công mỗi ngày từ bột gạo, mè, hành phi. Phù hợp tết nguyên đán.",
+    "mui_huong_chinh": "bột gạo",
+    "huong_dan_su_dung": "Dùng ngay hoặc hâm nóng nhẹ, dùng kèm trà nóng.",
+    "canh_bao_an_toan": "Không dùng khi bánh có mùi lạ hoặc nấm mốc.",
+    "thanh_phan_tong_quan": "bột gạo, mè, hành phi",
+    "ghi_chu_bao_quan": "Bảo quản nơi khô mát, sau khi mở nên dùng trong 3 ngày; ngăn mát 14 ngày.",
+    "do_toa_mui": "nhe",
+    "tao_cam_xuc": [
+      "thư thái",
+      "hoài niệm"
+    ],
+    "dip_su_dung": [
+      "Tết Nguyên Đán",
+      "Cúng Gia Tiên"
+    ],
+    "mua_phu_hop": [
+      "Xuân",
+      "Đông"
+    ],
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 47,
+    "ten_san_pham": "Bánh Khoai Mì Thập Cẩm",
+    "slug": "banh-khoai-mi-thap-cam",
+    "gia": {
+      "$numberDecimal": "555000.00"
+    },
+    "sku": "HVX-0047",
+    "so_luong_ton_kho": 115,
+    "noi_bat": false,
+    "so_lan_xem": 891,
+    "trang_thai": "hien",
+    "hinh_chinh": "/images/products/banh-khoai-mi-thap-cam.jpg",
+    "id_danh_muc": 88,
+    "id_thuong_hieu": 7,
+    "mo_ta_ngan": "Bánh Khoai Mì Thập Cẩm làm thủ công từ khoai mì, dừa, đường.",
+    "mo_ta_dai": "Bánh Khoai Mì Thập Cẩm mang hương vị Nam Bộ xưa, làm thủ công mỗi ngày từ khoai mì, dừa, đường. Phù hợp trà chiều.",
+    "mui_huong_chinh": "khoai mì",
+    "huong_dan_su_dung": "Dùng ngay hoặc hâm nóng nhẹ, dùng kèm trà nóng.",
+    "canh_bao_an_toan": "Không dùng khi bánh có mùi lạ hoặc nấm mốc.",
+    "thanh_phan_tong_quan": "khoai mì, dừa, đường",
+    "ghi_chu_bao_quan": "Bảo quản nơi khô mát, sau khi mở nên dùng trong 3 ngày; ngăn mát 14 ngày.",
+    "do_toa_mui": "nhe",
+    "tao_cam_xuc": [
+      "hoài niệm",
+      "vui vẻ"
+    ],
+    "dip_su_dung": [
+      "Trà Chiều",
+      "Tiếp Khách"
+    ],
+    "mua_phu_hop": [
+      "Thu",
+      "Đông"
+    ],
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 48,
+    "ten_san_pham": "Bánh Rán Thập Cẩm",
+    "slug": "banh-ran-thap-cam",
+    "gia": {
+      "$numberDecimal": "390000.00"
+    },
+    "sku": "HVX-0048",
+    "so_luong_ton_kho": 52,
+    "noi_bat": false,
+    "so_lan_xem": 390,
+    "trang_thai": "hien",
+    "hinh_chinh": "/images/products/banh-ran-thap-cam.jpg",
+    "id_danh_muc": 91,
+    "id_thuong_hieu": 42,
+    "mo_ta_ngan": "Bánh Rán Thập Cẩm làm thủ công từ bột nếp, đậu xanh, đường, mè.",
+    "mo_ta_dai": "Bánh Rán Thập Cẩm mang hương vị Bắc Bộ xưa, làm thủ công mỗi ngày từ bột nếp, đậu xanh, đường, mè. Phù hợp đám cưới.",
+    "mui_huong_chinh": "bột nếp",
+    "huong_dan_su_dung": "Dùng ngay hoặc hâm nóng nhẹ, dùng kèm trà nóng.",
+    "canh_bao_an_toan": "Không dùng khi bánh có mùi lạ hoặc nấm mốc.",
+    "thanh_phan_tong_quan": "bột nếp, đậu xanh, đường, mè",
+    "ghi_chu_bao_quan": "Bảo quản nơi khô mát, sau khi mở nên dùng trong 3 ngày; ngăn mát 14 ngày.",
+    "do_toa_mui": "nhe",
+    "tao_cam_xuc": [
+      "thư thái",
+      "hoài niệm"
+    ],
+    "dip_su_dung": [
+      "Đám Cưới",
+      "Lễ Hỏi"
+    ],
+    "mua_phu_hop": [
+      "Xuân",
+      "Hè",
+      "Thu",
+      "Đông"
+    ],
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 49,
+    "ten_san_pham": "Bánh Cuốn Ngọt Thập Cẩm",
+    "slug": "banh-cuon-ngot-thap-cam",
+    "gia": {
+      "$numberDecimal": "85000.00"
+    },
+    "sku": "HVX-0049",
+    "so_luong_ton_kho": 137,
+    "noi_bat": false,
+    "so_lan_xem": 629,
+    "trang_thai": "hien",
+    "hinh_chinh": "/images/products/banh-cuon-ngot-thap-cam.jpg",
+    "id_danh_muc": 94,
+    "id_thuong_hieu": 97,
+    "mo_ta_ngan": "Bánh Cuốn Ngọt Thập Cẩm làm thủ công từ bột gạo, đậu xanh, dừa.",
+    "mo_ta_dai": "Bánh Cuốn Ngọt Thập Cẩm mang hương vị Bắc Bộ xưa, làm thủ công mỗi ngày từ bột gạo, đậu xanh, dừa. Phù hợp trung thu.",
+    "mui_huong_chinh": "bột gạo",
+    "huong_dan_su_dung": "Dùng ngay hoặc hâm nóng nhẹ, dùng kèm trà nóng.",
+    "canh_bao_an_toan": "Không dùng khi bánh có mùi lạ hoặc nấm mốc.",
+    "thanh_phan_tong_quan": "bột gạo, đậu xanh, dừa",
+    "ghi_chu_bao_quan": "Bảo quản nơi khô mát, sau khi mở nên dùng trong 3 ngày; ngăn mát 14 ngày.",
+    "do_toa_mui": "nhe",
+    "tao_cam_xuc": [
+      "ấm áp",
+      "vui vẻ"
+    ],
+    "dip_su_dung": [
+      "Trung Thu",
+      "Quà Biếu"
+    ],
+    "mua_phu_hop": [
+      "Thu"
+    ],
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 50,
+    "ten_san_pham": "Bánh Quy Bơ Thập Cẩm",
+    "slug": "banh-quy-bo-thap-cam",
+    "gia": {
+      "$numberDecimal": "520000.00"
+    },
+    "sku": "HVX-0050",
+    "so_luong_ton_kho": 18,
+    "noi_bat": false,
+    "so_lan_xem": 1432,
+    "trang_thai": "hien",
+    "hinh_chinh": "/images/products/banh-quy-bo-thap-cam.jpg",
+    "id_danh_muc": 97,
+    "id_thuong_hieu": 4,
+    "mo_ta_ngan": "Bánh Quy Bơ Thập Cẩm làm thủ công từ bột mì, bơ, trứng.",
+    "mo_ta_dai": "Bánh Quy Bơ Thập Cẩm mang hương vị Nam Bộ xưa, làm thủ công mỗi ngày từ bột mì, bơ, trứng. Phù hợp tết nguyên đán.",
+    "mui_huong_chinh": "bột mì",
+    "huong_dan_su_dung": "Dùng ngay hoặc hâm nóng nhẹ, dùng kèm trà nóng.",
+    "canh_bao_an_toan": "Không dùng khi bánh có mùi lạ hoặc nấm mốc.",
+    "thanh_phan_tong_quan": "bột mì, bơ, trứng",
+    "ghi_chu_bao_quan": "Bảo quản nơi khô mát, sau khi mở nên dùng trong 3 ngày; ngăn mát 14 ngày.",
+    "do_toa_mui": "nhe",
+    "tao_cam_xuc": [
+      "sum vầy",
+      "ấm áp"
+    ],
+    "dip_su_dung": [
+      "Tết Nguyên Đán",
+      "Cúng Gia Tiên"
+    ],
+    "mua_phu_hop": [
+      "Xuân",
+      "Đông"
+    ],
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 51,
+    "ten_san_pham": "Bánh Chưng Đặc Biệt",
+    "slug": "banh-chung-dac-biet",
+    "gia": {
+      "$numberDecimal": "415000.00"
+    },
+    "sku": "HVX-0051",
+    "so_luong_ton_kho": 29,
+    "noi_bat": true,
+    "so_lan_xem": 607,
+    "trang_thai": "hien",
+    "hinh_chinh": "/images/products/banh-chung-dac-biet.jpg",
+    "id_danh_muc": 4,
+    "id_thuong_hieu": 59,
+    "mo_ta_ngan": "Bánh Chưng Đặc Biệt làm thủ công từ nếp cái hoa vàng, đậu xanh, thịt ba chỉ.",
+    "mo_ta_dai": "Bánh Chưng Đặc Biệt mang hương vị Bắc Bộ xưa, làm thủ công mỗi ngày từ nếp cái hoa vàng, đậu xanh, thịt ba chỉ. Phù hợp trà chiều.",
+    "mui_huong_chinh": "nếp cái hoa vàng",
+    "huong_dan_su_dung": "Dùng ngay hoặc hâm nóng nhẹ, dùng kèm trà nóng.",
+    "canh_bao_an_toan": "Không dùng khi bánh có mùi lạ hoặc nấm mốc.",
+    "thanh_phan_tong_quan": "nếp cái hoa vàng, đậu xanh, thịt ba chỉ",
+    "ghi_chu_bao_quan": "Bảo quản nơi khô mát, sau khi mở nên dùng trong 3 ngày; ngăn mát 14 ngày.",
+    "do_toa_mui": "manh",
+    "tao_cam_xuc": [
+      "trang trọng",
+      "thư thái"
+    ],
+    "dip_su_dung": [
+      "Trà Chiều",
+      "Tiếp Khách"
+    ],
+    "mua_phu_hop": [
+      "Thu",
+      "Đông"
+    ],
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 52,
+    "ten_san_pham": "Bánh Tét Đặc Biệt",
+    "slug": "banh-tet-dac-biet",
+    "gia": {
+      "$numberDecimal": "610000.00"
+    },
+    "sku": "HVX-0052",
+    "so_luong_ton_kho": 46,
+    "noi_bat": false,
+    "so_lan_xem": 1818,
+    "trang_thai": "hien",
+    "hinh_chinh": "/images/products/banh-tet-dac-biet.jpg",
+    "id_danh_muc": 7,
+    "id_thuong_hieu": 42,
+    "mo_ta_ngan": "Bánh Tét Đặc Biệt làm thủ công từ nếp, chuối, đậu xanh.",
+    "mo_ta_dai": "Bánh Tét Đặc Biệt mang hương vị Nam Bộ xưa, làm thủ công mỗi ngày từ nếp, chuối, đậu xanh. Phù hợp đám cưới.",
+    "mui_huong_chinh": "nếp",
+    "huong_dan_su_dung": "Dùng ngay hoặc hâm nóng nhẹ, dùng kèm trà nóng.",
+    "canh_bao_an_toan": "Không dùng khi bánh có mùi lạ hoặc nấm mốc.",
+    "thanh_phan_tong_quan": "nếp, chuối, đậu xanh",
+    "ghi_chu_bao_quan": "Bảo quản nơi khô mát, sau khi mở nên dùng trong 3 ngày; ngăn mát 14 ngày.",
+    "do_toa_mui": "nhe",
+    "tao_cam_xuc": [
+      "vui vẻ",
+      "hoài niệm"
+    ],
+    "dip_su_dung": [
+      "Đám Cưới",
+      "Lễ Hỏi"
+    ],
+    "mua_phu_hop": [
+      "Xuân",
+      "Hè",
+      "Thu",
+      "Đông"
+    ],
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 53,
+    "ten_san_pham": "Bánh Pía Đặc Biệt",
+    "slug": "banh-pia-dac-biet",
+    "gia": {
+      "$numberDecimal": "505000.00"
+    },
+    "sku": "HVX-0053",
+    "so_luong_ton_kho": 75,
+    "noi_bat": false,
+    "so_lan_xem": 1529,
+    "trang_thai": "hien",
+    "hinh_chinh": "/images/products/banh-pia-dac-biet.jpg",
+    "id_danh_muc": 10,
+    "id_thuong_hieu": 13,
+    "mo_ta_ngan": "Bánh Pía Đặc Biệt làm thủ công từ đậu xanh, sầu riêng, trứng muối.",
+    "mo_ta_dai": "Bánh Pía Đặc Biệt mang hương vị Nam Bộ xưa, làm thủ công mỗi ngày từ đậu xanh, sầu riêng, trứng muối. Phù hợp trung thu.",
+    "mui_huong_chinh": "đậu xanh",
+    "huong_dan_su_dung": "Dùng ngay hoặc hâm nóng nhẹ, dùng kèm trà nóng.",
+    "canh_bao_an_toan": "Không dùng khi bánh có mùi lạ hoặc nấm mốc.",
+    "thanh_phan_tong_quan": "đậu xanh, sầu riêng, trứng muối",
+    "ghi_chu_bao_quan": "Bảo quản nơi khô mát, sau khi mở nên dùng trong 3 ngày; ngăn mát 14 ngày.",
+    "do_toa_mui": "nhe",
+    "tao_cam_xuc": [
+      "trang trọng",
+      "sum vầy"
+    ],
+    "dip_su_dung": [
+      "Trung Thu",
+      "Quà Biếu"
+    ],
+    "mua_phu_hop": [
+      "Thu"
+    ],
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 54,
+    "ten_san_pham": "Bánh Dẻo Đặc Biệt",
+    "slug": "banh-deo-dac-biet",
+    "gia": {
+      "$numberDecimal": "500000.00"
+    },
+    "sku": "HVX-0054",
+    "so_luong_ton_kho": 84,
+    "noi_bat": false,
+    "so_lan_xem": 860,
+    "trang_thai": "hien",
+    "hinh_chinh": "/images/products/banh-deo-dac-biet.jpg",
+    "id_danh_muc": 13,
+    "id_thuong_hieu": 72,
+    "mo_ta_ngan": "Bánh Dẻo Đặc Biệt làm thủ công từ bột nếp rang, đường, hương bưởi.",
+    "mo_ta_dai": "Bánh Dẻo Đặc Biệt mang hương vị Bắc Bộ xưa, làm thủ công mỗi ngày từ bột nếp rang, đường, hương bưởi. Phù hợp tết nguyên đán.",
+    "mui_huong_chinh": "bột nếp rang",
+    "huong_dan_su_dung": "Dùng ngay hoặc hâm nóng nhẹ, dùng kèm trà nóng.",
+    "canh_bao_an_toan": "Không dùng khi bánh có mùi lạ hoặc nấm mốc.",
+    "thanh_phan_tong_quan": "bột nếp rang, đường, hương bưởi",
+    "ghi_chu_bao_quan": "Bảo quản nơi khô mát, sau khi mở nên dùng trong 3 ngày; ngăn mát 14 ngày.",
+    "do_toa_mui": "vua",
+    "tao_cam_xuc": [
+      "thư thái",
+      "ấm áp"
+    ],
+    "dip_su_dung": [
+      "Tết Nguyên Đán",
+      "Cúng Gia Tiên"
+    ],
+    "mua_phu_hop": [
+      "Xuân",
+      "Đông"
+    ],
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 55,
+    "ten_san_pham": "Bánh Nướng Đặc Biệt",
+    "slug": "banh-nuong-dac-biet",
+    "gia": {
+      "$numberDecimal": "75000.00"
+    },
+    "sku": "HVX-0055",
+    "so_luong_ton_kho": 109,
+    "noi_bat": false,
+    "so_lan_xem": 995,
+    "trang_thai": "hien",
+    "hinh_chinh": "/images/products/banh-nuong-dac-biet.jpg",
+    "id_danh_muc": 20,
+    "id_thuong_hieu": 47,
+    "mo_ta_ngan": "Bánh Nướng Đặc Biệt làm thủ công từ hạt sen, trứng muối, mứt bí.",
+    "mo_ta_dai": "Bánh Nướng Đặc Biệt mang hương vị Bắc Bộ xưa, làm thủ công mỗi ngày từ hạt sen, trứng muối, mứt bí. Phù hợp trà chiều.",
+    "mui_huong_chinh": "hạt sen",
+    "huong_dan_su_dung": "Dùng ngay hoặc hâm nóng nhẹ, dùng kèm trà nóng.",
+    "canh_bao_an_toan": "Không dùng khi bánh có mùi lạ hoặc nấm mốc.",
+    "thanh_phan_tong_quan": "hạt sen, trứng muối, mứt bí",
+    "ghi_chu_bao_quan": "Bảo quản nơi khô mát, sau khi mở nên dùng trong 3 ngày; ngăn mát 14 ngày.",
+    "do_toa_mui": "vua",
+    "tao_cam_xuc": [
+      "hoài niệm",
+      "vui vẻ"
+    ],
+    "dip_su_dung": [
+      "Trà Chiều",
+      "Tiếp Khách"
+    ],
+    "mua_phu_hop": [
+      "Thu",
+      "Đông"
+    ],
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 56,
+    "ten_san_pham": "Bánh Cốm Đặc Biệt",
+    "slug": "banh-com-dac-biet",
+    "gia": {
+      "$numberDecimal": "110000.00"
+    },
+    "sku": "HVX-0056",
+    "so_luong_ton_kho": 146,
+    "noi_bat": false,
+    "so_lan_xem": 958,
+    "trang_thai": "hien",
+    "hinh_chinh": "/images/products/banh-com-dac-biet.jpg",
+    "id_danh_muc": 23,
+    "id_thuong_hieu": 82,
+    "mo_ta_ngan": "Bánh Cốm Đặc Biệt làm thủ công từ cốm Vòng, đậu xanh, dừa.",
+    "mo_ta_dai": "Bánh Cốm Đặc Biệt mang hương vị Bắc Bộ xưa, làm thủ công mỗi ngày từ cốm Vòng, đậu xanh, dừa. Phù hợp đám cưới.",
+    "mui_huong_chinh": "cốm Vòng",
+    "huong_dan_su_dung": "Dùng ngay hoặc hâm nóng nhẹ, dùng kèm trà nóng.",
+    "canh_bao_an_toan": "Không dùng khi bánh có mùi lạ hoặc nấm mốc.",
+    "thanh_phan_tong_quan": "cốm Vòng, đậu xanh, dừa",
+    "ghi_chu_bao_quan": "Bảo quản nơi khô mát, sau khi mở nên dùng trong 3 ngày; ngăn mát 14 ngày.",
+    "do_toa_mui": "nhe",
+    "tao_cam_xuc": [
+      "sum vầy",
+      "trang trọng"
+    ],
+    "dip_su_dung": [
+      "Đám Cưới",
+      "Lễ Hỏi"
+    ],
+    "mua_phu_hop": [
+      "Xuân",
+      "Hè",
+      "Thu",
+      "Đông"
+    ],
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 57,
+    "ten_san_pham": "Bánh Phu Thê Đặc Biệt",
+    "slug": "banh-phu-the-dac-biet",
+    "gia": {
+      "$numberDecimal": "125000.00"
+    },
+    "sku": "HVX-0057",
+    "so_luong_ton_kho": 35,
+    "noi_bat": false,
+    "so_lan_xem": 397,
+    "trang_thai": "hien",
+    "hinh_chinh": "/images/products/banh-phu-the-dac-biet.jpg",
+    "id_danh_muc": 26,
+    "id_thuong_hieu": 9,
+    "mo_ta_ngan": "Bánh Phu Thê Đặc Biệt làm thủ công từ bột gạo, đậu xanh, dừa nạo.",
+    "mo_ta_dai": "Bánh Phu Thê Đặc Biệt mang hương vị Bắc Bộ xưa, làm thủ công mỗi ngày từ bột gạo, đậu xanh, dừa nạo. Phù hợp trung thu.",
+    "mui_huong_chinh": "bột gạo",
+    "huong_dan_su_dung": "Dùng ngay hoặc hâm nóng nhẹ, dùng kèm trà nóng.",
+    "canh_bao_an_toan": "Không dùng khi bánh có mùi lạ hoặc nấm mốc.",
+    "thanh_phan_tong_quan": "bột gạo, đậu xanh, dừa nạo",
+    "ghi_chu_bao_quan": "Bảo quản nơi khô mát, sau khi mở nên dùng trong 3 ngày; ngăn mát 14 ngày.",
+    "do_toa_mui": "vua",
+    "tao_cam_xuc": [
+      "trang trọng",
+      "thư thái"
+    ],
+    "dip_su_dung": [
+      "Trung Thu",
+      "Quà Biếu"
+    ],
+    "mua_phu_hop": [
+      "Thu"
+    ],
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 58,
+    "ten_san_pham": "Bánh Đậu Xanh Đặc Biệt",
+    "slug": "banh-dau-xanh-dac-biet",
+    "gia": {
+      "$numberDecimal": "240000.00"
+    },
+    "sku": "HVX-0058",
+    "so_luong_ton_kho": 170,
+    "noi_bat": false,
+    "so_lan_xem": 1408,
+    "trang_thai": "hien",
+    "hinh_chinh": "/images/products/banh-dau-xanh-dac-biet.jpg",
+    "id_danh_muc": 29,
+    "id_thuong_hieu": 48,
+    "mo_ta_ngan": "Bánh Đậu Xanh Đặc Biệt làm thủ công từ đậu xanh, đường, dầu thực vật.",
+    "mo_ta_dai": "Bánh Đậu Xanh Đặc Biệt mang hương vị Bắc Bộ xưa, làm thủ công mỗi ngày từ đậu xanh, đường, dầu thực vật. Phù hợp tết nguyên đán.",
+    "mui_huong_chinh": "đậu xanh",
+    "huong_dan_su_dung": "Dùng ngay hoặc hâm nóng nhẹ, dùng kèm trà nóng.",
+    "canh_bao_an_toan": "Không dùng khi bánh có mùi lạ hoặc nấm mốc.",
+    "thanh_phan_tong_quan": "đậu xanh, đường, dầu thực vật",
+    "ghi_chu_bao_quan": "Bảo quản nơi khô mát, sau khi mở nên dùng trong 3 ngày; ngăn mát 14 ngày.",
+    "do_toa_mui": "manh",
+    "tao_cam_xuc": [
+      "thư thái",
+      "hoài niệm"
+    ],
+    "dip_su_dung": [
+      "Tết Nguyên Đán",
+      "Cúng Gia Tiên"
+    ],
+    "mua_phu_hop": [
+      "Xuân",
+      "Đông"
+    ],
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 59,
+    "ten_san_pham": "Bánh Gai Đặc Biệt",
+    "slug": "banh-gai-dac-biet",
+    "gia": {
+      "$numberDecimal": "335000.00"
+    },
+    "sku": "HVX-0059",
+    "so_luong_ton_kho": 55,
+    "noi_bat": true,
+    "so_lan_xem": 183,
+    "trang_thai": "hien",
+    "hinh_chinh": "/images/products/banh-gai-dac-biet.jpg",
+    "id_danh_muc": 36,
+    "id_thuong_hieu": 71,
+    "mo_ta_ngan": "Bánh Gai Đặc Biệt làm thủ công từ lá gai, đậu xanh, mỡ phần.",
+    "mo_ta_dai": "Bánh Gai Đặc Biệt mang hương vị Bắc Bộ xưa, làm thủ công mỗi ngày từ lá gai, đậu xanh, mỡ phần. Phù hợp trà chiều.",
+    "mui_huong_chinh": "lá gai",
+    "huong_dan_su_dung": "Dùng ngay hoặc hâm nóng nhẹ, dùng kèm trà nóng.",
+    "canh_bao_an_toan": "Không dùng khi bánh có mùi lạ hoặc nấm mốc.",
+    "thanh_phan_tong_quan": "lá gai, đậu xanh, mỡ phần",
+    "ghi_chu_bao_quan": "Bảo quản nơi khô mát, sau khi mở nên dùng trong 3 ngày; ngăn mát 14 ngày.",
+    "do_toa_mui": "nhe",
+    "tao_cam_xuc": [
+      "hoài niệm",
+      "sum vầy"
+    ],
+    "dip_su_dung": [
+      "Trà Chiều",
+      "Tiếp Khách"
+    ],
+    "mua_phu_hop": [
+      "Thu",
+      "Đông"
+    ],
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 60,
+    "ten_san_pham": "Bánh Ít Đặc Biệt",
+    "slug": "banh-it-dac-biet",
+    "gia": {
+      "$numberDecimal": "610000.00"
+    },
+    "sku": "HVX-0060",
+    "so_luong_ton_kho": 78,
+    "noi_bat": true,
+    "so_lan_xem": 1298,
+    "trang_thai": "hien",
+    "hinh_chinh": "/images/products/banh-it-dac-biet.jpg",
+    "id_danh_muc": 39,
+    "id_thuong_hieu": 86,
+    "mo_ta_ngan": "Bánh Ít Đặc Biệt làm thủ công từ nếp, nhân dừa, lá chuối.",
+    "mo_ta_dai": "Bánh Ít Đặc Biệt mang hương vị Trung Bộ xưa, làm thủ công mỗi ngày từ nếp, nhân dừa, lá chuối. Phù hợp đám cưới.",
+    "mui_huong_chinh": "nếp",
+    "huong_dan_su_dung": "Dùng ngay hoặc hâm nóng nhẹ, dùng kèm trà nóng.",
+    "canh_bao_an_toan": "Không dùng khi bánh có mùi lạ hoặc nấm mốc.",
+    "thanh_phan_tong_quan": "nếp, nhân dừa, lá chuối",
+    "ghi_chu_bao_quan": "Bảo quản nơi khô mát, sau khi mở nên dùng trong 3 ngày; ngăn mát 14 ngày.",
+    "do_toa_mui": "nhe",
+    "tao_cam_xuc": [
+      "thư thái",
+      "hoài niệm"
+    ],
+    "dip_su_dung": [
+      "Đám Cưới",
+      "Lễ Hỏi"
+    ],
+    "mua_phu_hop": [
+      "Xuân",
+      "Hè",
+      "Thu",
+      "Đông"
+    ],
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 61,
+    "ten_san_pham": "Bánh Bèo Đặc Biệt",
+    "slug": "banh-beo-dac-biet",
+    "gia": {
+      "$numberDecimal": "465000.00"
+    },
+    "sku": "HVX-0061",
+    "so_luong_ton_kho": 69,
+    "noi_bat": false,
+    "so_lan_xem": 849,
+    "trang_thai": "hien",
+    "hinh_chinh": "/images/products/banh-beo-dac-biet.jpg",
+    "id_danh_muc": 42,
+    "id_thuong_hieu": 85,
+    "mo_ta_ngan": "Bánh Bèo Đặc Biệt làm thủ công từ bột gạo, tôm chấy, mỡ hành.",
+    "mo_ta_dai": "Bánh Bèo Đặc Biệt mang hương vị Trung Bộ xưa, làm thủ công mỗi ngày từ bột gạo, tôm chấy, mỡ hành. Phù hợp trung thu.",
+    "mui_huong_chinh": "bột gạo",
+    "huong_dan_su_dung": "Dùng ngay hoặc hâm nóng nhẹ, dùng kèm trà nóng.",
+    "canh_bao_an_toan": "Không dùng khi bánh có mùi lạ hoặc nấm mốc.",
+    "thanh_phan_tong_quan": "bột gạo, tôm chấy, mỡ hành",
+    "ghi_chu_bao_quan": "Bảo quản nơi khô mát, sau khi mở nên dùng trong 3 ngày; ngăn mát 14 ngày.",
+    "do_toa_mui": "vua",
+    "tao_cam_xuc": [
+      "trang trọng",
+      "thư thái"
+    ],
+    "dip_su_dung": [
+      "Trung Thu",
+      "Quà Biếu"
+    ],
+    "mua_phu_hop": [
+      "Thu"
+    ],
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 62,
+    "ten_san_pham": "Bánh Nậm Đặc Biệt",
+    "slug": "banh-nam-dac-biet",
+    "gia": {
+      "$numberDecimal": "500000.00"
+    },
+    "sku": "HVX-0062",
+    "so_luong_ton_kho": 96,
+    "noi_bat": false,
+    "so_lan_xem": 708,
+    "trang_thai": "hien",
+    "hinh_chinh": "/images/products/banh-nam-dac-biet.jpg",
+    "id_danh_muc": 45,
+    "id_thuong_hieu": 64,
+    "mo_ta_ngan": "Bánh Nậm Đặc Biệt làm thủ công từ bột gạo, tôm, thịt băm.",
+    "mo_ta_dai": "Bánh Nậm Đặc Biệt mang hương vị Trung Bộ xưa, làm thủ công mỗi ngày từ bột gạo, tôm, thịt băm. Phù hợp tết nguyên đán.",
+    "mui_huong_chinh": "bột gạo",
+    "huong_dan_su_dung": "Dùng ngay hoặc hâm nóng nhẹ, dùng kèm trà nóng.",
+    "canh_bao_an_toan": "Không dùng khi bánh có mùi lạ hoặc nấm mốc.",
+    "thanh_phan_tong_quan": "bột gạo, tôm, thịt băm",
+    "ghi_chu_bao_quan": "Bảo quản nơi khô mát, sau khi mở nên dùng trong 3 ngày; ngăn mát 14 ngày.",
+    "do_toa_mui": "manh",
+    "tao_cam_xuc": [
+      "thư thái",
+      "trang trọng"
+    ],
+    "dip_su_dung": [
+      "Tết Nguyên Đán",
+      "Cúng Gia Tiên"
+    ],
+    "mua_phu_hop": [
+      "Xuân",
+      "Đông"
+    ],
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 63,
+    "ten_san_pham": "Bánh Ram Đặc Biệt",
+    "slug": "banh-ram-dac-biet",
+    "gia": {
+      "$numberDecimal": "435000.00"
+    },
+    "sku": "HVX-0063",
+    "so_luong_ton_kho": 131,
+    "noi_bat": false,
+    "so_lan_xem": 1499,
+    "trang_thai": "hien",
+    "hinh_chinh": "/images/products/banh-ram-dac-biet.jpg",
+    "id_danh_muc": 52,
+    "id_thuong_hieu": 75,
+    "mo_ta_ngan": "Bánh Ram Đặc Biệt làm thủ công từ bột nếp, tôm thịt, dầu ăn.",
+    "mo_ta_dai": "Bánh Ram Đặc Biệt mang hương vị Trung Bộ xưa, làm thủ công mỗi ngày từ bột nếp, tôm thịt, dầu ăn. Phù hợp trà chiều.",
+    "mui_huong_chinh": "bột nếp",
+    "huong_dan_su_dung": "Dùng ngay hoặc hâm nóng nhẹ, dùng kèm trà nóng.",
+    "canh_bao_an_toan": "Không dùng khi bánh có mùi lạ hoặc nấm mốc.",
+    "thanh_phan_tong_quan": "bột nếp, tôm thịt, dầu ăn",
+    "ghi_chu_bao_quan": "Bảo quản nơi khô mát, sau khi mở nên dùng trong 3 ngày; ngăn mát 14 ngày.",
+    "do_toa_mui": "vua",
+    "tao_cam_xuc": [
+      "trang trọng",
+      "sum vầy"
+    ],
+    "dip_su_dung": [
+      "Trà Chiều",
+      "Tiếp Khách"
+    ],
+    "mua_phu_hop": [
+      "Thu",
+      "Đông"
+    ],
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 64,
+    "ten_san_pham": "Bánh In Đặc Biệt",
+    "slug": "banh-in-dac-biet",
+    "gia": {
+      "$numberDecimal": "150000.00"
+    },
+    "sku": "HVX-0064",
+    "so_luong_ton_kho": 94,
+    "noi_bat": false,
+    "so_lan_xem": 1206,
+    "trang_thai": "hien",
+    "hinh_chinh": "/images/products/banh-in-dac-biet.jpg",
+    "id_danh_muc": 55,
+    "id_thuong_hieu": 82,
+    "mo_ta_ngan": "Bánh In Đặc Biệt làm thủ công từ bột nếp, đường, mè.",
+    "mo_ta_dai": "Bánh In Đặc Biệt mang hương vị Nam Bộ xưa, làm thủ công mỗi ngày từ bột nếp, đường, mè. Phù hợp đám cưới.",
+    "mui_huong_chinh": "bột nếp",
+    "huong_dan_su_dung": "Dùng ngay hoặc hâm nóng nhẹ, dùng kèm trà nóng.",
+    "canh_bao_an_toan": "Không dùng khi bánh có mùi lạ hoặc nấm mốc.",
+    "thanh_phan_tong_quan": "bột nếp, đường, mè",
+    "ghi_chu_bao_quan": "Bảo quản nơi khô mát, sau khi mở nên dùng trong 3 ngày; ngăn mát 14 ngày.",
+    "do_toa_mui": "nhe",
+    "tao_cam_xuc": [
+      "vui vẻ",
+      "trang trọng"
+    ],
+    "dip_su_dung": [
+      "Đám Cưới",
+      "Lễ Hỏi"
+    ],
+    "mua_phu_hop": [
+      "Xuân",
+      "Hè",
+      "Thu",
+      "Đông"
+    ],
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 65,
+    "ten_san_pham": "Bánh Tổ Đặc Biệt",
+    "slug": "banh-to-dac-biet",
+    "gia": {
+      "$numberDecimal": "245000.00"
+    },
+    "sku": "HVX-0065",
+    "so_luong_ton_kho": 135,
+    "noi_bat": true,
+    "so_lan_xem": 725,
+    "trang_thai": "hien",
+    "hinh_chinh": "/images/products/banh-to-dac-biet.jpg",
+    "id_danh_muc": 58,
+    "id_thuong_hieu": 81,
+    "mo_ta_ngan": "Bánh Tổ Đặc Biệt làm thủ công từ nếp, đường thốt nốt, mè.",
+    "mo_ta_dai": "Bánh Tổ Đặc Biệt mang hương vị Nam Bộ xưa, làm thủ công mỗi ngày từ nếp, đường thốt nốt, mè. Phù hợp trung thu.",
+    "mui_huong_chinh": "nếp",
+    "huong_dan_su_dung": "Dùng ngay hoặc hâm nóng nhẹ, dùng kèm trà nóng.",
+    "canh_bao_an_toan": "Không dùng khi bánh có mùi lạ hoặc nấm mốc.",
+    "thanh_phan_tong_quan": "nếp, đường thốt nốt, mè",
+    "ghi_chu_bao_quan": "Bảo quản nơi khô mát, sau khi mở nên dùng trong 3 ngày; ngăn mát 14 ngày.",
+    "do_toa_mui": "nhe",
+    "tao_cam_xuc": [
+      "hoài niệm",
+      "vui vẻ"
+    ],
+    "dip_su_dung": [
+      "Trung Thu",
+      "Quà Biếu"
+    ],
+    "mua_phu_hop": [
+      "Thu"
+    ],
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 66,
+    "ten_san_pham": "Bánh Lọt Đặc Biệt",
+    "slug": "banh-lot-dac-biet",
+    "gia": {
+      "$numberDecimal": "480000.00"
+    },
+    "sku": "HVX-0066",
+    "so_luong_ton_kho": 94,
+    "noi_bat": false,
+    "so_lan_xem": 1112,
+    "trang_thai": "hien",
+    "hinh_chinh": "/images/products/banh-lot-dac-biet.jpg",
+    "id_danh_muc": 61,
+    "id_thuong_hieu": 96,
+    "mo_ta_ngan": "Bánh Lọt Đặc Biệt làm thủ công từ bột gạo, nước cốt dừa, lá dứa.",
+    "mo_ta_dai": "Bánh Lọt Đặc Biệt mang hương vị Nam Bộ xưa, làm thủ công mỗi ngày từ bột gạo, nước cốt dừa, lá dứa. Phù hợp tết nguyên đán.",
+    "mui_huong_chinh": "bột gạo",
+    "huong_dan_su_dung": "Dùng ngay hoặc hâm nóng nhẹ, dùng kèm trà nóng.",
+    "canh_bao_an_toan": "Không dùng khi bánh có mùi lạ hoặc nấm mốc.",
+    "thanh_phan_tong_quan": "bột gạo, nước cốt dừa, lá dứa",
+    "ghi_chu_bao_quan": "Bảo quản nơi khô mát, sau khi mở nên dùng trong 3 ngày; ngăn mát 14 ngày.",
+    "do_toa_mui": "nhe",
+    "tao_cam_xuc": [
+      "sum vầy",
+      "hoài niệm"
+    ],
+    "dip_su_dung": [
+      "Tết Nguyên Đán",
+      "Cúng Gia Tiên"
+    ],
+    "mua_phu_hop": [
+      "Xuân",
+      "Đông"
+    ],
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 67,
+    "ten_san_pham": "Bánh Da Lợn Đặc Biệt",
+    "slug": "banh-da-lon-dac-biet",
+    "gia": {
+      "$numberDecimal": "575000.00"
+    },
+    "sku": "HVX-0067",
+    "so_luong_ton_kho": 35,
+    "noi_bat": false,
+    "so_lan_xem": 447,
+    "trang_thai": "hien",
+    "hinh_chinh": "/images/products/banh-da-lon-dac-biet.jpg",
+    "id_danh_muc": 68,
+    "id_thuong_hieu": 3,
+    "mo_ta_ngan": "Bánh Da Lợn Đặc Biệt làm thủ công từ bột năng, đậu xanh, sầu riêng.",
+    "mo_ta_dai": "Bánh Da Lợn Đặc Biệt mang hương vị Nam Bộ xưa, làm thủ công mỗi ngày từ bột năng, đậu xanh, sầu riêng. Phù hợp trà chiều.",
+    "mui_huong_chinh": "bột năng",
+    "huong_dan_su_dung": "Dùng ngay hoặc hâm nóng nhẹ, dùng kèm trà nóng.",
+    "canh_bao_an_toan": "Không dùng khi bánh có mùi lạ hoặc nấm mốc.",
+    "thanh_phan_tong_quan": "bột năng, đậu xanh, sầu riêng",
+    "ghi_chu_bao_quan": "Bảo quản nơi khô mát, sau khi mở nên dùng trong 3 ngày; ngăn mát 14 ngày.",
+    "do_toa_mui": "manh",
+    "tao_cam_xuc": [
+      "hoài niệm",
+      "vui vẻ"
+    ],
+    "dip_su_dung": [
+      "Trà Chiều",
+      "Tiếp Khách"
+    ],
+    "mua_phu_hop": [
+      "Thu",
+      "Đông"
+    ],
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 68,
+    "ten_san_pham": "Bánh Ú Đặc Biệt",
+    "slug": "banh-u-dac-biet",
+    "gia": {
+      "$numberDecimal": "330000.00"
+    },
+    "sku": "HVX-0068",
+    "so_luong_ton_kho": 12,
+    "noi_bat": true,
+    "so_lan_xem": 138,
+    "trang_thai": "hien",
+    "hinh_chinh": "/images/products/banh-u-dac-biet.jpg",
+    "id_danh_muc": 71,
+    "id_thuong_hieu": 54,
+    "mo_ta_ngan": "Bánh Ú Đặc Biệt làm thủ công từ nếp, đậu xanh, thịt, nước tro.",
+    "mo_ta_dai": "Bánh Ú Đặc Biệt mang hương vị Nam Bộ xưa, làm thủ công mỗi ngày từ nếp, đậu xanh, thịt, nước tro. Phù hợp đám cưới.",
+    "mui_huong_chinh": "nếp",
+    "huong_dan_su_dung": "Dùng ngay hoặc hâm nóng nhẹ, dùng kèm trà nóng.",
+    "canh_bao_an_toan": "Không dùng khi bánh có mùi lạ hoặc nấm mốc.",
+    "thanh_phan_tong_quan": "nếp, đậu xanh, thịt, nước tro",
+    "ghi_chu_bao_quan": "Bảo quản nơi khô mát, sau khi mở nên dùng trong 3 ngày; ngăn mát 14 ngày.",
+    "do_toa_mui": "manh",
+    "tao_cam_xuc": [
+      "vui vẻ",
+      "trang trọng"
+    ],
+    "dip_su_dung": [
+      "Đám Cưới",
+      "Lễ Hỏi"
+    ],
+    "mua_phu_hop": [
+      "Xuân",
+      "Hè",
+      "Thu",
+      "Đông"
+    ],
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 69,
+    "ten_san_pham": "Bánh Su Sê Đặc Biệt",
+    "slug": "banh-su-se-dac-biet",
+    "gia": {
+      "$numberDecimal": "585000.00"
+    },
+    "sku": "HVX-0069",
+    "so_luong_ton_kho": 99,
+    "noi_bat": false,
+    "so_lan_xem": 921,
+    "trang_thai": "hien",
+    "hinh_chinh": "/images/products/banh-su-se-dac-biet.jpg",
+    "id_danh_muc": 74,
+    "id_thuong_hieu": 93,
+    "mo_ta_ngan": "Bánh Su Sê Đặc Biệt làm thủ công từ bột nếp, dừa nạo, lá dứa.",
+    "mo_ta_dai": "Bánh Su Sê Đặc Biệt mang hương vị Bắc Bộ xưa, làm thủ công mỗi ngày từ bột nếp, dừa nạo, lá dứa. Phù hợp trung thu.",
+    "mui_huong_chinh": "bột nếp",
+    "huong_dan_su_dung": "Dùng ngay hoặc hâm nóng nhẹ, dùng kèm trà nóng.",
+    "canh_bao_an_toan": "Không dùng khi bánh có mùi lạ hoặc nấm mốc.",
+    "thanh_phan_tong_quan": "bột nếp, dừa nạo, lá dứa",
+    "ghi_chu_bao_quan": "Bảo quản nơi khô mát, sau khi mở nên dùng trong 3 ngày; ngăn mát 14 ngày.",
+    "do_toa_mui": "nhe",
+    "tao_cam_xuc": [
+      "hoài niệm",
+      "vui vẻ"
+    ],
+    "dip_su_dung": [
+      "Trung Thu",
+      "Quà Biếu"
+    ],
+    "mua_phu_hop": [
+      "Thu"
+    ],
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 70,
+    "ten_san_pham": "Bánh Mè Xửng Đặc Biệt",
+    "slug": "banh-me-xung-dac-biet",
+    "gia": {
+      "$numberDecimal": "220000.00"
+    },
+    "sku": "HVX-0070",
+    "so_luong_ton_kho": 190,
+    "noi_bat": false,
+    "so_lan_xem": 92,
+    "trang_thai": "hien",
+    "hinh_chinh": "/images/products/banh-me-xung-dac-biet.jpg",
+    "id_danh_muc": 77,
+    "id_thuong_hieu": 52,
+    "mo_ta_ngan": "Bánh Mè Xửng Đặc Biệt làm thủ công từ mè, mạch nha, đường.",
+    "mo_ta_dai": "Bánh Mè Xửng Đặc Biệt mang hương vị Trung Bộ xưa, làm thủ công mỗi ngày từ mè, mạch nha, đường. Phù hợp tết nguyên đán.",
+    "mui_huong_chinh": "mè",
+    "huong_dan_su_dung": "Dùng ngay hoặc hâm nóng nhẹ, dùng kèm trà nóng.",
+    "canh_bao_an_toan": "Không dùng khi bánh có mùi lạ hoặc nấm mốc.",
+    "thanh_phan_tong_quan": "mè, mạch nha, đường",
+    "ghi_chu_bao_quan": "Bảo quản nơi khô mát, sau khi mở nên dùng trong 3 ngày; ngăn mát 14 ngày.",
+    "do_toa_mui": "nhe",
+    "tao_cam_xuc": [
+      "vui vẻ",
+      "ấm áp"
+    ],
+    "dip_su_dung": [
+      "Tết Nguyên Đán",
+      "Cúng Gia Tiên"
+    ],
+    "mua_phu_hop": [
+      "Xuân",
+      "Đông"
+    ],
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 71,
+    "ten_san_pham": "Bánh Tráng Nướng Đặc Biệt",
+    "slug": "banh-trang-nuong-dac-biet",
+    "gia": {
+      "$numberDecimal": "35000.00"
+    },
+    "sku": "HVX-0071",
+    "so_luong_ton_kho": 97,
+    "noi_bat": false,
+    "so_lan_xem": 1731,
+    "trang_thai": "hien",
+    "hinh_chinh": "/images/products/banh-trang-nuong-dac-biet.jpg",
+    "id_danh_muc": 84,
+    "id_thuong_hieu": 51,
+    "mo_ta_ngan": "Bánh Tráng Nướng Đặc Biệt làm thủ công từ bột gạo, mè, hành phi.",
+    "mo_ta_dai": "Bánh Tráng Nướng Đặc Biệt mang hương vị Trung Bộ xưa, làm thủ công mỗi ngày từ bột gạo, mè, hành phi. Phù hợp trà chiều.",
+    "mui_huong_chinh": "bột gạo",
+    "huong_dan_su_dung": "Dùng ngay hoặc hâm nóng nhẹ, dùng kèm trà nóng.",
+    "canh_bao_an_toan": "Không dùng khi bánh có mùi lạ hoặc nấm mốc.",
+    "thanh_phan_tong_quan": "bột gạo, mè, hành phi",
+    "ghi_chu_bao_quan": "Bảo quản nơi khô mát, sau khi mở nên dùng trong 3 ngày; ngăn mát 14 ngày.",
+    "do_toa_mui": "vua",
+    "tao_cam_xuc": [
+      "trang trọng",
+      "sum vầy"
+    ],
+    "dip_su_dung": [
+      "Trà Chiều",
+      "Tiếp Khách"
+    ],
+    "mua_phu_hop": [
+      "Thu",
+      "Đông"
+    ],
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 72,
+    "ten_san_pham": "Bánh Khoai Mì Đặc Biệt",
+    "slug": "banh-khoai-mi-dac-biet",
+    "gia": {
+      "$numberDecimal": "550000.00"
+    },
+    "sku": "HVX-0072",
+    "so_luong_ton_kho": 176,
+    "noi_bat": true,
+    "so_lan_xem": 1886,
+    "trang_thai": "hien",
+    "hinh_chinh": "/images/products/banh-khoai-mi-dac-biet.jpg",
+    "id_danh_muc": 87,
+    "id_thuong_hieu": 14,
+    "mo_ta_ngan": "Bánh Khoai Mì Đặc Biệt làm thủ công từ khoai mì, dừa, đường.",
+    "mo_ta_dai": "Bánh Khoai Mì Đặc Biệt mang hương vị Nam Bộ xưa, làm thủ công mỗi ngày từ khoai mì, dừa, đường. Phù hợp đám cưới.",
+    "mui_huong_chinh": "khoai mì",
+    "huong_dan_su_dung": "Dùng ngay hoặc hâm nóng nhẹ, dùng kèm trà nóng.",
+    "canh_bao_an_toan": "Không dùng khi bánh có mùi lạ hoặc nấm mốc.",
+    "thanh_phan_tong_quan": "khoai mì, dừa, đường",
+    "ghi_chu_bao_quan": "Bảo quản nơi khô mát, sau khi mở nên dùng trong 3 ngày; ngăn mát 14 ngày.",
+    "do_toa_mui": "nhe",
+    "tao_cam_xuc": [
+      "sum vầy",
+      "hoài niệm"
+    ],
+    "dip_su_dung": [
+      "Đám Cưới",
+      "Lễ Hỏi"
+    ],
+    "mua_phu_hop": [
+      "Xuân",
+      "Hè",
+      "Thu",
+      "Đông"
+    ],
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 73,
+    "ten_san_pham": "Bánh Rán Đặc Biệt",
+    "slug": "banh-ran-dac-biet",
+    "gia": {
+      "$numberDecimal": "125000.00"
+    },
+    "sku": "HVX-0073",
+    "so_luong_ton_kho": 199,
+    "noi_bat": false,
+    "so_lan_xem": 1213,
+    "trang_thai": "hien",
+    "hinh_chinh": "/images/products/banh-ran-dac-biet.jpg",
+    "id_danh_muc": 90,
+    "id_thuong_hieu": 13,
+    "mo_ta_ngan": "Bánh Rán Đặc Biệt làm thủ công từ bột nếp, đậu xanh, đường, mè.",
+    "mo_ta_dai": "Bánh Rán Đặc Biệt mang hương vị Bắc Bộ xưa, làm thủ công mỗi ngày từ bột nếp, đậu xanh, đường, mè. Phù hợp trung thu.",
+    "mui_huong_chinh": "bột nếp",
+    "huong_dan_su_dung": "Dùng ngay hoặc hâm nóng nhẹ, dùng kèm trà nóng.",
+    "canh_bao_an_toan": "Không dùng khi bánh có mùi lạ hoặc nấm mốc.",
+    "thanh_phan_tong_quan": "bột nếp, đậu xanh, đường, mè",
+    "ghi_chu_bao_quan": "Bảo quản nơi khô mát, sau khi mở nên dùng trong 3 ngày; ngăn mát 14 ngày.",
+    "do_toa_mui": "nhe",
+    "tao_cam_xuc": [
+      "trang trọng",
+      "thư thái"
+    ],
+    "dip_su_dung": [
+      "Trung Thu",
+      "Quà Biếu"
+    ],
+    "mua_phu_hop": [
+      "Thu"
+    ],
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 74,
+    "ten_san_pham": "Bánh Cuốn Ngọt Đặc Biệt",
+    "slug": "banh-cuon-ngot-dac-biet",
+    "gia": {
+      "$numberDecimal": "80000.00"
+    },
+    "sku": "HVX-0074",
+    "so_luong_ton_kho": 194,
+    "noi_bat": false,
+    "so_lan_xem": 192,
+    "trang_thai": "hien",
+    "hinh_chinh": "/images/products/banh-cuon-ngot-dac-biet.jpg",
+    "id_danh_muc": 93,
+    "id_thuong_hieu": 16,
+    "mo_ta_ngan": "Bánh Cuốn Ngọt Đặc Biệt làm thủ công từ bột gạo, đậu xanh, dừa.",
+    "mo_ta_dai": "Bánh Cuốn Ngọt Đặc Biệt mang hương vị Bắc Bộ xưa, làm thủ công mỗi ngày từ bột gạo, đậu xanh, dừa. Phù hợp tết nguyên đán.",
+    "mui_huong_chinh": "bột gạo",
+    "huong_dan_su_dung": "Dùng ngay hoặc hâm nóng nhẹ, dùng kèm trà nóng.",
+    "canh_bao_an_toan": "Không dùng khi bánh có mùi lạ hoặc nấm mốc.",
+    "thanh_phan_tong_quan": "bột gạo, đậu xanh, dừa",
+    "ghi_chu_bao_quan": "Bảo quản nơi khô mát, sau khi mở nên dùng trong 3 ngày; ngăn mát 14 ngày.",
+    "do_toa_mui": "nhe",
+    "tao_cam_xuc": [
+      "sum vầy",
+      "hoài niệm"
+    ],
+    "dip_su_dung": [
+      "Tết Nguyên Đán",
+      "Cúng Gia Tiên"
+    ],
+    "mua_phu_hop": [
+      "Xuân",
+      "Đông"
+    ],
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 75,
+    "ten_san_pham": "Bánh Quy Bơ Đặc Biệt",
+    "slug": "banh-quy-bo-dac-biet",
+    "gia": {
+      "$numberDecimal": "95000.00"
+    },
+    "sku": "HVX-0075",
+    "so_luong_ton_kho": 41,
+    "noi_bat": false,
+    "so_lan_xem": 1063,
+    "trang_thai": "hien",
+    "hinh_chinh": "/images/products/banh-quy-bo-dac-biet.jpg",
+    "id_danh_muc": 100,
+    "id_thuong_hieu": 7,
+    "mo_ta_ngan": "Bánh Quy Bơ Đặc Biệt làm thủ công từ bột mì, bơ, trứng.",
+    "mo_ta_dai": "Bánh Quy Bơ Đặc Biệt mang hương vị Nam Bộ xưa, làm thủ công mỗi ngày từ bột mì, bơ, trứng. Phù hợp trà chiều.",
+    "mui_huong_chinh": "bột mì",
+    "huong_dan_su_dung": "Dùng ngay hoặc hâm nóng nhẹ, dùng kèm trà nóng.",
+    "canh_bao_an_toan": "Không dùng khi bánh có mùi lạ hoặc nấm mốc.",
+    "thanh_phan_tong_quan": "bột mì, bơ, trứng",
+    "ghi_chu_bao_quan": "Bảo quản nơi khô mát, sau khi mở nên dùng trong 3 ngày; ngăn mát 14 ngày.",
+    "do_toa_mui": "nhe",
+    "tao_cam_xuc": [
+      "trang trọng",
+      "sum vầy"
+    ],
+    "dip_su_dung": [
+      "Trà Chiều",
+      "Tiếp Khách"
+    ],
+    "mua_phu_hop": [
+      "Thu",
+      "Đông"
+    ],
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 76,
+    "ten_san_pham": "Bánh Chưng Mini",
+    "slug": "banh-chung-mini",
+    "gia": {
+      "$numberDecimal": "490000.00"
+    },
+    "sku": "HVX-0076",
+    "so_luong_ton_kho": 148,
+    "noi_bat": false,
+    "so_lan_xem": 978,
+    "trang_thai": "hien",
+    "hinh_chinh": "/images/products/banh-chung-mini.jpg",
+    "id_danh_muc": 3,
+    "id_thuong_hieu": 6,
+    "mo_ta_ngan": "Bánh Chưng Mini làm thủ công từ nếp cái hoa vàng, đậu xanh, thịt ba chỉ.",
+    "mo_ta_dai": "Bánh Chưng Mini mang hương vị Bắc Bộ xưa, làm thủ công mỗi ngày từ nếp cái hoa vàng, đậu xanh, thịt ba chỉ. Phù hợp đám cưới.",
+    "mui_huong_chinh": "nếp cái hoa vàng",
+    "huong_dan_su_dung": "Dùng ngay hoặc hâm nóng nhẹ, dùng kèm trà nóng.",
+    "canh_bao_an_toan": "Không dùng khi bánh có mùi lạ hoặc nấm mốc.",
+    "thanh_phan_tong_quan": "nếp cái hoa vàng, đậu xanh, thịt ba chỉ",
+    "ghi_chu_bao_quan": "Bảo quản nơi khô mát, sau khi mở nên dùng trong 3 ngày; ngăn mát 14 ngày.",
+    "do_toa_mui": "nhe",
+    "tao_cam_xuc": [
+      "vui vẻ",
+      "hoài niệm"
+    ],
+    "dip_su_dung": [
+      "Đám Cưới",
+      "Lễ Hỏi"
+    ],
+    "mua_phu_hop": [
+      "Xuân",
+      "Hè",
+      "Thu",
+      "Đông"
+    ],
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 77,
+    "ten_san_pham": "Bánh Tét Mini",
+    "slug": "banh-tet-mini",
+    "gia": {
+      "$numberDecimal": "545000.00"
+    },
+    "sku": "HVX-0077",
+    "so_luong_ton_kho": 119,
+    "noi_bat": false,
+    "so_lan_xem": 369,
+    "trang_thai": "hien",
+    "hinh_chinh": "/images/products/banh-tet-mini.jpg",
+    "id_danh_muc": 6,
+    "id_thuong_hieu": 93,
+    "mo_ta_ngan": "Bánh Tét Mini làm thủ công từ nếp, chuối, đậu xanh.",
+    "mo_ta_dai": "Bánh Tét Mini mang hương vị Nam Bộ xưa, làm thủ công mỗi ngày từ nếp, chuối, đậu xanh. Phù hợp trung thu.",
+    "mui_huong_chinh": "nếp",
+    "huong_dan_su_dung": "Dùng ngay hoặc hâm nóng nhẹ, dùng kèm trà nóng.",
+    "canh_bao_an_toan": "Không dùng khi bánh có mùi lạ hoặc nấm mốc.",
+    "thanh_phan_tong_quan": "nếp, chuối, đậu xanh",
+    "ghi_chu_bao_quan": "Bảo quản nơi khô mát, sau khi mở nên dùng trong 3 ngày; ngăn mát 14 ngày.",
+    "do_toa_mui": "nhe",
+    "tao_cam_xuc": [
+      "ấm áp",
+      "sum vầy"
+    ],
+    "dip_su_dung": [
+      "Trung Thu",
+      "Quà Biếu"
+    ],
+    "mua_phu_hop": [
+      "Thu"
+    ],
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 78,
+    "ten_san_pham": "Bánh Pía Mini",
+    "slug": "banh-pia-mini",
+    "gia": {
+      "$numberDecimal": "260000.00"
+    },
+    "sku": "HVX-0078",
+    "so_luong_ton_kho": 16,
+    "noi_bat": false,
+    "so_lan_xem": 1892,
+    "trang_thai": "hien",
+    "hinh_chinh": "/images/products/banh-pia-mini.jpg",
+    "id_danh_muc": 9,
+    "id_thuong_hieu": 20,
+    "mo_ta_ngan": "Bánh Pía Mini làm thủ công từ đậu xanh, sầu riêng, trứng muối.",
+    "mo_ta_dai": "Bánh Pía Mini mang hương vị Nam Bộ xưa, làm thủ công mỗi ngày từ đậu xanh, sầu riêng, trứng muối. Phù hợp tết nguyên đán.",
+    "mui_huong_chinh": "đậu xanh",
+    "huong_dan_su_dung": "Dùng ngay hoặc hâm nóng nhẹ, dùng kèm trà nóng.",
+    "canh_bao_an_toan": "Không dùng khi bánh có mùi lạ hoặc nấm mốc.",
+    "thanh_phan_tong_quan": "đậu xanh, sầu riêng, trứng muối",
+    "ghi_chu_bao_quan": "Bảo quản nơi khô mát, sau khi mở nên dùng trong 3 ngày; ngăn mát 14 ngày.",
+    "do_toa_mui": "nhe",
+    "tao_cam_xuc": [
+      "vui vẻ",
+      "ấm áp"
+    ],
+    "dip_su_dung": [
+      "Tết Nguyên Đán",
+      "Cúng Gia Tiên"
+    ],
+    "mua_phu_hop": [
+      "Xuân",
+      "Đông"
+    ],
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 79,
+    "ten_san_pham": "Bánh Dẻo Mini",
+    "slug": "banh-deo-mini",
+    "gia": {
+      "$numberDecimal": "555000.00"
+    },
+    "sku": "HVX-0079",
+    "so_luong_ton_kho": 135,
+    "noi_bat": false,
+    "so_lan_xem": 1643,
+    "trang_thai": "hien",
+    "hinh_chinh": "/images/products/banh-deo-mini.jpg",
+    "id_danh_muc": 16,
+    "id_thuong_hieu": 99,
+    "mo_ta_ngan": "Bánh Dẻo Mini làm thủ công từ bột nếp rang, đường, hương bưởi.",
+    "mo_ta_dai": "Bánh Dẻo Mini mang hương vị Bắc Bộ xưa, làm thủ công mỗi ngày từ bột nếp rang, đường, hương bưởi. Phù hợp trà chiều.",
+    "mui_huong_chinh": "bột nếp rang",
+    "huong_dan_su_dung": "Dùng ngay hoặc hâm nóng nhẹ, dùng kèm trà nóng.",
+    "canh_bao_an_toan": "Không dùng khi bánh có mùi lạ hoặc nấm mốc.",
+    "thanh_phan_tong_quan": "bột nếp rang, đường, hương bưởi",
+    "ghi_chu_bao_quan": "Bảo quản nơi khô mát, sau khi mở nên dùng trong 3 ngày; ngăn mát 14 ngày.",
+    "do_toa_mui": "nhe",
+    "tao_cam_xuc": [
+      "ấm áp",
+      "sum vầy"
+    ],
+    "dip_su_dung": [
+      "Trà Chiều",
+      "Tiếp Khách"
+    ],
+    "mua_phu_hop": [
+      "Thu",
+      "Đông"
+    ],
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 80,
+    "ten_san_pham": "Bánh Nướng Mini",
+    "slug": "banh-nuong-mini",
+    "gia": {
+      "$numberDecimal": "390000.00"
+    },
+    "sku": "HVX-0080",
+    "so_luong_ton_kho": 154,
+    "noi_bat": false,
+    "so_lan_xem": 886,
+    "trang_thai": "hien",
+    "hinh_chinh": "/images/products/banh-nuong-mini.jpg",
+    "id_danh_muc": 19,
+    "id_thuong_hieu": 98,
+    "mo_ta_ngan": "Bánh Nướng Mini làm thủ công từ hạt sen, trứng muối, mứt bí.",
+    "mo_ta_dai": "Bánh Nướng Mini mang hương vị Bắc Bộ xưa, làm thủ công mỗi ngày từ hạt sen, trứng muối, mứt bí. Phù hợp đám cưới.",
+    "mui_huong_chinh": "hạt sen",
+    "huong_dan_su_dung": "Dùng ngay hoặc hâm nóng nhẹ, dùng kèm trà nóng.",
+    "canh_bao_an_toan": "Không dùng khi bánh có mùi lạ hoặc nấm mốc.",
+    "thanh_phan_tong_quan": "hạt sen, trứng muối, mứt bí",
+    "ghi_chu_bao_quan": "Bảo quản nơi khô mát, sau khi mở nên dùng trong 3 ngày; ngăn mát 14 ngày.",
+    "do_toa_mui": "nhe",
+    "tao_cam_xuc": [
+      "thư thái",
+      "trang trọng"
+    ],
+    "dip_su_dung": [
+      "Đám Cưới",
+      "Lễ Hỏi"
+    ],
+    "mua_phu_hop": [
+      "Xuân",
+      "Hè",
+      "Thu",
+      "Đông"
+    ],
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 81,
+    "ten_san_pham": "Bánh Cốm Mini",
+    "slug": "banh-com-mini",
+    "gia": {
+      "$numberDecimal": "525000.00"
+    },
+    "sku": "HVX-0081",
+    "so_luong_ton_kho": 101,
+    "noi_bat": false,
+    "so_lan_xem": 149,
+    "trang_thai": "hien",
+    "hinh_chinh": "/images/products/banh-com-mini.jpg",
+    "id_danh_muc": 22,
+    "id_thuong_hieu": 97,
+    "mo_ta_ngan": "Bánh Cốm Mini làm thủ công từ cốm Vòng, đậu xanh, dừa.",
+    "mo_ta_dai": "Bánh Cốm Mini mang hương vị Bắc Bộ xưa, làm thủ công mỗi ngày từ cốm Vòng, đậu xanh, dừa. Phù hợp trung thu.",
+    "mui_huong_chinh": "cốm Vòng",
+    "huong_dan_su_dung": "Dùng ngay hoặc hâm nóng nhẹ, dùng kèm trà nóng.",
+    "canh_bao_an_toan": "Không dùng khi bánh có mùi lạ hoặc nấm mốc.",
+    "thanh_phan_tong_quan": "cốm Vòng, đậu xanh, dừa",
+    "ghi_chu_bao_quan": "Bảo quản nơi khô mát, sau khi mở nên dùng trong 3 ngày; ngăn mát 14 ngày.",
+    "do_toa_mui": "vua",
+    "tao_cam_xuc": [
+      "ấm áp",
+      "sum vầy"
+    ],
+    "dip_su_dung": [
+      "Trung Thu",
+      "Quà Biếu"
+    ],
+    "mua_phu_hop": [
+      "Thu"
+    ],
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 82,
+    "ten_san_pham": "Bánh Phu Thê Mini",
+    "slug": "banh-phu-the-mini",
+    "gia": {
+      "$numberDecimal": "520000.00"
+    },
+    "sku": "HVX-0082",
+    "so_luong_ton_kho": 12,
+    "noi_bat": true,
+    "so_lan_xem": 24,
+    "trang_thai": "hien",
+    "hinh_chinh": "/images/products/banh-phu-the-mini.jpg",
+    "id_danh_muc": 25,
+    "id_thuong_hieu": 48,
+    "mo_ta_ngan": "Bánh Phu Thê Mini làm thủ công từ bột gạo, đậu xanh, dừa nạo.",
+    "mo_ta_dai": "Bánh Phu Thê Mini mang hương vị Bắc Bộ xưa, làm thủ công mỗi ngày từ bột gạo, đậu xanh, dừa nạo. Phù hợp tết nguyên đán.",
+    "mui_huong_chinh": "bột gạo",
+    "huong_dan_su_dung": "Dùng ngay hoặc hâm nóng nhẹ, dùng kèm trà nóng.",
+    "canh_bao_an_toan": "Không dùng khi bánh có mùi lạ hoặc nấm mốc.",
+    "thanh_phan_tong_quan": "bột gạo, đậu xanh, dừa nạo",
+    "ghi_chu_bao_quan": "Bảo quản nơi khô mát, sau khi mở nên dùng trong 3 ngày; ngăn mát 14 ngày.",
+    "do_toa_mui": "manh",
+    "tao_cam_xuc": [
+      "thư thái",
+      "hoài niệm"
+    ],
+    "dip_su_dung": [
+      "Tết Nguyên Đán",
+      "Cúng Gia Tiên"
+    ],
+    "mua_phu_hop": [
+      "Xuân",
+      "Đông"
+    ],
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 83,
+    "ten_san_pham": "Bánh Đậu Xanh Mini",
+    "slug": "banh-dau-xanh-mini",
+    "gia": {
+      "$numberDecimal": "415000.00"
+    },
+    "sku": "HVX-0083",
+    "so_luong_ton_kho": 127,
+    "noi_bat": false,
+    "so_lan_xem": 31,
+    "trang_thai": "hien",
+    "hinh_chinh": "/images/products/banh-dau-xanh-mini.jpg",
+    "id_danh_muc": 32,
+    "id_thuong_hieu": 79,
+    "mo_ta_ngan": "Bánh Đậu Xanh Mini làm thủ công từ đậu xanh, đường, dầu thực vật.",
+    "mo_ta_dai": "Bánh Đậu Xanh Mini mang hương vị Bắc Bộ xưa, làm thủ công mỗi ngày từ đậu xanh, đường, dầu thực vật. Phù hợp trà chiều.",
+    "mui_huong_chinh": "đậu xanh",
+    "huong_dan_su_dung": "Dùng ngay hoặc hâm nóng nhẹ, dùng kèm trà nóng.",
+    "canh_bao_an_toan": "Không dùng khi bánh có mùi lạ hoặc nấm mốc.",
+    "thanh_phan_tong_quan": "đậu xanh, đường, dầu thực vật",
+    "ghi_chu_bao_quan": "Bảo quản nơi khô mát, sau khi mở nên dùng trong 3 ngày; ngăn mát 14 ngày.",
+    "do_toa_mui": "nhe",
+    "tao_cam_xuc": [
+      "trang trọng",
+      "thư thái"
+    ],
+    "dip_su_dung": [
+      "Trà Chiều",
+      "Tiếp Khách"
+    ],
+    "mua_phu_hop": [
+      "Thu",
+      "Đông"
+    ],
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 84,
+    "ten_san_pham": "Bánh Gai Mini",
+    "slug": "banh-gai-mini",
+    "gia": {
+      "$numberDecimal": "490000.00"
+    },
+    "sku": "HVX-0084",
+    "so_luong_ton_kho": 160,
+    "noi_bat": true,
+    "so_lan_xem": 1658,
+    "trang_thai": "hien",
+    "hinh_chinh": "/images/products/banh-gai-mini.jpg",
+    "id_danh_muc": 35,
+    "id_thuong_hieu": 94,
+    "mo_ta_ngan": "Bánh Gai Mini làm thủ công từ lá gai, đậu xanh, mỡ phần.",
+    "mo_ta_dai": "Bánh Gai Mini mang hương vị Bắc Bộ xưa, làm thủ công mỗi ngày từ lá gai, đậu xanh, mỡ phần. Phù hợp đám cưới.",
+    "mui_huong_chinh": "lá gai",
+    "huong_dan_su_dung": "Dùng ngay hoặc hâm nóng nhẹ, dùng kèm trà nóng.",
+    "canh_bao_an_toan": "Không dùng khi bánh có mùi lạ hoặc nấm mốc.",
+    "thanh_phan_tong_quan": "lá gai, đậu xanh, mỡ phần",
+    "ghi_chu_bao_quan": "Bảo quản nơi khô mát, sau khi mở nên dùng trong 3 ngày; ngăn mát 14 ngày.",
+    "do_toa_mui": "vua",
+    "tao_cam_xuc": [
+      "sum vầy",
+      "hoài niệm"
+    ],
+    "dip_su_dung": [
+      "Đám Cưới",
+      "Lễ Hỏi"
+    ],
+    "mua_phu_hop": [
+      "Xuân",
+      "Hè",
+      "Thu",
+      "Đông"
+    ],
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 85,
+    "ten_san_pham": "Bánh Ít Mini",
+    "slug": "banh-it-mini",
+    "gia": {
+      "$numberDecimal": "545000.00"
+    },
+    "sku": "HVX-0085",
+    "so_luong_ton_kho": 89,
+    "noi_bat": false,
+    "so_lan_xem": 1097,
+    "trang_thai": "hien",
+    "hinh_chinh": "/images/products/banh-it-mini.jpg",
+    "id_danh_muc": 38,
+    "id_thuong_hieu": 77,
+    "mo_ta_ngan": "Bánh Ít Mini làm thủ công từ nếp, nhân dừa, lá chuối.",
+    "mo_ta_dai": "Bánh Ít Mini mang hương vị Trung Bộ xưa, làm thủ công mỗi ngày từ nếp, nhân dừa, lá chuối. Phù hợp trung thu.",
+    "mui_huong_chinh": "nếp",
+    "huong_dan_su_dung": "Dùng ngay hoặc hâm nóng nhẹ, dùng kèm trà nóng.",
+    "canh_bao_an_toan": "Không dùng khi bánh có mùi lạ hoặc nấm mốc.",
+    "thanh_phan_tong_quan": "nếp, nhân dừa, lá chuối",
+    "ghi_chu_bao_quan": "Bảo quản nơi khô mát, sau khi mở nên dùng trong 3 ngày; ngăn mát 14 ngày.",
+    "do_toa_mui": "vua",
+    "tao_cam_xuc": [
+      "ấm áp",
+      "sum vầy"
+    ],
+    "dip_su_dung": [
+      "Trung Thu",
+      "Quà Biếu"
+    ],
+    "mua_phu_hop": [
+      "Thu"
+    ],
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 86,
+    "ten_san_pham": "Bánh Bèo Mini",
+    "slug": "banh-beo-mini",
+    "gia": {
+      "$numberDecimal": "100000.00"
+    },
+    "sku": "HVX-0086",
+    "so_luong_ton_kho": 42,
+    "noi_bat": false,
+    "so_lan_xem": 156,
+    "trang_thai": "hien",
+    "hinh_chinh": "/images/products/banh-beo-mini.jpg",
+    "id_danh_muc": 41,
+    "id_thuong_hieu": 12,
+    "mo_ta_ngan": "Bánh Bèo Mini làm thủ công từ bột gạo, tôm chấy, mỡ hành.",
+    "mo_ta_dai": "Bánh Bèo Mini mang hương vị Trung Bộ xưa, làm thủ công mỗi ngày từ bột gạo, tôm chấy, mỡ hành. Phù hợp tết nguyên đán.",
+    "mui_huong_chinh": "bột gạo",
+    "huong_dan_su_dung": "Dùng ngay hoặc hâm nóng nhẹ, dùng kèm trà nóng.",
+    "canh_bao_an_toan": "Không dùng khi bánh có mùi lạ hoặc nấm mốc.",
+    "thanh_phan_tong_quan": "bột gạo, tôm chấy, mỡ hành",
+    "ghi_chu_bao_quan": "Bảo quản nơi khô mát, sau khi mở nên dùng trong 3 ngày; ngăn mát 14 ngày.",
+    "do_toa_mui": "vua",
+    "tao_cam_xuc": [
+      "vui vẻ",
+      "hoài niệm"
+    ],
+    "dip_su_dung": [
+      "Tết Nguyên Đán",
+      "Cúng Gia Tiên"
+    ],
+    "mua_phu_hop": [
+      "Xuân",
+      "Đông"
+    ],
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 87,
+    "ten_san_pham": "Bánh Nậm Mini",
+    "slug": "banh-nam-mini",
+    "gia": {
+      "$numberDecimal": "275000.00"
+    },
+    "sku": "HVX-0087",
+    "so_luong_ton_kho": 83,
+    "noi_bat": true,
+    "so_lan_xem": 579,
+    "trang_thai": "hien",
+    "hinh_chinh": "/images/products/banh-nam-mini.jpg",
+    "id_danh_muc": 48,
+    "id_thuong_hieu": 15,
+    "mo_ta_ngan": "Bánh Nậm Mini làm thủ công từ bột gạo, tôm, thịt băm.",
+    "mo_ta_dai": "Bánh Nậm Mini mang hương vị Trung Bộ xưa, làm thủ công mỗi ngày từ bột gạo, tôm, thịt băm. Phù hợp trà chiều.",
+    "mui_huong_chinh": "bột gạo",
+    "huong_dan_su_dung": "Dùng ngay hoặc hâm nóng nhẹ, dùng kèm trà nóng.",
+    "canh_bao_an_toan": "Không dùng khi bánh có mùi lạ hoặc nấm mốc.",
+    "thanh_phan_tong_quan": "bột gạo, tôm, thịt băm",
+    "ghi_chu_bao_quan": "Bảo quản nơi khô mát, sau khi mở nên dùng trong 3 ngày; ngăn mát 14 ngày.",
+    "do_toa_mui": "nhe",
+    "tao_cam_xuc": [
+      "trang trọng",
+      "sum vầy"
+    ],
+    "dip_su_dung": [
+      "Trà Chiều",
+      "Tiếp Khách"
+    ],
+    "mua_phu_hop": [
+      "Thu",
+      "Đông"
+    ],
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 88,
+    "ten_san_pham": "Bánh Ram Mini",
+    "slug": "banh-ram-mini",
+    "gia": {
+      "$numberDecimal": "550000.00"
+    },
+    "sku": "HVX-0088",
+    "so_luong_ton_kho": 60,
+    "noi_bat": false,
+    "so_lan_xem": 238,
+    "trang_thai": "hien",
+    "hinh_chinh": "/images/products/banh-ram-mini.jpg",
+    "id_danh_muc": 51,
+    "id_thuong_hieu": 54,
+    "mo_ta_ngan": "Bánh Ram Mini làm thủ công từ bột nếp, tôm thịt, dầu ăn.",
+    "mo_ta_dai": "Bánh Ram Mini mang hương vị Trung Bộ xưa, làm thủ công mỗi ngày từ bột nếp, tôm thịt, dầu ăn. Phù hợp đám cưới.",
+    "mui_huong_chinh": "bột nếp",
+    "huong_dan_su_dung": "Dùng ngay hoặc hâm nóng nhẹ, dùng kèm trà nóng.",
+    "canh_bao_an_toan": "Không dùng khi bánh có mùi lạ hoặc nấm mốc.",
+    "thanh_phan_tong_quan": "bột nếp, tôm thịt, dầu ăn",
+    "ghi_chu_bao_quan": "Bảo quản nơi khô mát, sau khi mở nên dùng trong 3 ngày; ngăn mát 14 ngày.",
+    "do_toa_mui": "nhe",
+    "tao_cam_xuc": [
+      "sum vầy",
+      "ấm áp"
+    ],
+    "dip_su_dung": [
+      "Đám Cưới",
+      "Lễ Hỏi"
+    ],
+    "mua_phu_hop": [
+      "Xuân",
+      "Hè",
+      "Thu",
+      "Đông"
+    ],
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 89,
+    "ten_san_pham": "Bánh In Mini",
+    "slug": "banh-in-mini",
+    "gia": {
+      "$numberDecimal": "565000.00"
+    },
+    "sku": "HVX-0089",
+    "so_luong_ton_kho": 129,
+    "noi_bat": false,
+    "so_lan_xem": 413,
+    "trang_thai": "hien",
+    "hinh_chinh": "/images/products/banh-in-mini.jpg",
+    "id_danh_muc": 54,
+    "id_thuong_hieu": 41,
+    "mo_ta_ngan": "Bánh In Mini làm thủ công từ bột nếp, đường, mè.",
+    "mo_ta_dai": "Bánh In Mini mang hương vị Nam Bộ xưa, làm thủ công mỗi ngày từ bột nếp, đường, mè. Phù hợp trung thu.",
+    "mui_huong_chinh": "bột nếp",
+    "huong_dan_su_dung": "Dùng ngay hoặc hâm nóng nhẹ, dùng kèm trà nóng.",
+    "canh_bao_an_toan": "Không dùng khi bánh có mùi lạ hoặc nấm mốc.",
+    "thanh_phan_tong_quan": "bột nếp, đường, mè",
+    "ghi_chu_bao_quan": "Bảo quản nơi khô mát, sau khi mở nên dùng trong 3 ngày; ngăn mát 14 ngày.",
+    "do_toa_mui": "vua",
+    "tao_cam_xuc": [
+      "ấm áp",
+      "thư thái"
+    ],
+    "dip_su_dung": [
+      "Trung Thu",
+      "Quà Biếu"
+    ],
+    "mua_phu_hop": [
+      "Thu"
+    ],
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 90,
+    "ten_san_pham": "Bánh Tổ Mini",
+    "slug": "banh-to-mini",
+    "gia": {
+      "$numberDecimal": "480000.00"
+    },
+    "sku": "HVX-0090",
+    "so_luong_ton_kho": 10,
+    "noi_bat": false,
+    "so_lan_xem": 1456,
+    "trang_thai": "hien",
+    "hinh_chinh": "/images/products/banh-to-mini.jpg",
+    "id_danh_muc": 57,
+    "id_thuong_hieu": 16,
+    "mo_ta_ngan": "Bánh Tổ Mini làm thủ công từ nếp, đường thốt nốt, mè.",
+    "mo_ta_dai": "Bánh Tổ Mini mang hương vị Nam Bộ xưa, làm thủ công mỗi ngày từ nếp, đường thốt nốt, mè. Phù hợp tết nguyên đán.",
+    "mui_huong_chinh": "nếp",
+    "huong_dan_su_dung": "Dùng ngay hoặc hâm nóng nhẹ, dùng kèm trà nóng.",
+    "canh_bao_an_toan": "Không dùng khi bánh có mùi lạ hoặc nấm mốc.",
+    "thanh_phan_tong_quan": "nếp, đường thốt nốt, mè",
+    "ghi_chu_bao_quan": "Bảo quản nơi khô mát, sau khi mở nên dùng trong 3 ngày; ngăn mát 14 ngày.",
+    "do_toa_mui": "nhe",
+    "tao_cam_xuc": [
+      "thư thái",
+      "hoài niệm"
+    ],
+    "dip_su_dung": [
+      "Tết Nguyên Đán",
+      "Cúng Gia Tiên"
+    ],
+    "mua_phu_hop": [
+      "Xuân",
+      "Đông"
+    ],
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 91,
+    "ten_san_pham": "Bánh Lọt Mini",
+    "slug": "banh-lot-mini",
+    "gia": {
+      "$numberDecimal": "175000.00"
+    },
+    "sku": "HVX-0091",
+    "so_luong_ton_kho": 35,
+    "noi_bat": false,
+    "so_lan_xem": 1303,
+    "trang_thai": "hien",
+    "hinh_chinh": "/images/products/banh-lot-mini.jpg",
+    "id_danh_muc": 64,
+    "id_thuong_hieu": 11,
+    "mo_ta_ngan": "Bánh Lọt Mini làm thủ công từ bột gạo, nước cốt dừa, lá dứa.",
+    "mo_ta_dai": "Bánh Lọt Mini mang hương vị Nam Bộ xưa, làm thủ công mỗi ngày từ bột gạo, nước cốt dừa, lá dứa. Phù hợp trà chiều.",
+    "mui_huong_chinh": "bột gạo",
+    "huong_dan_su_dung": "Dùng ngay hoặc hâm nóng nhẹ, dùng kèm trà nóng.",
+    "canh_bao_an_toan": "Không dùng khi bánh có mùi lạ hoặc nấm mốc.",
+    "thanh_phan_tong_quan": "bột gạo, nước cốt dừa, lá dứa",
+    "ghi_chu_bao_quan": "Bảo quản nơi khô mát, sau khi mở nên dùng trong 3 ngày; ngăn mát 14 ngày.",
+    "do_toa_mui": "vua",
+    "tao_cam_xuc": [
+      "trang trọng",
+      "sum vầy"
+    ],
+    "dip_su_dung": [
+      "Trà Chiều",
+      "Tiếp Khách"
+    ],
+    "mua_phu_hop": [
+      "Thu",
+      "Đông"
+    ],
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 92,
+    "ten_san_pham": "Bánh Da Lợn Mini",
+    "slug": "banh-da-lon-mini",
+    "gia": {
+      "$numberDecimal": "50000.00"
+    },
+    "sku": "HVX-0092",
+    "so_luong_ton_kho": 118,
+    "noi_bat": false,
+    "so_lan_xem": 1330,
+    "trang_thai": "hien",
+    "hinh_chinh": "/images/products/banh-da-lon-mini.jpg",
+    "id_danh_muc": 67,
+    "id_thuong_hieu": 54,
+    "mo_ta_ngan": "Bánh Da Lợn Mini làm thủ công từ bột năng, đậu xanh, sầu riêng.",
+    "mo_ta_dai": "Bánh Da Lợn Mini mang hương vị Nam Bộ xưa, làm thủ công mỗi ngày từ bột năng, đậu xanh, sầu riêng. Phù hợp đám cưới.",
+    "mui_huong_chinh": "bột năng",
+    "huong_dan_su_dung": "Dùng ngay hoặc hâm nóng nhẹ, dùng kèm trà nóng.",
+    "canh_bao_an_toan": "Không dùng khi bánh có mùi lạ hoặc nấm mốc.",
+    "thanh_phan_tong_quan": "bột năng, đậu xanh, sầu riêng",
+    "ghi_chu_bao_quan": "Bảo quản nơi khô mát, sau khi mở nên dùng trong 3 ngày; ngăn mát 14 ngày.",
+    "do_toa_mui": "manh",
+    "tao_cam_xuc": [
+      "vui vẻ",
+      "ấm áp"
+    ],
+    "dip_su_dung": [
+      "Đám Cưới",
+      "Lễ Hỏi"
+    ],
+    "mua_phu_hop": [
+      "Xuân",
+      "Hè",
+      "Thu",
+      "Đông"
+    ],
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 93,
+    "ten_san_pham": "Bánh Ú Mini",
+    "slug": "banh-u-mini",
+    "gia": {
+      "$numberDecimal": "425000.00"
+    },
+    "sku": "HVX-0093",
+    "so_luong_ton_kho": 53,
+    "noi_bat": true,
+    "so_lan_xem": 753,
+    "trang_thai": "hien",
+    "hinh_chinh": "/images/products/banh-u-mini.jpg",
+    "id_danh_muc": 70,
+    "id_thuong_hieu": 93,
+    "mo_ta_ngan": "Bánh Ú Mini làm thủ công từ nếp, đậu xanh, thịt, nước tro.",
+    "mo_ta_dai": "Bánh Ú Mini mang hương vị Nam Bộ xưa, làm thủ công mỗi ngày từ nếp, đậu xanh, thịt, nước tro. Phù hợp trung thu.",
+    "mui_huong_chinh": "nếp",
+    "huong_dan_su_dung": "Dùng ngay hoặc hâm nóng nhẹ, dùng kèm trà nóng.",
+    "canh_bao_an_toan": "Không dùng khi bánh có mùi lạ hoặc nấm mốc.",
+    "thanh_phan_tong_quan": "nếp, đậu xanh, thịt, nước tro",
+    "ghi_chu_bao_quan": "Bảo quản nơi khô mát, sau khi mở nên dùng trong 3 ngày; ngăn mát 14 ngày.",
+    "do_toa_mui": "vua",
+    "tao_cam_xuc": [
+      "hoài niệm",
+      "vui vẻ"
+    ],
+    "dip_su_dung": [
+      "Trung Thu",
+      "Quà Biếu"
+    ],
+    "mua_phu_hop": [
+      "Thu"
+    ],
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 94,
+    "ten_san_pham": "Bánh Su Sê Mini",
+    "slug": "banh-su-se-mini",
+    "gia": {
+      "$numberDecimal": "380000.00"
+    },
+    "sku": "HVX-0094",
+    "so_luong_ton_kho": 86,
+    "noi_bat": false,
+    "so_lan_xem": 916,
+    "trang_thai": "hien",
+    "hinh_chinh": "/images/products/banh-su-se-mini.jpg",
+    "id_danh_muc": 73,
+    "id_thuong_hieu": 68,
+    "mo_ta_ngan": "Bánh Su Sê Mini làm thủ công từ bột nếp, dừa nạo, lá dứa.",
+    "mo_ta_dai": "Bánh Su Sê Mini mang hương vị Bắc Bộ xưa, làm thủ công mỗi ngày từ bột nếp, dừa nạo, lá dứa. Phù hợp tết nguyên đán.",
+    "mui_huong_chinh": "bột nếp",
+    "huong_dan_su_dung": "Dùng ngay hoặc hâm nóng nhẹ, dùng kèm trà nóng.",
+    "canh_bao_an_toan": "Không dùng khi bánh có mùi lạ hoặc nấm mốc.",
+    "thanh_phan_tong_quan": "bột nếp, dừa nạo, lá dứa",
+    "ghi_chu_bao_quan": "Bảo quản nơi khô mát, sau khi mở nên dùng trong 3 ngày; ngăn mát 14 ngày.",
+    "do_toa_mui": "nhe",
+    "tao_cam_xuc": [
+      "thư thái",
+      "trang trọng"
+    ],
+    "dip_su_dung": [
+      "Tết Nguyên Đán",
+      "Cúng Gia Tiên"
+    ],
+    "mua_phu_hop": [
+      "Xuân",
+      "Đông"
+    ],
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 95,
+    "ten_san_pham": "Bánh Mè Xửng Mini",
+    "slug": "banh-me-xung-mini",
+    "gia": {
+      "$numberDecimal": "355000.00"
+    },
+    "sku": "HVX-0095",
+    "so_luong_ton_kho": 23,
+    "noi_bat": false,
+    "so_lan_xem": 1611,
+    "trang_thai": "hien",
+    "hinh_chinh": "/images/products/banh-me-xung-mini.jpg",
+    "id_danh_muc": 80,
+    "id_thuong_hieu": 71,
+    "mo_ta_ngan": "Bánh Mè Xửng Mini làm thủ công từ mè, mạch nha, đường.",
+    "mo_ta_dai": "Bánh Mè Xửng Mini mang hương vị Trung Bộ xưa, làm thủ công mỗi ngày từ mè, mạch nha, đường. Phù hợp trà chiều.",
+    "mui_huong_chinh": "mè",
+    "huong_dan_su_dung": "Dùng ngay hoặc hâm nóng nhẹ, dùng kèm trà nóng.",
+    "canh_bao_an_toan": "Không dùng khi bánh có mùi lạ hoặc nấm mốc.",
+    "thanh_phan_tong_quan": "mè, mạch nha, đường",
+    "ghi_chu_bao_quan": "Bảo quản nơi khô mát, sau khi mở nên dùng trong 3 ngày; ngăn mát 14 ngày.",
+    "do_toa_mui": "nhe",
+    "tao_cam_xuc": [
+      "hoài niệm",
+      "sum vầy"
+    ],
+    "dip_su_dung": [
+      "Trà Chiều",
+      "Tiếp Khách"
+    ],
+    "mua_phu_hop": [
+      "Thu",
+      "Đông"
+    ],
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 96,
+    "ten_san_pham": "Bánh Tráng Nướng Mini",
+    "slug": "banh-trang-nuong-mini",
+    "gia": {
+      "$numberDecimal": "150000.00"
+    },
+    "sku": "HVX-0096",
+    "so_luong_ton_kho": 30,
+    "noi_bat": false,
+    "so_lan_xem": 1574,
+    "trang_thai": "hien",
+    "hinh_chinh": "/images/products/banh-trang-nuong-mini.jpg",
+    "id_danh_muc": 83,
+    "id_thuong_hieu": 30,
+    "mo_ta_ngan": "Bánh Tráng Nướng Mini làm thủ công từ bột gạo, mè, hành phi.",
+    "mo_ta_dai": "Bánh Tráng Nướng Mini mang hương vị Trung Bộ xưa, làm thủ công mỗi ngày từ bột gạo, mè, hành phi. Phù hợp đám cưới.",
+    "mui_huong_chinh": "bột gạo",
+    "huong_dan_su_dung": "Dùng ngay hoặc hâm nóng nhẹ, dùng kèm trà nóng.",
+    "canh_bao_an_toan": "Không dùng khi bánh có mùi lạ hoặc nấm mốc.",
+    "thanh_phan_tong_quan": "bột gạo, mè, hành phi",
+    "ghi_chu_bao_quan": "Bảo quản nơi khô mát, sau khi mở nên dùng trong 3 ngày; ngăn mát 14 ngày.",
+    "do_toa_mui": "vua",
+    "tao_cam_xuc": [
+      "thư thái",
+      "trang trọng"
+    ],
+    "dip_su_dung": [
+      "Đám Cưới",
+      "Lễ Hỏi"
+    ],
+    "mua_phu_hop": [
+      "Xuân",
+      "Hè",
+      "Thu",
+      "Đông"
+    ],
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 97,
+    "ten_san_pham": "Bánh Khoai Mì Mini",
+    "slug": "banh-khoai-mi-mini",
+    "gia": {
+      "$numberDecimal": "165000.00"
+    },
+    "sku": "HVX-0097",
+    "so_luong_ton_kho": 147,
+    "noi_bat": false,
+    "so_lan_xem": 261,
+    "trang_thai": "hien",
+    "hinh_chinh": "/images/products/banh-khoai-mi-mini.jpg",
+    "id_danh_muc": 86,
+    "id_thuong_hieu": 29,
+    "mo_ta_ngan": "Bánh Khoai Mì Mini làm thủ công từ khoai mì, dừa, đường.",
+    "mo_ta_dai": "Bánh Khoai Mì Mini mang hương vị Nam Bộ xưa, làm thủ công mỗi ngày từ khoai mì, dừa, đường. Phù hợp trung thu.",
+    "mui_huong_chinh": "khoai mì",
+    "huong_dan_su_dung": "Dùng ngay hoặc hâm nóng nhẹ, dùng kèm trà nóng.",
+    "canh_bao_an_toan": "Không dùng khi bánh có mùi lạ hoặc nấm mốc.",
+    "thanh_phan_tong_quan": "khoai mì, dừa, đường",
+    "ghi_chu_bao_quan": "Bảo quản nơi khô mát, sau khi mở nên dùng trong 3 ngày; ngăn mát 14 ngày.",
+    "do_toa_mui": "nhe",
+    "tao_cam_xuc": [
+      "ấm áp",
+      "thư thái"
+    ],
+    "dip_su_dung": [
+      "Trung Thu",
+      "Quà Biếu"
+    ],
+    "mua_phu_hop": [
+      "Thu"
+    ],
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 98,
+    "ten_san_pham": "Bánh Rán Mini",
+    "slug": "banh-ran-mini",
+    "gia": {
+      "$numberDecimal": "560000.00"
+    },
+    "sku": "HVX-0098",
+    "so_luong_ton_kho": 186,
+    "noi_bat": false,
+    "so_lan_xem": 312,
+    "trang_thai": "hien",
+    "hinh_chinh": "/images/products/banh-ran-mini.jpg",
+    "id_danh_muc": 89,
+    "id_thuong_hieu": 28,
+    "mo_ta_ngan": "Bánh Rán Mini làm thủ công từ bột nếp, đậu xanh, đường, mè.",
+    "mo_ta_dai": "Bánh Rán Mini mang hương vị Bắc Bộ xưa, làm thủ công mỗi ngày từ bột nếp, đậu xanh, đường, mè. Phù hợp tết nguyên đán.",
+    "mui_huong_chinh": "bột nếp",
+    "huong_dan_su_dung": "Dùng ngay hoặc hâm nóng nhẹ, dùng kèm trà nóng.",
+    "canh_bao_an_toan": "Không dùng khi bánh có mùi lạ hoặc nấm mốc.",
+    "thanh_phan_tong_quan": "bột nếp, đậu xanh, đường, mè",
+    "ghi_chu_bao_quan": "Bảo quản nơi khô mát, sau khi mở nên dùng trong 3 ngày; ngăn mát 14 ngày.",
+    "do_toa_mui": "manh",
+    "tao_cam_xuc": [
+      "sum vầy",
+      "trang trọng"
+    ],
+    "dip_su_dung": [
+      "Tết Nguyên Đán",
+      "Cúng Gia Tiên"
+    ],
+    "mua_phu_hop": [
+      "Xuân",
+      "Đông"
+    ],
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 99,
+    "ten_san_pham": "Bánh Cuốn Ngọt Mini",
+    "slug": "banh-cuon-ngot-mini",
+    "gia": {
+      "$numberDecimal": "575000.00"
+    },
+    "sku": "HVX-0099",
+    "so_luong_ton_kho": 79,
+    "noi_bat": false,
+    "so_lan_xem": 559,
+    "trang_thai": "hien",
+    "hinh_chinh": "/images/products/banh-cuon-ngot-mini.jpg",
+    "id_danh_muc": 96,
+    "id_thuong_hieu": 23,
+    "mo_ta_ngan": "Bánh Cuốn Ngọt Mini làm thủ công từ bột gạo, đậu xanh, dừa.",
+    "mo_ta_dai": "Bánh Cuốn Ngọt Mini mang hương vị Bắc Bộ xưa, làm thủ công mỗi ngày từ bột gạo, đậu xanh, dừa. Phù hợp trà chiều.",
+    "mui_huong_chinh": "bột gạo",
+    "huong_dan_su_dung": "Dùng ngay hoặc hâm nóng nhẹ, dùng kèm trà nóng.",
+    "canh_bao_an_toan": "Không dùng khi bánh có mùi lạ hoặc nấm mốc.",
+    "thanh_phan_tong_quan": "bột gạo, đậu xanh, dừa",
+    "ghi_chu_bao_quan": "Bảo quản nơi khô mát, sau khi mở nên dùng trong 3 ngày; ngăn mát 14 ngày.",
+    "do_toa_mui": "vua",
+    "tao_cam_xuc": [
+      "hoài niệm",
+      "thư thái"
+    ],
+    "dip_su_dung": [
+      "Trà Chiều",
+      "Tiếp Khách"
+    ],
+    "mua_phu_hop": [
+      "Thu",
+      "Đông"
+    ],
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 100,
+    "ten_san_pham": "Bánh Quy Bơ Mini",
+    "slug": "banh-quy-bo-mini",
+    "gia": {
+      "$numberDecimal": "330000.00"
+    },
+    "sku": "HVX-0100",
+    "so_luong_ton_kho": 158,
+    "noi_bat": false,
+    "so_lan_xem": 794,
+    "trang_thai": "hien",
+    "hinh_chinh": "/images/products/banh-quy-bo-mini.jpg",
+    "id_danh_muc": 99,
+    "id_thuong_hieu": 62,
+    "mo_ta_ngan": "Bánh Quy Bơ Mini làm thủ công từ bột mì, bơ, trứng.",
+    "mo_ta_dai": "Bánh Quy Bơ Mini mang hương vị Nam Bộ xưa, làm thủ công mỗi ngày từ bột mì, bơ, trứng. Phù hợp đám cưới.",
+    "mui_huong_chinh": "bột mì",
+    "huong_dan_su_dung": "Dùng ngay hoặc hâm nóng nhẹ, dùng kèm trà nóng.",
+    "canh_bao_an_toan": "Không dùng khi bánh có mùi lạ hoặc nấm mốc.",
+    "thanh_phan_tong_quan": "bột mì, bơ, trứng",
+    "ghi_chu_bao_quan": "Bảo quản nơi khô mát, sau khi mở nên dùng trong 3 ngày; ngăn mát 14 ngày.",
+    "do_toa_mui": "nhe",
+    "tao_cam_xuc": [
+      "thư thái",
+      "ấm áp"
+    ],
+    "dip_su_dung": [
+      "Đám Cưới",
+      "Lễ Hỏi"
+    ],
+    "mua_phu_hop": [
+      "Xuân",
+      "Hè",
+      "Thu",
+      "Đông"
+    ],
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  }
+]

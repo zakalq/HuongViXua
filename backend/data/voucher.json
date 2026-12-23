@@ -1,0 +1,34 @@
+[
+  {
+    "_id": "HUONGXUA10",
+    "type": "percent",
+    "value": 10,
+    "max_discount": 100000,
+    "min_order": 200000,
+    "label": "Giảm 10% (tối đa 100.000đ) cho đơn từ 200.000đ"
+  },
+  {
+    "_id": "TRUNGTHU15",
+    "type": "percent",
+    "value": 15,
+    "max_discount": 200000,
+    "min_order": 500000,
+    "label": "Giảm 15% (tối đa 200.000đ) cho đơn từ 500.000đ"
+  },
+  {
+    "_id": "FREESHIP",
+    "type": "shipping",
+    "value": 30000,
+    "max_discount": 30000,
+    "min_order": 150000,
+    "label": "Miễn phí vận chuyển cho đơn từ 150.000đ"
+  },
+  {
+    "_id": "QUABIEU50K",
+    "type": "fixed",
+    "value": 50000,
+    "max_discount": 50000,
+    "min_order": 350000,
+    "label": "Giảm trực tiếp 50.000đ cho đơn từ 350.000đ"
+  }
+]

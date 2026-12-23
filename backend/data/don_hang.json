@@ -1,0 +1,38 @@
+[
+  {
+    "_id": "HVX-20260001",
+    "created_at": "2026-12-01 09:30:00",
+    "status": "Đang giao hàng",
+    "status_step": 3,
+    "customer": {
+      "name": "Nguyễn Thảo Vy",
+      "phone": "0912345678",
+      "email": "thaovy@example.com",
+      "address": "125 Phố Huế, Hai Bà Trưng, Hà Nội",
+      "note": "Giao giờ hành chính, gửi kèm thiệp chúc mừng."
+    },
+    "payment_method": "Chuyển khoản ngân hàng (VietQR)",
+    "items": [
+      {
+        "name": "Hộp Quà Sơn Mài — Bách Liên Đoàn Viên",
+        "variant": "Hộp 4 bánh + Trà Sen",
+        "price": 590000,
+        "quantity": 1,
+        "image": "assets/images/hop-qua.jpg"
+      },
+      {
+        "name": "Bánh Cốm Làng Vòng Hàng Than",
+        "variant": "Hộp 6 chiếc thưởng trà",
+        "price": 68000,
+        "quantity": 2,
+        "image": "assets/images/banh-com.jpg"
+      }
+    ],
+    "subtotal": 726000,
+    "shipping": 0,
+    "discount": 72600,
+    "voucher": "HUONGXUA10",
+    "total": 653400,
+    "is_demo": true
+  }
+]

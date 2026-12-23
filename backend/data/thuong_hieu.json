@@ -1,0 +1,1402 @@
+[
+  {
+    "_id": 1,
+    "ten": "Tiệm Bánh Hàng Điếu",
+    "thu_tu_hien_thi": 1,
+    "mo_ta": "Tiệm Bánh Hàng Điếu - bánh truyền thống làm thủ công, giữ trọn hương vị xưa.",
+    "logo_url": "/images/brands/tiem-banh-hang-dieu.png",
+    "trang_thai": true,
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 2,
+    "ten": "Tiệm Bánh Hàng Bạc",
+    "thu_tu_hien_thi": 2,
+    "mo_ta": "Tiệm Bánh Hàng Bạc - bánh truyền thống làm thủ công, giữ trọn hương vị xưa.",
+    "logo_url": "/images/brands/tiem-banh-hang-bac.png",
+    "trang_thai": true,
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 3,
+    "ten": "Tiệm Bánh Hàng Gai",
+    "thu_tu_hien_thi": 3,
+    "mo_ta": "Tiệm Bánh Hàng Gai - bánh truyền thống làm thủ công, giữ trọn hương vị xưa.",
+    "logo_url": "/images/brands/tiem-banh-hang-gai.png",
+    "trang_thai": true,
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 4,
+    "ten": "Tiệm Bánh Hội An",
+    "thu_tu_hien_thi": 4,
+    "mo_ta": "Tiệm Bánh Hội An - bánh truyền thống làm thủ công, giữ trọn hương vị xưa.",
+    "logo_url": "/images/brands/tiem-banh-hoi-an.png",
+    "trang_thai": true,
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 5,
+    "ten": "Tiệm Bánh Huế",
+    "thu_tu_hien_thi": 5,
+    "mo_ta": "Tiệm Bánh Huế - bánh truyền thống làm thủ công, giữ trọn hương vị xưa.",
+    "logo_url": "/images/brands/tiem-banh-hue.png",
+    "trang_thai": true,
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 6,
+    "ten": "Tiệm Bánh Đà Nẵng",
+    "thu_tu_hien_thi": 6,
+    "mo_ta": "Tiệm Bánh Đà Nẵng - bánh truyền thống làm thủ công, giữ trọn hương vị xưa.",
+    "logo_url": "/images/brands/tiem-banh-da-nang.png",
+    "trang_thai": true,
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 7,
+    "ten": "Tiệm Bánh Sa Đéc",
+    "thu_tu_hien_thi": 7,
+    "mo_ta": "Tiệm Bánh Sa Đéc - bánh truyền thống làm thủ công, giữ trọn hương vị xưa.",
+    "logo_url": "/images/brands/tiem-banh-sa-dec.png",
+    "trang_thai": true,
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 8,
+    "ten": "Tiệm Bánh Cần Thơ",
+    "thu_tu_hien_thi": 8,
+    "mo_ta": "Tiệm Bánh Cần Thơ - bánh truyền thống làm thủ công, giữ trọn hương vị xưa.",
+    "logo_url": "/images/brands/tiem-banh-can-tho.png",
+    "trang_thai": true,
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 9,
+    "ten": "Tiệm Bánh Sài Gòn",
+    "thu_tu_hien_thi": 9,
+    "mo_ta": "Tiệm Bánh Sài Gòn - bánh truyền thống làm thủ công, giữ trọn hương vị xưa.",
+    "logo_url": "/images/brands/tiem-banh-sai-gon.png",
+    "trang_thai": true,
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 10,
+    "ten": "Tiệm Bánh Hải Phòng",
+    "thu_tu_hien_thi": 10,
+    "mo_ta": "Tiệm Bánh Hải Phòng - bánh truyền thống làm thủ công, giữ trọn hương vị xưa.",
+    "logo_url": "/images/brands/tiem-banh-hai-phong.png",
+    "trang_thai": true,
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 11,
+    "ten": "Lò Bánh Hàng Điếu",
+    "thu_tu_hien_thi": 11,
+    "mo_ta": "Lò Bánh Hàng Điếu - bánh truyền thống làm thủ công, giữ trọn hương vị xưa.",
+    "logo_url": "/images/brands/lo-banh-hang-dieu.png",
+    "trang_thai": true,
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 12,
+    "ten": "Lò Bánh Hàng Bạc",
+    "thu_tu_hien_thi": 12,
+    "mo_ta": "Lò Bánh Hàng Bạc - bánh truyền thống làm thủ công, giữ trọn hương vị xưa.",
+    "logo_url": "/images/brands/lo-banh-hang-bac.png",
+    "trang_thai": true,
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 13,
+    "ten": "Lò Bánh Hàng Gai",
+    "thu_tu_hien_thi": 13,
+    "mo_ta": "Lò Bánh Hàng Gai - bánh truyền thống làm thủ công, giữ trọn hương vị xưa.",
+    "logo_url": "/images/brands/lo-banh-hang-gai.png",
+    "trang_thai": true,
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 14,
+    "ten": "Lò Bánh Hội An",
+    "thu_tu_hien_thi": 14,
+    "mo_ta": "Lò Bánh Hội An - bánh truyền thống làm thủ công, giữ trọn hương vị xưa.",
+    "logo_url": "/images/brands/lo-banh-hoi-an.png",
+    "trang_thai": true,
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 15,
+    "ten": "Lò Bánh Huế",
+    "thu_tu_hien_thi": 15,
+    "mo_ta": "Lò Bánh Huế - bánh truyền thống làm thủ công, giữ trọn hương vị xưa.",
+    "logo_url": "/images/brands/lo-banh-hue.png",
+    "trang_thai": true,
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 16,
+    "ten": "Lò Bánh Đà Nẵng",
+    "thu_tu_hien_thi": 16,
+    "mo_ta": "Lò Bánh Đà Nẵng - bánh truyền thống làm thủ công, giữ trọn hương vị xưa.",
+    "logo_url": "/images/brands/lo-banh-da-nang.png",
+    "trang_thai": true,
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 17,
+    "ten": "Lò Bánh Sa Đéc",
+    "thu_tu_hien_thi": 17,
+    "mo_ta": "Lò Bánh Sa Đéc - bánh truyền thống làm thủ công, giữ trọn hương vị xưa.",
+    "logo_url": "/images/brands/lo-banh-sa-dec.png",
+    "trang_thai": true,
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 18,
+    "ten": "Lò Bánh Cần Thơ",
+    "thu_tu_hien_thi": 18,
+    "mo_ta": "Lò Bánh Cần Thơ - bánh truyền thống làm thủ công, giữ trọn hương vị xưa.",
+    "logo_url": "/images/brands/lo-banh-can-tho.png",
+    "trang_thai": true,
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 19,
+    "ten": "Lò Bánh Sài Gòn",
+    "thu_tu_hien_thi": 19,
+    "mo_ta": "Lò Bánh Sài Gòn - bánh truyền thống làm thủ công, giữ trọn hương vị xưa.",
+    "logo_url": "/images/brands/lo-banh-sai-gon.png",
+    "trang_thai": true,
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 20,
+    "ten": "Lò Bánh Hải Phòng",
+    "thu_tu_hien_thi": 20,
+    "mo_ta": "Lò Bánh Hải Phòng - bánh truyền thống làm thủ công, giữ trọn hương vị xưa.",
+    "logo_url": "/images/brands/lo-banh-hai-phong.png",
+    "trang_thai": true,
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 21,
+    "ten": "Nhà Bánh Hàng Điếu",
+    "thu_tu_hien_thi": 21,
+    "mo_ta": "Nhà Bánh Hàng Điếu - bánh truyền thống làm thủ công, giữ trọn hương vị xưa.",
+    "logo_url": "/images/brands/nha-banh-hang-dieu.png",
+    "trang_thai": true,
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 22,
+    "ten": "Nhà Bánh Hàng Bạc",
+    "thu_tu_hien_thi": 22,
+    "mo_ta": "Nhà Bánh Hàng Bạc - bánh truyền thống làm thủ công, giữ trọn hương vị xưa.",
+    "logo_url": "/images/brands/nha-banh-hang-bac.png",
+    "trang_thai": true,
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 23,
+    "ten": "Nhà Bánh Hàng Gai",
+    "thu_tu_hien_thi": 23,
+    "mo_ta": "Nhà Bánh Hàng Gai - bánh truyền thống làm thủ công, giữ trọn hương vị xưa.",
+    "logo_url": "/images/brands/nha-banh-hang-gai.png",
+    "trang_thai": true,
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 24,
+    "ten": "Nhà Bánh Hội An",
+    "thu_tu_hien_thi": 24,
+    "mo_ta": "Nhà Bánh Hội An - bánh truyền thống làm thủ công, giữ trọn hương vị xưa.",
+    "logo_url": "/images/brands/nha-banh-hoi-an.png",
+    "trang_thai": true,
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 25,
+    "ten": "Nhà Bánh Huế",
+    "thu_tu_hien_thi": 25,
+    "mo_ta": "Nhà Bánh Huế - bánh truyền thống làm thủ công, giữ trọn hương vị xưa.",
+    "logo_url": "/images/brands/nha-banh-hue.png",
+    "trang_thai": true,
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 26,
+    "ten": "Nhà Bánh Đà Nẵng",
+    "thu_tu_hien_thi": 26,
+    "mo_ta": "Nhà Bánh Đà Nẵng - bánh truyền thống làm thủ công, giữ trọn hương vị xưa.",
+    "logo_url": "/images/brands/nha-banh-da-nang.png",
+    "trang_thai": true,
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 27,
+    "ten": "Nhà Bánh Sa Đéc",
+    "thu_tu_hien_thi": 27,
+    "mo_ta": "Nhà Bánh Sa Đéc - bánh truyền thống làm thủ công, giữ trọn hương vị xưa.",
+    "logo_url": "/images/brands/nha-banh-sa-dec.png",
+    "trang_thai": true,
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 28,
+    "ten": "Nhà Bánh Cần Thơ",
+    "thu_tu_hien_thi": 28,
+    "mo_ta": "Nhà Bánh Cần Thơ - bánh truyền thống làm thủ công, giữ trọn hương vị xưa.",
+    "logo_url": "/images/brands/nha-banh-can-tho.png",
+    "trang_thai": true,
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 29,
+    "ten": "Nhà Bánh Sài Gòn",
+    "thu_tu_hien_thi": 29,
+    "mo_ta": "Nhà Bánh Sài Gòn - bánh truyền thống làm thủ công, giữ trọn hương vị xưa.",
+    "logo_url": "/images/brands/nha-banh-sai-gon.png",
+    "trang_thai": true,
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 30,
+    "ten": "Nhà Bánh Hải Phòng",
+    "thu_tu_hien_thi": 30,
+    "mo_ta": "Nhà Bánh Hải Phòng - bánh truyền thống làm thủ công, giữ trọn hương vị xưa.",
+    "logo_url": "/images/brands/nha-banh-hai-phong.png",
+    "trang_thai": true,
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 31,
+    "ten": "Bánh Xưa Hàng Điếu",
+    "thu_tu_hien_thi": 31,
+    "mo_ta": "Bánh Xưa Hàng Điếu - bánh truyền thống làm thủ công, giữ trọn hương vị xưa.",
+    "logo_url": "/images/brands/banh-xua-hang-dieu.png",
+    "trang_thai": true,
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 32,
+    "ten": "Bánh Xưa Hàng Bạc",
+    "thu_tu_hien_thi": 32,
+    "mo_ta": "Bánh Xưa Hàng Bạc - bánh truyền thống làm thủ công, giữ trọn hương vị xưa.",
+    "logo_url": "/images/brands/banh-xua-hang-bac.png",
+    "trang_thai": true,
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 33,
+    "ten": "Bánh Xưa Hàng Gai",
+    "thu_tu_hien_thi": 33,
+    "mo_ta": "Bánh Xưa Hàng Gai - bánh truyền thống làm thủ công, giữ trọn hương vị xưa.",
+    "logo_url": "/images/brands/banh-xua-hang-gai.png",
+    "trang_thai": true,
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 34,
+    "ten": "Bánh Xưa Hội An",
+    "thu_tu_hien_thi": 34,
+    "mo_ta": "Bánh Xưa Hội An - bánh truyền thống làm thủ công, giữ trọn hương vị xưa.",
+    "logo_url": "/images/brands/banh-xua-hoi-an.png",
+    "trang_thai": true,
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 35,
+    "ten": "Bánh Xưa Huế",
+    "thu_tu_hien_thi": 35,
+    "mo_ta": "Bánh Xưa Huế - bánh truyền thống làm thủ công, giữ trọn hương vị xưa.",
+    "logo_url": "/images/brands/banh-xua-hue.png",
+    "trang_thai": true,
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 36,
+    "ten": "Bánh Xưa Đà Nẵng",
+    "thu_tu_hien_thi": 36,
+    "mo_ta": "Bánh Xưa Đà Nẵng - bánh truyền thống làm thủ công, giữ trọn hương vị xưa.",
+    "logo_url": "/images/brands/banh-xua-da-nang.png",
+    "trang_thai": true,
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 37,
+    "ten": "Bánh Xưa Sa Đéc",
+    "thu_tu_hien_thi": 37,
+    "mo_ta": "Bánh Xưa Sa Đéc - bánh truyền thống làm thủ công, giữ trọn hương vị xưa.",
+    "logo_url": "/images/brands/banh-xua-sa-dec.png",
+    "trang_thai": true,
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 38,
+    "ten": "Bánh Xưa Cần Thơ",
+    "thu_tu_hien_thi": 38,
+    "mo_ta": "Bánh Xưa Cần Thơ - bánh truyền thống làm thủ công, giữ trọn hương vị xưa.",
+    "logo_url": "/images/brands/banh-xua-can-tho.png",
+    "trang_thai": true,
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 39,
+    "ten": "Bánh Xưa Sài Gòn",
+    "thu_tu_hien_thi": 39,
+    "mo_ta": "Bánh Xưa Sài Gòn - bánh truyền thống làm thủ công, giữ trọn hương vị xưa.",
+    "logo_url": "/images/brands/banh-xua-sai-gon.png",
+    "trang_thai": true,
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 40,
+    "ten": "Bánh Xưa Hải Phòng",
+    "thu_tu_hien_thi": 40,
+    "mo_ta": "Bánh Xưa Hải Phòng - bánh truyền thống làm thủ công, giữ trọn hương vị xưa.",
+    "logo_url": "/images/brands/banh-xua-hai-phong.png",
+    "trang_thai": true,
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 41,
+    "ten": "Bánh Gia Truyền Hàng Điếu",
+    "thu_tu_hien_thi": 41,
+    "mo_ta": "Bánh Gia Truyền Hàng Điếu - bánh truyền thống làm thủ công, giữ trọn hương vị xưa.",
+    "logo_url": "/images/brands/banh-gia-truyen-hang-dieu.png",
+    "trang_thai": true,
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 42,
+    "ten": "Bánh Gia Truyền Hàng Bạc",
+    "thu_tu_hien_thi": 42,
+    "mo_ta": "Bánh Gia Truyền Hàng Bạc - bánh truyền thống làm thủ công, giữ trọn hương vị xưa.",
+    "logo_url": "/images/brands/banh-gia-truyen-hang-bac.png",
+    "trang_thai": true,
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 43,
+    "ten": "Bánh Gia Truyền Hàng Gai",
+    "thu_tu_hien_thi": 43,
+    "mo_ta": "Bánh Gia Truyền Hàng Gai - bánh truyền thống làm thủ công, giữ trọn hương vị xưa.",
+    "logo_url": "/images/brands/banh-gia-truyen-hang-gai.png",
+    "trang_thai": true,
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 44,
+    "ten": "Bánh Gia Truyền Hội An",
+    "thu_tu_hien_thi": 44,
+    "mo_ta": "Bánh Gia Truyền Hội An - bánh truyền thống làm thủ công, giữ trọn hương vị xưa.",
+    "logo_url": "/images/brands/banh-gia-truyen-hoi-an.png",
+    "trang_thai": true,
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 45,
+    "ten": "Bánh Gia Truyền Huế",
+    "thu_tu_hien_thi": 45,
+    "mo_ta": "Bánh Gia Truyền Huế - bánh truyền thống làm thủ công, giữ trọn hương vị xưa.",
+    "logo_url": "/images/brands/banh-gia-truyen-hue.png",
+    "trang_thai": true,
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 46,
+    "ten": "Bánh Gia Truyền Đà Nẵng",
+    "thu_tu_hien_thi": 46,
+    "mo_ta": "Bánh Gia Truyền Đà Nẵng - bánh truyền thống làm thủ công, giữ trọn hương vị xưa.",
+    "logo_url": "/images/brands/banh-gia-truyen-da-nang.png",
+    "trang_thai": true,
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 47,
+    "ten": "Bánh Gia Truyền Sa Đéc",
+    "thu_tu_hien_thi": 47,
+    "mo_ta": "Bánh Gia Truyền Sa Đéc - bánh truyền thống làm thủ công, giữ trọn hương vị xưa.",
+    "logo_url": "/images/brands/banh-gia-truyen-sa-dec.png",
+    "trang_thai": true,
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 48,
+    "ten": "Bánh Gia Truyền Cần Thơ",
+    "thu_tu_hien_thi": 48,
+    "mo_ta": "Bánh Gia Truyền Cần Thơ - bánh truyền thống làm thủ công, giữ trọn hương vị xưa.",
+    "logo_url": "/images/brands/banh-gia-truyen-can-tho.png",
+    "trang_thai": true,
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 49,
+    "ten": "Bánh Gia Truyền Sài Gòn",
+    "thu_tu_hien_thi": 49,
+    "mo_ta": "Bánh Gia Truyền Sài Gòn - bánh truyền thống làm thủ công, giữ trọn hương vị xưa.",
+    "logo_url": "/images/brands/banh-gia-truyen-sai-gon.png",
+    "trang_thai": true,
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 50,
+    "ten": "Bánh Gia Truyền Hải Phòng",
+    "thu_tu_hien_thi": 50,
+    "mo_ta": "Bánh Gia Truyền Hải Phòng - bánh truyền thống làm thủ công, giữ trọn hương vị xưa.",
+    "logo_url": "/images/brands/banh-gia-truyen-hai-phong.png",
+    "trang_thai": true,
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 51,
+    "ten": "Tiệm Bánh Cô Ba Hàng Điếu",
+    "thu_tu_hien_thi": 51,
+    "mo_ta": "Tiệm Bánh Cô Ba Hàng Điếu - bánh truyền thống làm thủ công, giữ trọn hương vị xưa.",
+    "logo_url": "/images/brands/tiem-banh-co-ba-hang-dieu.png",
+    "trang_thai": true,
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 52,
+    "ten": "Tiệm Bánh Cô Ba Hàng Bạc",
+    "thu_tu_hien_thi": 52,
+    "mo_ta": "Tiệm Bánh Cô Ba Hàng Bạc - bánh truyền thống làm thủ công, giữ trọn hương vị xưa.",
+    "logo_url": "/images/brands/tiem-banh-co-ba-hang-bac.png",
+    "trang_thai": true,
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 53,
+    "ten": "Tiệm Bánh Cô Ba Hàng Gai",
+    "thu_tu_hien_thi": 53,
+    "mo_ta": "Tiệm Bánh Cô Ba Hàng Gai - bánh truyền thống làm thủ công, giữ trọn hương vị xưa.",
+    "logo_url": "/images/brands/tiem-banh-co-ba-hang-gai.png",
+    "trang_thai": true,
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 54,
+    "ten": "Tiệm Bánh Cô Ba Hội An",
+    "thu_tu_hien_thi": 54,
+    "mo_ta": "Tiệm Bánh Cô Ba Hội An - bánh truyền thống làm thủ công, giữ trọn hương vị xưa.",
+    "logo_url": "/images/brands/tiem-banh-co-ba-hoi-an.png",
+    "trang_thai": true,
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 55,
+    "ten": "Tiệm Bánh Cô Ba Huế",
+    "thu_tu_hien_thi": 55,
+    "mo_ta": "Tiệm Bánh Cô Ba Huế - bánh truyền thống làm thủ công, giữ trọn hương vị xưa.",
+    "logo_url": "/images/brands/tiem-banh-co-ba-hue.png",
+    "trang_thai": true,
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 56,
+    "ten": "Tiệm Bánh Cô Ba Đà Nẵng",
+    "thu_tu_hien_thi": 56,
+    "mo_ta": "Tiệm Bánh Cô Ba Đà Nẵng - bánh truyền thống làm thủ công, giữ trọn hương vị xưa.",
+    "logo_url": "/images/brands/tiem-banh-co-ba-da-nang.png",
+    "trang_thai": true,
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 57,
+    "ten": "Tiệm Bánh Cô Ba Sa Đéc",
+    "thu_tu_hien_thi": 57,
+    "mo_ta": "Tiệm Bánh Cô Ba Sa Đéc - bánh truyền thống làm thủ công, giữ trọn hương vị xưa.",
+    "logo_url": "/images/brands/tiem-banh-co-ba-sa-dec.png",
+    "trang_thai": true,
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 58,
+    "ten": "Tiệm Bánh Cô Ba Cần Thơ",
+    "thu_tu_hien_thi": 58,
+    "mo_ta": "Tiệm Bánh Cô Ba Cần Thơ - bánh truyền thống làm thủ công, giữ trọn hương vị xưa.",
+    "logo_url": "/images/brands/tiem-banh-co-ba-can-tho.png",
+    "trang_thai": true,
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 59,
+    "ten": "Tiệm Bánh Cô Ba Sài Gòn",
+    "thu_tu_hien_thi": 59,
+    "mo_ta": "Tiệm Bánh Cô Ba Sài Gòn - bánh truyền thống làm thủ công, giữ trọn hương vị xưa.",
+    "logo_url": "/images/brands/tiem-banh-co-ba-sai-gon.png",
+    "trang_thai": true,
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 60,
+    "ten": "Tiệm Bánh Cô Ba Hải Phòng",
+    "thu_tu_hien_thi": 60,
+    "mo_ta": "Tiệm Bánh Cô Ba Hải Phòng - bánh truyền thống làm thủ công, giữ trọn hương vị xưa.",
+    "logo_url": "/images/brands/tiem-banh-co-ba-hai-phong.png",
+    "trang_thai": true,
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 61,
+    "ten": "Tiệm Bánh Bà Sáu Hàng Điếu",
+    "thu_tu_hien_thi": 61,
+    "mo_ta": "Tiệm Bánh Bà Sáu Hàng Điếu - bánh truyền thống làm thủ công, giữ trọn hương vị xưa.",
+    "logo_url": "/images/brands/tiem-banh-ba-sau-hang-dieu.png",
+    "trang_thai": true,
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 62,
+    "ten": "Tiệm Bánh Bà Sáu Hàng Bạc",
+    "thu_tu_hien_thi": 62,
+    "mo_ta": "Tiệm Bánh Bà Sáu Hàng Bạc - bánh truyền thống làm thủ công, giữ trọn hương vị xưa.",
+    "logo_url": "/images/brands/tiem-banh-ba-sau-hang-bac.png",
+    "trang_thai": true,
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 63,
+    "ten": "Tiệm Bánh Bà Sáu Hàng Gai",
+    "thu_tu_hien_thi": 63,
+    "mo_ta": "Tiệm Bánh Bà Sáu Hàng Gai - bánh truyền thống làm thủ công, giữ trọn hương vị xưa.",
+    "logo_url": "/images/brands/tiem-banh-ba-sau-hang-gai.png",
+    "trang_thai": true,
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 64,
+    "ten": "Tiệm Bánh Bà Sáu Hội An",
+    "thu_tu_hien_thi": 64,
+    "mo_ta": "Tiệm Bánh Bà Sáu Hội An - bánh truyền thống làm thủ công, giữ trọn hương vị xưa.",
+    "logo_url": "/images/brands/tiem-banh-ba-sau-hoi-an.png",
+    "trang_thai": true,
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 65,
+    "ten": "Tiệm Bánh Bà Sáu Huế",
+    "thu_tu_hien_thi": 65,
+    "mo_ta": "Tiệm Bánh Bà Sáu Huế - bánh truyền thống làm thủ công, giữ trọn hương vị xưa.",
+    "logo_url": "/images/brands/tiem-banh-ba-sau-hue.png",
+    "trang_thai": true,
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 66,
+    "ten": "Tiệm Bánh Bà Sáu Đà Nẵng",
+    "thu_tu_hien_thi": 66,
+    "mo_ta": "Tiệm Bánh Bà Sáu Đà Nẵng - bánh truyền thống làm thủ công, giữ trọn hương vị xưa.",
+    "logo_url": "/images/brands/tiem-banh-ba-sau-da-nang.png",
+    "trang_thai": true,
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 67,
+    "ten": "Tiệm Bánh Bà Sáu Sa Đéc",
+    "thu_tu_hien_thi": 67,
+    "mo_ta": "Tiệm Bánh Bà Sáu Sa Đéc - bánh truyền thống làm thủ công, giữ trọn hương vị xưa.",
+    "logo_url": "/images/brands/tiem-banh-ba-sau-sa-dec.png",
+    "trang_thai": true,
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 68,
+    "ten": "Tiệm Bánh Bà Sáu Cần Thơ",
+    "thu_tu_hien_thi": 68,
+    "mo_ta": "Tiệm Bánh Bà Sáu Cần Thơ - bánh truyền thống làm thủ công, giữ trọn hương vị xưa.",
+    "logo_url": "/images/brands/tiem-banh-ba-sau-can-tho.png",
+    "trang_thai": true,
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 69,
+    "ten": "Tiệm Bánh Bà Sáu Sài Gòn",
+    "thu_tu_hien_thi": 69,
+    "mo_ta": "Tiệm Bánh Bà Sáu Sài Gòn - bánh truyền thống làm thủ công, giữ trọn hương vị xưa.",
+    "logo_url": "/images/brands/tiem-banh-ba-sau-sai-gon.png",
+    "trang_thai": true,
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 70,
+    "ten": "Tiệm Bánh Bà Sáu Hải Phòng",
+    "thu_tu_hien_thi": 70,
+    "mo_ta": "Tiệm Bánh Bà Sáu Hải Phòng - bánh truyền thống làm thủ công, giữ trọn hương vị xưa.",
+    "logo_url": "/images/brands/tiem-banh-ba-sau-hai-phong.png",
+    "trang_thai": true,
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 71,
+    "ten": "Lò Bánh Ông Tư Hàng Điếu",
+    "thu_tu_hien_thi": 71,
+    "mo_ta": "Lò Bánh Ông Tư Hàng Điếu - bánh truyền thống làm thủ công, giữ trọn hương vị xưa.",
+    "logo_url": "/images/brands/lo-banh-ong-tu-hang-dieu.png",
+    "trang_thai": true,
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 72,
+    "ten": "Lò Bánh Ông Tư Hàng Bạc",
+    "thu_tu_hien_thi": 72,
+    "mo_ta": "Lò Bánh Ông Tư Hàng Bạc - bánh truyền thống làm thủ công, giữ trọn hương vị xưa.",
+    "logo_url": "/images/brands/lo-banh-ong-tu-hang-bac.png",
+    "trang_thai": true,
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 73,
+    "ten": "Lò Bánh Ông Tư Hàng Gai",
+    "thu_tu_hien_thi": 73,
+    "mo_ta": "Lò Bánh Ông Tư Hàng Gai - bánh truyền thống làm thủ công, giữ trọn hương vị xưa.",
+    "logo_url": "/images/brands/lo-banh-ong-tu-hang-gai.png",
+    "trang_thai": true,
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 74,
+    "ten": "Lò Bánh Ông Tư Hội An",
+    "thu_tu_hien_thi": 74,
+    "mo_ta": "Lò Bánh Ông Tư Hội An - bánh truyền thống làm thủ công, giữ trọn hương vị xưa.",
+    "logo_url": "/images/brands/lo-banh-ong-tu-hoi-an.png",
+    "trang_thai": true,
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 75,
+    "ten": "Lò Bánh Ông Tư Huế",
+    "thu_tu_hien_thi": 75,
+    "mo_ta": "Lò Bánh Ông Tư Huế - bánh truyền thống làm thủ công, giữ trọn hương vị xưa.",
+    "logo_url": "/images/brands/lo-banh-ong-tu-hue.png",
+    "trang_thai": true,
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 76,
+    "ten": "Lò Bánh Ông Tư Đà Nẵng",
+    "thu_tu_hien_thi": 76,
+    "mo_ta": "Lò Bánh Ông Tư Đà Nẵng - bánh truyền thống làm thủ công, giữ trọn hương vị xưa.",
+    "logo_url": "/images/brands/lo-banh-ong-tu-da-nang.png",
+    "trang_thai": true,
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 77,
+    "ten": "Lò Bánh Ông Tư Sa Đéc",
+    "thu_tu_hien_thi": 77,
+    "mo_ta": "Lò Bánh Ông Tư Sa Đéc - bánh truyền thống làm thủ công, giữ trọn hương vị xưa.",
+    "logo_url": "/images/brands/lo-banh-ong-tu-sa-dec.png",
+    "trang_thai": true,
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 78,
+    "ten": "Lò Bánh Ông Tư Cần Thơ",
+    "thu_tu_hien_thi": 78,
+    "mo_ta": "Lò Bánh Ông Tư Cần Thơ - bánh truyền thống làm thủ công, giữ trọn hương vị xưa.",
+    "logo_url": "/images/brands/lo-banh-ong-tu-can-tho.png",
+    "trang_thai": true,
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 79,
+    "ten": "Lò Bánh Ông Tư Sài Gòn",
+    "thu_tu_hien_thi": 79,
+    "mo_ta": "Lò Bánh Ông Tư Sài Gòn - bánh truyền thống làm thủ công, giữ trọn hương vị xưa.",
+    "logo_url": "/images/brands/lo-banh-ong-tu-sai-gon.png",
+    "trang_thai": true,
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 80,
+    "ten": "Lò Bánh Ông Tư Hải Phòng",
+    "thu_tu_hien_thi": 80,
+    "mo_ta": "Lò Bánh Ông Tư Hải Phòng - bánh truyền thống làm thủ công, giữ trọn hương vị xưa.",
+    "logo_url": "/images/brands/lo-banh-ong-tu-hai-phong.png",
+    "trang_thai": true,
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 81,
+    "ten": "Bánh Làng Hàng Điếu",
+    "thu_tu_hien_thi": 81,
+    "mo_ta": "Bánh Làng Hàng Điếu - bánh truyền thống làm thủ công, giữ trọn hương vị xưa.",
+    "logo_url": "/images/brands/banh-lang-hang-dieu.png",
+    "trang_thai": true,
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 82,
+    "ten": "Bánh Làng Hàng Bạc",
+    "thu_tu_hien_thi": 82,
+    "mo_ta": "Bánh Làng Hàng Bạc - bánh truyền thống làm thủ công, giữ trọn hương vị xưa.",
+    "logo_url": "/images/brands/banh-lang-hang-bac.png",
+    "trang_thai": true,
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 83,
+    "ten": "Bánh Làng Hàng Gai",
+    "thu_tu_hien_thi": 83,
+    "mo_ta": "Bánh Làng Hàng Gai - bánh truyền thống làm thủ công, giữ trọn hương vị xưa.",
+    "logo_url": "/images/brands/banh-lang-hang-gai.png",
+    "trang_thai": true,
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 84,
+    "ten": "Bánh Làng Hội An",
+    "thu_tu_hien_thi": 84,
+    "mo_ta": "Bánh Làng Hội An - bánh truyền thống làm thủ công, giữ trọn hương vị xưa.",
+    "logo_url": "/images/brands/banh-lang-hoi-an.png",
+    "trang_thai": true,
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 85,
+    "ten": "Bánh Làng Huế",
+    "thu_tu_hien_thi": 85,
+    "mo_ta": "Bánh Làng Huế - bánh truyền thống làm thủ công, giữ trọn hương vị xưa.",
+    "logo_url": "/images/brands/banh-lang-hue.png",
+    "trang_thai": true,
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 86,
+    "ten": "Bánh Làng Đà Nẵng",
+    "thu_tu_hien_thi": 86,
+    "mo_ta": "Bánh Làng Đà Nẵng - bánh truyền thống làm thủ công, giữ trọn hương vị xưa.",
+    "logo_url": "/images/brands/banh-lang-da-nang.png",
+    "trang_thai": true,
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 87,
+    "ten": "Bánh Làng Sa Đéc",
+    "thu_tu_hien_thi": 87,
+    "mo_ta": "Bánh Làng Sa Đéc - bánh truyền thống làm thủ công, giữ trọn hương vị xưa.",
+    "logo_url": "/images/brands/banh-lang-sa-dec.png",
+    "trang_thai": true,
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 88,
+    "ten": "Bánh Làng Cần Thơ",
+    "thu_tu_hien_thi": 88,
+    "mo_ta": "Bánh Làng Cần Thơ - bánh truyền thống làm thủ công, giữ trọn hương vị xưa.",
+    "logo_url": "/images/brands/banh-lang-can-tho.png",
+    "trang_thai": true,
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 89,
+    "ten": "Bánh Làng Sài Gòn",
+    "thu_tu_hien_thi": 89,
+    "mo_ta": "Bánh Làng Sài Gòn - bánh truyền thống làm thủ công, giữ trọn hương vị xưa.",
+    "logo_url": "/images/brands/banh-lang-sai-gon.png",
+    "trang_thai": true,
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 90,
+    "ten": "Bánh Làng Hải Phòng",
+    "thu_tu_hien_thi": 90,
+    "mo_ta": "Bánh Làng Hải Phòng - bánh truyền thống làm thủ công, giữ trọn hương vị xưa.",
+    "logo_url": "/images/brands/banh-lang-hai-phong.png",
+    "trang_thai": true,
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 91,
+    "ten": "Tiệm Bánh Phố Cổ Hàng Điếu",
+    "thu_tu_hien_thi": 91,
+    "mo_ta": "Tiệm Bánh Phố Cổ Hàng Điếu - bánh truyền thống làm thủ công, giữ trọn hương vị xưa.",
+    "logo_url": "/images/brands/tiem-banh-pho-co-hang-dieu.png",
+    "trang_thai": true,
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 92,
+    "ten": "Tiệm Bánh Phố Cổ Hàng Bạc",
+    "thu_tu_hien_thi": 92,
+    "mo_ta": "Tiệm Bánh Phố Cổ Hàng Bạc - bánh truyền thống làm thủ công, giữ trọn hương vị xưa.",
+    "logo_url": "/images/brands/tiem-banh-pho-co-hang-bac.png",
+    "trang_thai": true,
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 93,
+    "ten": "Tiệm Bánh Phố Cổ Hàng Gai",
+    "thu_tu_hien_thi": 93,
+    "mo_ta": "Tiệm Bánh Phố Cổ Hàng Gai - bánh truyền thống làm thủ công, giữ trọn hương vị xưa.",
+    "logo_url": "/images/brands/tiem-banh-pho-co-hang-gai.png",
+    "trang_thai": true,
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 94,
+    "ten": "Tiệm Bánh Phố Cổ Hội An",
+    "thu_tu_hien_thi": 94,
+    "mo_ta": "Tiệm Bánh Phố Cổ Hội An - bánh truyền thống làm thủ công, giữ trọn hương vị xưa.",
+    "logo_url": "/images/brands/tiem-banh-pho-co-hoi-an.png",
+    "trang_thai": true,
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 95,
+    "ten": "Tiệm Bánh Phố Cổ Huế",
+    "thu_tu_hien_thi": 95,
+    "mo_ta": "Tiệm Bánh Phố Cổ Huế - bánh truyền thống làm thủ công, giữ trọn hương vị xưa.",
+    "logo_url": "/images/brands/tiem-banh-pho-co-hue.png",
+    "trang_thai": true,
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 96,
+    "ten": "Tiệm Bánh Phố Cổ Đà Nẵng",
+    "thu_tu_hien_thi": 96,
+    "mo_ta": "Tiệm Bánh Phố Cổ Đà Nẵng - bánh truyền thống làm thủ công, giữ trọn hương vị xưa.",
+    "logo_url": "/images/brands/tiem-banh-pho-co-da-nang.png",
+    "trang_thai": true,
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 97,
+    "ten": "Tiệm Bánh Phố Cổ Sa Đéc",
+    "thu_tu_hien_thi": 97,
+    "mo_ta": "Tiệm Bánh Phố Cổ Sa Đéc - bánh truyền thống làm thủ công, giữ trọn hương vị xưa.",
+    "logo_url": "/images/brands/tiem-banh-pho-co-sa-dec.png",
+    "trang_thai": true,
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 98,
+    "ten": "Tiệm Bánh Phố Cổ Cần Thơ",
+    "thu_tu_hien_thi": 98,
+    "mo_ta": "Tiệm Bánh Phố Cổ Cần Thơ - bánh truyền thống làm thủ công, giữ trọn hương vị xưa.",
+    "logo_url": "/images/brands/tiem-banh-pho-co-can-tho.png",
+    "trang_thai": true,
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 99,
+    "ten": "Tiệm Bánh Phố Cổ Sài Gòn",
+    "thu_tu_hien_thi": 99,
+    "mo_ta": "Tiệm Bánh Phố Cổ Sài Gòn - bánh truyền thống làm thủ công, giữ trọn hương vị xưa.",
+    "logo_url": "/images/brands/tiem-banh-pho-co-sai-gon.png",
+    "trang_thai": true,
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 100,
+    "ten": "Tiệm Bánh Phố Cổ Hải Phòng",
+    "thu_tu_hien_thi": 100,
+    "mo_ta": "Tiệm Bánh Phố Cổ Hải Phòng - bánh truyền thống làm thủ công, giữ trọn hương vị xưa.",
+    "logo_url": "/images/brands/tiem-banh-pho-co-hai-phong.png",
+    "trang_thai": true,
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  }
+]

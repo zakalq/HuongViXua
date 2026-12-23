@@ -1,0 +1,14 @@
+[
+  {
+    "_id": "bac",
+    "ten": "Bắc Bộ"
+  },
+  {
+    "_id": "trung",
+    "ten": "Trung Bộ"
+  },
+  {
+    "_id": "nam",
+    "ten": "Nam Bộ"
+  }
+]

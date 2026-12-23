@@ -1,0 +1,1402 @@
+[
+  {
+    "_id": 1,
+    "ten": "Bánh Chưng Tết",
+    "slug": "banh-chung-tet",
+    "trang_thai": true,
+    "thu_tu_hien_thi": 1,
+    "image_url": "/images/categories/banh-chung-tet.jpg",
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 2,
+    "ten": "Bánh Chưng Trung Thu",
+    "slug": "banh-chung-trung-thu",
+    "trang_thai": true,
+    "thu_tu_hien_thi": 2,
+    "image_url": "/images/categories/banh-chung-trung-thu.jpg",
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 3,
+    "ten": "Bánh Chưng Cưới Hỏi",
+    "slug": "banh-chung-cuoi-hoi",
+    "trang_thai": true,
+    "thu_tu_hien_thi": 3,
+    "image_url": "/images/categories/banh-chung-cuoi-hoi.jpg",
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 4,
+    "ten": "Bánh Chưng Thưởng Trà",
+    "slug": "banh-chung-thuong-tra",
+    "trang_thai": true,
+    "thu_tu_hien_thi": 4,
+    "image_url": "/images/categories/banh-chung-thuong-tra.jpg",
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 5,
+    "ten": "Bánh Tét Tết",
+    "slug": "banh-tet-tet",
+    "trang_thai": true,
+    "thu_tu_hien_thi": 5,
+    "image_url": "/images/categories/banh-tet-tet.jpg",
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 6,
+    "ten": "Bánh Tét Trung Thu",
+    "slug": "banh-tet-trung-thu",
+    "trang_thai": true,
+    "thu_tu_hien_thi": 6,
+    "image_url": "/images/categories/banh-tet-trung-thu.jpg",
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 7,
+    "ten": "Bánh Tét Cưới Hỏi",
+    "slug": "banh-tet-cuoi-hoi",
+    "trang_thai": true,
+    "thu_tu_hien_thi": 7,
+    "image_url": "/images/categories/banh-tet-cuoi-hoi.jpg",
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 8,
+    "ten": "Bánh Tét Thưởng Trà",
+    "slug": "banh-tet-thuong-tra",
+    "trang_thai": true,
+    "thu_tu_hien_thi": 8,
+    "image_url": "/images/categories/banh-tet-thuong-tra.jpg",
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 9,
+    "ten": "Bánh Pía Tết",
+    "slug": "banh-pia-tet",
+    "trang_thai": true,
+    "thu_tu_hien_thi": 9,
+    "image_url": "/images/categories/banh-pia-tet.jpg",
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 10,
+    "ten": "Bánh Pía Trung Thu",
+    "slug": "banh-pia-trung-thu",
+    "trang_thai": true,
+    "thu_tu_hien_thi": 10,
+    "image_url": "/images/categories/banh-pia-trung-thu.jpg",
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 11,
+    "ten": "Bánh Pía Cưới Hỏi",
+    "slug": "banh-pia-cuoi-hoi",
+    "trang_thai": true,
+    "thu_tu_hien_thi": 11,
+    "image_url": "/images/categories/banh-pia-cuoi-hoi.jpg",
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 12,
+    "ten": "Bánh Pía Thưởng Trà",
+    "slug": "banh-pia-thuong-tra",
+    "trang_thai": true,
+    "thu_tu_hien_thi": 12,
+    "image_url": "/images/categories/banh-pia-thuong-tra.jpg",
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 13,
+    "ten": "Bánh Dẻo Tết",
+    "slug": "banh-deo-tet",
+    "trang_thai": true,
+    "thu_tu_hien_thi": 13,
+    "image_url": "/images/categories/banh-deo-tet.jpg",
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 14,
+    "ten": "Bánh Dẻo Trung Thu",
+    "slug": "banh-deo-trung-thu",
+    "trang_thai": true,
+    "thu_tu_hien_thi": 14,
+    "image_url": "/images/categories/banh-deo-trung-thu.jpg",
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 15,
+    "ten": "Bánh Dẻo Cưới Hỏi",
+    "slug": "banh-deo-cuoi-hoi",
+    "trang_thai": true,
+    "thu_tu_hien_thi": 15,
+    "image_url": "/images/categories/banh-deo-cuoi-hoi.jpg",
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 16,
+    "ten": "Bánh Dẻo Thưởng Trà",
+    "slug": "banh-deo-thuong-tra",
+    "trang_thai": true,
+    "thu_tu_hien_thi": 16,
+    "image_url": "/images/categories/banh-deo-thuong-tra.jpg",
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 17,
+    "ten": "Bánh Nướng Tết",
+    "slug": "banh-nuong-tet",
+    "trang_thai": true,
+    "thu_tu_hien_thi": 17,
+    "image_url": "/images/categories/banh-nuong-tet.jpg",
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 18,
+    "ten": "Bánh Nướng Trung Thu",
+    "slug": "banh-nuong-trung-thu",
+    "trang_thai": true,
+    "thu_tu_hien_thi": 18,
+    "image_url": "/images/categories/banh-nuong-trung-thu.jpg",
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 19,
+    "ten": "Bánh Nướng Cưới Hỏi",
+    "slug": "banh-nuong-cuoi-hoi",
+    "trang_thai": true,
+    "thu_tu_hien_thi": 19,
+    "image_url": "/images/categories/banh-nuong-cuoi-hoi.jpg",
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 20,
+    "ten": "Bánh Nướng Thưởng Trà",
+    "slug": "banh-nuong-thuong-tra",
+    "trang_thai": true,
+    "thu_tu_hien_thi": 20,
+    "image_url": "/images/categories/banh-nuong-thuong-tra.jpg",
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 21,
+    "ten": "Bánh Cốm Tết",
+    "slug": "banh-com-tet",
+    "trang_thai": true,
+    "thu_tu_hien_thi": 21,
+    "image_url": "/images/categories/banh-com-tet.jpg",
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 22,
+    "ten": "Bánh Cốm Trung Thu",
+    "slug": "banh-com-trung-thu",
+    "trang_thai": true,
+    "thu_tu_hien_thi": 22,
+    "image_url": "/images/categories/banh-com-trung-thu.jpg",
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 23,
+    "ten": "Bánh Cốm Cưới Hỏi",
+    "slug": "banh-com-cuoi-hoi",
+    "trang_thai": true,
+    "thu_tu_hien_thi": 23,
+    "image_url": "/images/categories/banh-com-cuoi-hoi.jpg",
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 24,
+    "ten": "Bánh Cốm Thưởng Trà",
+    "slug": "banh-com-thuong-tra",
+    "trang_thai": true,
+    "thu_tu_hien_thi": 24,
+    "image_url": "/images/categories/banh-com-thuong-tra.jpg",
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 25,
+    "ten": "Bánh Phu Thê Tết",
+    "slug": "banh-phu-the-tet",
+    "trang_thai": true,
+    "thu_tu_hien_thi": 25,
+    "image_url": "/images/categories/banh-phu-the-tet.jpg",
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 26,
+    "ten": "Bánh Phu Thê Trung Thu",
+    "slug": "banh-phu-the-trung-thu",
+    "trang_thai": true,
+    "thu_tu_hien_thi": 26,
+    "image_url": "/images/categories/banh-phu-the-trung-thu.jpg",
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 27,
+    "ten": "Bánh Phu Thê Cưới Hỏi",
+    "slug": "banh-phu-the-cuoi-hoi",
+    "trang_thai": true,
+    "thu_tu_hien_thi": 27,
+    "image_url": "/images/categories/banh-phu-the-cuoi-hoi.jpg",
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 28,
+    "ten": "Bánh Phu Thê Thưởng Trà",
+    "slug": "banh-phu-the-thuong-tra",
+    "trang_thai": true,
+    "thu_tu_hien_thi": 28,
+    "image_url": "/images/categories/banh-phu-the-thuong-tra.jpg",
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 29,
+    "ten": "Bánh Đậu Xanh Tết",
+    "slug": "banh-dau-xanh-tet",
+    "trang_thai": true,
+    "thu_tu_hien_thi": 29,
+    "image_url": "/images/categories/banh-dau-xanh-tet.jpg",
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 30,
+    "ten": "Bánh Đậu Xanh Trung Thu",
+    "slug": "banh-dau-xanh-trung-thu",
+    "trang_thai": true,
+    "thu_tu_hien_thi": 30,
+    "image_url": "/images/categories/banh-dau-xanh-trung-thu.jpg",
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 31,
+    "ten": "Bánh Đậu Xanh Cưới Hỏi",
+    "slug": "banh-dau-xanh-cuoi-hoi",
+    "trang_thai": true,
+    "thu_tu_hien_thi": 31,
+    "image_url": "/images/categories/banh-dau-xanh-cuoi-hoi.jpg",
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 32,
+    "ten": "Bánh Đậu Xanh Thưởng Trà",
+    "slug": "banh-dau-xanh-thuong-tra",
+    "trang_thai": true,
+    "thu_tu_hien_thi": 32,
+    "image_url": "/images/categories/banh-dau-xanh-thuong-tra.jpg",
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 33,
+    "ten": "Bánh Gai Tết",
+    "slug": "banh-gai-tet",
+    "trang_thai": true,
+    "thu_tu_hien_thi": 33,
+    "image_url": "/images/categories/banh-gai-tet.jpg",
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 34,
+    "ten": "Bánh Gai Trung Thu",
+    "slug": "banh-gai-trung-thu",
+    "trang_thai": true,
+    "thu_tu_hien_thi": 34,
+    "image_url": "/images/categories/banh-gai-trung-thu.jpg",
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 35,
+    "ten": "Bánh Gai Cưới Hỏi",
+    "slug": "banh-gai-cuoi-hoi",
+    "trang_thai": true,
+    "thu_tu_hien_thi": 35,
+    "image_url": "/images/categories/banh-gai-cuoi-hoi.jpg",
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 36,
+    "ten": "Bánh Gai Thưởng Trà",
+    "slug": "banh-gai-thuong-tra",
+    "trang_thai": true,
+    "thu_tu_hien_thi": 36,
+    "image_url": "/images/categories/banh-gai-thuong-tra.jpg",
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 37,
+    "ten": "Bánh Ít Tết",
+    "slug": "banh-it-tet",
+    "trang_thai": true,
+    "thu_tu_hien_thi": 37,
+    "image_url": "/images/categories/banh-it-tet.jpg",
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 38,
+    "ten": "Bánh Ít Trung Thu",
+    "slug": "banh-it-trung-thu",
+    "trang_thai": true,
+    "thu_tu_hien_thi": 38,
+    "image_url": "/images/categories/banh-it-trung-thu.jpg",
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 39,
+    "ten": "Bánh Ít Cưới Hỏi",
+    "slug": "banh-it-cuoi-hoi",
+    "trang_thai": true,
+    "thu_tu_hien_thi": 39,
+    "image_url": "/images/categories/banh-it-cuoi-hoi.jpg",
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 40,
+    "ten": "Bánh Ít Thưởng Trà",
+    "slug": "banh-it-thuong-tra",
+    "trang_thai": true,
+    "thu_tu_hien_thi": 40,
+    "image_url": "/images/categories/banh-it-thuong-tra.jpg",
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 41,
+    "ten": "Bánh Bèo Tết",
+    "slug": "banh-beo-tet",
+    "trang_thai": true,
+    "thu_tu_hien_thi": 41,
+    "image_url": "/images/categories/banh-beo-tet.jpg",
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 42,
+    "ten": "Bánh Bèo Trung Thu",
+    "slug": "banh-beo-trung-thu",
+    "trang_thai": true,
+    "thu_tu_hien_thi": 42,
+    "image_url": "/images/categories/banh-beo-trung-thu.jpg",
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 43,
+    "ten": "Bánh Bèo Cưới Hỏi",
+    "slug": "banh-beo-cuoi-hoi",
+    "trang_thai": true,
+    "thu_tu_hien_thi": 43,
+    "image_url": "/images/categories/banh-beo-cuoi-hoi.jpg",
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 44,
+    "ten": "Bánh Bèo Thưởng Trà",
+    "slug": "banh-beo-thuong-tra",
+    "trang_thai": true,
+    "thu_tu_hien_thi": 44,
+    "image_url": "/images/categories/banh-beo-thuong-tra.jpg",
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 45,
+    "ten": "Bánh Nậm Tết",
+    "slug": "banh-nam-tet",
+    "trang_thai": true,
+    "thu_tu_hien_thi": 45,
+    "image_url": "/images/categories/banh-nam-tet.jpg",
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 46,
+    "ten": "Bánh Nậm Trung Thu",
+    "slug": "banh-nam-trung-thu",
+    "trang_thai": true,
+    "thu_tu_hien_thi": 46,
+    "image_url": "/images/categories/banh-nam-trung-thu.jpg",
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 47,
+    "ten": "Bánh Nậm Cưới Hỏi",
+    "slug": "banh-nam-cuoi-hoi",
+    "trang_thai": true,
+    "thu_tu_hien_thi": 47,
+    "image_url": "/images/categories/banh-nam-cuoi-hoi.jpg",
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 48,
+    "ten": "Bánh Nậm Thưởng Trà",
+    "slug": "banh-nam-thuong-tra",
+    "trang_thai": true,
+    "thu_tu_hien_thi": 48,
+    "image_url": "/images/categories/banh-nam-thuong-tra.jpg",
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 49,
+    "ten": "Bánh Ram Tết",
+    "slug": "banh-ram-tet",
+    "trang_thai": true,
+    "thu_tu_hien_thi": 49,
+    "image_url": "/images/categories/banh-ram-tet.jpg",
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 50,
+    "ten": "Bánh Ram Trung Thu",
+    "slug": "banh-ram-trung-thu",
+    "trang_thai": true,
+    "thu_tu_hien_thi": 50,
+    "image_url": "/images/categories/banh-ram-trung-thu.jpg",
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 51,
+    "ten": "Bánh Ram Cưới Hỏi",
+    "slug": "banh-ram-cuoi-hoi",
+    "trang_thai": true,
+    "thu_tu_hien_thi": 51,
+    "image_url": "/images/categories/banh-ram-cuoi-hoi.jpg",
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 52,
+    "ten": "Bánh Ram Thưởng Trà",
+    "slug": "banh-ram-thuong-tra",
+    "trang_thai": true,
+    "thu_tu_hien_thi": 52,
+    "image_url": "/images/categories/banh-ram-thuong-tra.jpg",
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 53,
+    "ten": "Bánh In Tết",
+    "slug": "banh-in-tet",
+    "trang_thai": true,
+    "thu_tu_hien_thi": 53,
+    "image_url": "/images/categories/banh-in-tet.jpg",
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 54,
+    "ten": "Bánh In Trung Thu",
+    "slug": "banh-in-trung-thu",
+    "trang_thai": true,
+    "thu_tu_hien_thi": 54,
+    "image_url": "/images/categories/banh-in-trung-thu.jpg",
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 55,
+    "ten": "Bánh In Cưới Hỏi",
+    "slug": "banh-in-cuoi-hoi",
+    "trang_thai": true,
+    "thu_tu_hien_thi": 55,
+    "image_url": "/images/categories/banh-in-cuoi-hoi.jpg",
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 56,
+    "ten": "Bánh In Thưởng Trà",
+    "slug": "banh-in-thuong-tra",
+    "trang_thai": true,
+    "thu_tu_hien_thi": 56,
+    "image_url": "/images/categories/banh-in-thuong-tra.jpg",
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 57,
+    "ten": "Bánh Tổ Tết",
+    "slug": "banh-to-tet",
+    "trang_thai": true,
+    "thu_tu_hien_thi": 57,
+    "image_url": "/images/categories/banh-to-tet.jpg",
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 58,
+    "ten": "Bánh Tổ Trung Thu",
+    "slug": "banh-to-trung-thu",
+    "trang_thai": true,
+    "thu_tu_hien_thi": 58,
+    "image_url": "/images/categories/banh-to-trung-thu.jpg",
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 59,
+    "ten": "Bánh Tổ Cưới Hỏi",
+    "slug": "banh-to-cuoi-hoi",
+    "trang_thai": true,
+    "thu_tu_hien_thi": 59,
+    "image_url": "/images/categories/banh-to-cuoi-hoi.jpg",
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 60,
+    "ten": "Bánh Tổ Thưởng Trà",
+    "slug": "banh-to-thuong-tra",
+    "trang_thai": true,
+    "thu_tu_hien_thi": 60,
+    "image_url": "/images/categories/banh-to-thuong-tra.jpg",
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 61,
+    "ten": "Bánh Lọt Tết",
+    "slug": "banh-lot-tet",
+    "trang_thai": true,
+    "thu_tu_hien_thi": 61,
+    "image_url": "/images/categories/banh-lot-tet.jpg",
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 62,
+    "ten": "Bánh Lọt Trung Thu",
+    "slug": "banh-lot-trung-thu",
+    "trang_thai": true,
+    "thu_tu_hien_thi": 62,
+    "image_url": "/images/categories/banh-lot-trung-thu.jpg",
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 63,
+    "ten": "Bánh Lọt Cưới Hỏi",
+    "slug": "banh-lot-cuoi-hoi",
+    "trang_thai": true,
+    "thu_tu_hien_thi": 63,
+    "image_url": "/images/categories/banh-lot-cuoi-hoi.jpg",
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 64,
+    "ten": "Bánh Lọt Thưởng Trà",
+    "slug": "banh-lot-thuong-tra",
+    "trang_thai": true,
+    "thu_tu_hien_thi": 64,
+    "image_url": "/images/categories/banh-lot-thuong-tra.jpg",
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 65,
+    "ten": "Bánh Da Lợn Tết",
+    "slug": "banh-da-lon-tet",
+    "trang_thai": true,
+    "thu_tu_hien_thi": 65,
+    "image_url": "/images/categories/banh-da-lon-tet.jpg",
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 66,
+    "ten": "Bánh Da Lợn Trung Thu",
+    "slug": "banh-da-lon-trung-thu",
+    "trang_thai": true,
+    "thu_tu_hien_thi": 66,
+    "image_url": "/images/categories/banh-da-lon-trung-thu.jpg",
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 67,
+    "ten": "Bánh Da Lợn Cưới Hỏi",
+    "slug": "banh-da-lon-cuoi-hoi",
+    "trang_thai": true,
+    "thu_tu_hien_thi": 67,
+    "image_url": "/images/categories/banh-da-lon-cuoi-hoi.jpg",
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 68,
+    "ten": "Bánh Da Lợn Thưởng Trà",
+    "slug": "banh-da-lon-thuong-tra",
+    "trang_thai": true,
+    "thu_tu_hien_thi": 68,
+    "image_url": "/images/categories/banh-da-lon-thuong-tra.jpg",
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 69,
+    "ten": "Bánh Ú Tết",
+    "slug": "banh-u-tet",
+    "trang_thai": true,
+    "thu_tu_hien_thi": 69,
+    "image_url": "/images/categories/banh-u-tet.jpg",
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 70,
+    "ten": "Bánh Ú Trung Thu",
+    "slug": "banh-u-trung-thu",
+    "trang_thai": true,
+    "thu_tu_hien_thi": 70,
+    "image_url": "/images/categories/banh-u-trung-thu.jpg",
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 71,
+    "ten": "Bánh Ú Cưới Hỏi",
+    "slug": "banh-u-cuoi-hoi",
+    "trang_thai": true,
+    "thu_tu_hien_thi": 71,
+    "image_url": "/images/categories/banh-u-cuoi-hoi.jpg",
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 72,
+    "ten": "Bánh Ú Thưởng Trà",
+    "slug": "banh-u-thuong-tra",
+    "trang_thai": true,
+    "thu_tu_hien_thi": 72,
+    "image_url": "/images/categories/banh-u-thuong-tra.jpg",
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 73,
+    "ten": "Bánh Su Sê Tết",
+    "slug": "banh-su-se-tet",
+    "trang_thai": true,
+    "thu_tu_hien_thi": 73,
+    "image_url": "/images/categories/banh-su-se-tet.jpg",
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 74,
+    "ten": "Bánh Su Sê Trung Thu",
+    "slug": "banh-su-se-trung-thu",
+    "trang_thai": true,
+    "thu_tu_hien_thi": 74,
+    "image_url": "/images/categories/banh-su-se-trung-thu.jpg",
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 75,
+    "ten": "Bánh Su Sê Cưới Hỏi",
+    "slug": "banh-su-se-cuoi-hoi",
+    "trang_thai": true,
+    "thu_tu_hien_thi": 75,
+    "image_url": "/images/categories/banh-su-se-cuoi-hoi.jpg",
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 76,
+    "ten": "Bánh Su Sê Thưởng Trà",
+    "slug": "banh-su-se-thuong-tra",
+    "trang_thai": true,
+    "thu_tu_hien_thi": 76,
+    "image_url": "/images/categories/banh-su-se-thuong-tra.jpg",
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 77,
+    "ten": "Bánh Mè Xửng Tết",
+    "slug": "banh-me-xung-tet",
+    "trang_thai": true,
+    "thu_tu_hien_thi": 77,
+    "image_url": "/images/categories/banh-me-xung-tet.jpg",
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 78,
+    "ten": "Bánh Mè Xửng Trung Thu",
+    "slug": "banh-me-xung-trung-thu",
+    "trang_thai": true,
+    "thu_tu_hien_thi": 78,
+    "image_url": "/images/categories/banh-me-xung-trung-thu.jpg",
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 79,
+    "ten": "Bánh Mè Xửng Cưới Hỏi",
+    "slug": "banh-me-xung-cuoi-hoi",
+    "trang_thai": true,
+    "thu_tu_hien_thi": 79,
+    "image_url": "/images/categories/banh-me-xung-cuoi-hoi.jpg",
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 80,
+    "ten": "Bánh Mè Xửng Thưởng Trà",
+    "slug": "banh-me-xung-thuong-tra",
+    "trang_thai": true,
+    "thu_tu_hien_thi": 80,
+    "image_url": "/images/categories/banh-me-xung-thuong-tra.jpg",
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 81,
+    "ten": "Bánh Tráng Nướng Tết",
+    "slug": "banh-trang-nuong-tet",
+    "trang_thai": true,
+    "thu_tu_hien_thi": 81,
+    "image_url": "/images/categories/banh-trang-nuong-tet.jpg",
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 82,
+    "ten": "Bánh Tráng Nướng Trung Thu",
+    "slug": "banh-trang-nuong-trung-thu",
+    "trang_thai": true,
+    "thu_tu_hien_thi": 82,
+    "image_url": "/images/categories/banh-trang-nuong-trung-thu.jpg",
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 83,
+    "ten": "Bánh Tráng Nướng Cưới Hỏi",
+    "slug": "banh-trang-nuong-cuoi-hoi",
+    "trang_thai": true,
+    "thu_tu_hien_thi": 83,
+    "image_url": "/images/categories/banh-trang-nuong-cuoi-hoi.jpg",
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 84,
+    "ten": "Bánh Tráng Nướng Thưởng Trà",
+    "slug": "banh-trang-nuong-thuong-tra",
+    "trang_thai": true,
+    "thu_tu_hien_thi": 84,
+    "image_url": "/images/categories/banh-trang-nuong-thuong-tra.jpg",
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 85,
+    "ten": "Bánh Khoai Mì Tết",
+    "slug": "banh-khoai-mi-tet",
+    "trang_thai": true,
+    "thu_tu_hien_thi": 85,
+    "image_url": "/images/categories/banh-khoai-mi-tet.jpg",
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 86,
+    "ten": "Bánh Khoai Mì Trung Thu",
+    "slug": "banh-khoai-mi-trung-thu",
+    "trang_thai": true,
+    "thu_tu_hien_thi": 86,
+    "image_url": "/images/categories/banh-khoai-mi-trung-thu.jpg",
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 87,
+    "ten": "Bánh Khoai Mì Cưới Hỏi",
+    "slug": "banh-khoai-mi-cuoi-hoi",
+    "trang_thai": true,
+    "thu_tu_hien_thi": 87,
+    "image_url": "/images/categories/banh-khoai-mi-cuoi-hoi.jpg",
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 88,
+    "ten": "Bánh Khoai Mì Thưởng Trà",
+    "slug": "banh-khoai-mi-thuong-tra",
+    "trang_thai": true,
+    "thu_tu_hien_thi": 88,
+    "image_url": "/images/categories/banh-khoai-mi-thuong-tra.jpg",
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 89,
+    "ten": "Bánh Rán Tết",
+    "slug": "banh-ran-tet",
+    "trang_thai": true,
+    "thu_tu_hien_thi": 89,
+    "image_url": "/images/categories/banh-ran-tet.jpg",
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 90,
+    "ten": "Bánh Rán Trung Thu",
+    "slug": "banh-ran-trung-thu",
+    "trang_thai": true,
+    "thu_tu_hien_thi": 90,
+    "image_url": "/images/categories/banh-ran-trung-thu.jpg",
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 91,
+    "ten": "Bánh Rán Cưới Hỏi",
+    "slug": "banh-ran-cuoi-hoi",
+    "trang_thai": true,
+    "thu_tu_hien_thi": 91,
+    "image_url": "/images/categories/banh-ran-cuoi-hoi.jpg",
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 92,
+    "ten": "Bánh Rán Thưởng Trà",
+    "slug": "banh-ran-thuong-tra",
+    "trang_thai": true,
+    "thu_tu_hien_thi": 92,
+    "image_url": "/images/categories/banh-ran-thuong-tra.jpg",
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 93,
+    "ten": "Bánh Cuốn Ngọt Tết",
+    "slug": "banh-cuon-ngot-tet",
+    "trang_thai": true,
+    "thu_tu_hien_thi": 93,
+    "image_url": "/images/categories/banh-cuon-ngot-tet.jpg",
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 94,
+    "ten": "Bánh Cuốn Ngọt Trung Thu",
+    "slug": "banh-cuon-ngot-trung-thu",
+    "trang_thai": true,
+    "thu_tu_hien_thi": 94,
+    "image_url": "/images/categories/banh-cuon-ngot-trung-thu.jpg",
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 95,
+    "ten": "Bánh Cuốn Ngọt Cưới Hỏi",
+    "slug": "banh-cuon-ngot-cuoi-hoi",
+    "trang_thai": true,
+    "thu_tu_hien_thi": 95,
+    "image_url": "/images/categories/banh-cuon-ngot-cuoi-hoi.jpg",
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 96,
+    "ten": "Bánh Cuốn Ngọt Thưởng Trà",
+    "slug": "banh-cuon-ngot-thuong-tra",
+    "trang_thai": true,
+    "thu_tu_hien_thi": 96,
+    "image_url": "/images/categories/banh-cuon-ngot-thuong-tra.jpg",
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 97,
+    "ten": "Bánh Quy Bơ Tết",
+    "slug": "banh-quy-bo-tet",
+    "trang_thai": true,
+    "thu_tu_hien_thi": 97,
+    "image_url": "/images/categories/banh-quy-bo-tet.jpg",
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 98,
+    "ten": "Bánh Quy Bơ Trung Thu",
+    "slug": "banh-quy-bo-trung-thu",
+    "trang_thai": true,
+    "thu_tu_hien_thi": 98,
+    "image_url": "/images/categories/banh-quy-bo-trung-thu.jpg",
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 99,
+    "ten": "Bánh Quy Bơ Cưới Hỏi",
+    "slug": "banh-quy-bo-cuoi-hoi",
+    "trang_thai": true,
+    "thu_tu_hien_thi": 99,
+    "image_url": "/images/categories/banh-quy-bo-cuoi-hoi.jpg",
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  },
+  {
+    "_id": 100,
+    "ten": "Bánh Quy Bơ Thưởng Trà",
+    "slug": "banh-quy-bo-thuong-tra",
+    "trang_thai": true,
+    "thu_tu_hien_thi": 100,
+    "image_url": "/images/categories/banh-quy-bo-thuong-tra.jpg",
+    "created_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    },
+    "updated_at": {
+      "$date": "2026-08-18T07:20:32.000Z"
+    }
+  }
+]

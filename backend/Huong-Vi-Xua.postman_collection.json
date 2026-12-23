@@ -1,0 +1,770 @@
+{
+  "info": {
+    "name": "Hương Vị Xưa",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "base_url",
+      "value": "http://localhost:3000"
+    }
+  ],
+  "item": [
+    {
+      "name": "Thông tin",
+      "item": [
+        {
+          "name": "Trang chủ",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": []
+            }
+          }
+        },
+        {
+          "name": "Thông tin website",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/thong-tin",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "thong-tin"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Danh mục",
+      "item": [
+        {
+          "name": "Lấy danh sách Danh mục",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/danh-muc",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "danh-muc"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Lấy chi tiết Danh mục",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/danh-muc/1",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "danh-muc",
+                "1"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Thêm Danh mục",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"ten\": \"Bánh Mới\",\n  \"slug\": \"banh-moi\",\n  \"trang_thai\": true,\n  \"thu_tu_hien_thi\": 101,\n  \"image_url\": \"/images/categories/banh-moi.jpg\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/api/danh-muc",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "danh-muc"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Sửa một phần Danh mục",
+          "request": {
+            "method": "PATCH",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"ten\": \"Tên mới\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/api/danh-muc/1",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "danh-muc",
+                "1"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Thay thế toàn bộ Danh mục (PUT)",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"ten\": \"Bánh Mới\",\n  \"slug\": \"banh-moi\",\n  \"trang_thai\": true,\n  \"thu_tu_hien_thi\": 101,\n  \"image_url\": \"/images/categories/banh-moi.jpg\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/api/danh-muc/1",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "danh-muc",
+                "1"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Xóa Danh mục",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/danh-muc/1",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "danh-muc",
+                "1"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Thương hiệu",
+      "item": [
+        {
+          "name": "Lấy danh sách Thương hiệu",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/thuong-hieu",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "thuong-hieu"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Lấy chi tiết Thương hiệu",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/thuong-hieu/1",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "thuong-hieu",
+                "1"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Thêm Thương hiệu",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"ten\": \"Tiệm Bánh Mới\",\n  \"thu_tu_hien_thi\": 101,\n  \"mo_ta\": \"Mô tả thương hiệu\",\n  \"logo_url\": \"/images/brands/moi.png\",\n  \"trang_thai\": true\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/api/thuong-hieu",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "thuong-hieu"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Sửa một phần Thương hiệu",
+          "request": {
+            "method": "PATCH",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"mo_ta\": \"Mô tả mới\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/api/thuong-hieu/1",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "thuong-hieu",
+                "1"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Xóa Thương hiệu",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/thuong-hieu/1",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "thuong-hieu",
+                "1"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Sản phẩm",
+      "item": [
+        {
+          "name": "Lấy danh sách Sản phẩm",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/san-pham",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "san-pham"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Lấy chi tiết Sản phẩm",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/san-pham/1",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "san-pham",
+                "1"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Lọc theo danh mục",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/san-pham?id_danh_muc=1",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "san-pham"
+              ],
+              "query": [
+                {
+                  "key": "id_danh_muc",
+                  "value": "1"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "name": "Sản phẩm nổi bật",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/san-pham/noi-bat",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "san-pham",
+                "noi-bat"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Sản phẩm theo thương hiệu",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/san-pham/thuong-hieu/1",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "san-pham",
+                "thuong-hieu",
+                "1"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Thêm Sản phẩm",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"ten_san_pham\": \"Bánh Mới Đặc Biệt\",\n  \"slug\": \"banh-moi-dac-biet\",\n  \"gia\": 99000,\n  \"sku\": \"HVX-0101\",\n  \"so_luong_ton_kho\": 50,\n  \"noi_bat\": false,\n  \"trang_thai\": \"hien\",\n  \"hinh_chinh\": \"/images/products/banh-moi.jpg\",\n  \"id_danh_muc\": 1,\n  \"id_thuong_hieu\": 1,\n  \"mo_ta_ngan\": \"Mô tả ngắn\",\n  \"mo_ta_dai\": \"Mô tả dài\",\n  \"mui_huong_chinh\": \"đậu xanh\",\n  \"huong_dan_su_dung\": \"Dùng kèm trà\",\n  \"canh_bao_an_toan\": \"Không dùng khi có mùi lạ\",\n  \"thanh_phan_tong_quan\": \"nếp, đậu xanh\",\n  \"ghi_chu_bao_quan\": \"Nơi khô mát\",\n  \"do_toa_mui\": \"vua\",\n  \"tao_cam_xuc\": [\n    \"ấm áp\"\n  ],\n  \"dip_su_dung\": [\n    \"Tết Nguyên Đán\"\n  ],\n  \"mua_phu_hop\": [\n    \"Xuân\"\n  ]\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/api/san-pham",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "san-pham"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Sửa một phần Sản phẩm",
+          "request": {
+            "method": "PATCH",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"gia\": 120000,\n  \"so_luong_ton_kho\": 80,\n  \"noi_bat\": true\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/api/san-pham/1",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "san-pham",
+                "1"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Xóa Sản phẩm",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/san-pham/1",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "san-pham",
+                "1"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Web bán hàng",
+      "item": [
+        {
+          "name": "Toàn bộ dữ liệu giao diện",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/du-lieu",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "du-lieu"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Đăng ký",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"email\": \"a@example.com\",\n  \"name\": \"Nguyễn Văn A\",\n  \"phone\": \"0901234567\",\n  \"password\": \"12345678\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/api/register",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "register"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Đăng nhập",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"email\": \"a@example.com\",\n  \"password\": \"12345678\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/api/login",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "login"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Tôi là ai (cần đăng nhập)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/me",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "me"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Đăng xuất",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/api/logout",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "logout"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Đặt hàng",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"customer\": {\n    \"name\": \"Nguyễn Văn A\",\n    \"phone\": \"0901234567\",\n    \"email\": \"a@example.com\",\n    \"address\": \"38 Hàng Điếu, Hà Nội\",\n    \"note\": \"\"\n  },\n  \"lines\": [\n    {\n      \"product_id\": \"HVX-0001\",\n      \"variant\": \"1 phần\",\n      \"quantity\": 2\n    }\n  ],\n  \"voucher\": \"FREESHIP\",\n  \"payment_method\": \"COD\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/api/orders",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "orders"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Đơn của tôi (cần đăng nhập)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/my-orders",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "my-orders"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Tra đơn theo mã (cần đăng nhập)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/track?code=HVX-20260002",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "track"
+              ],
+              "query": [
+                {
+                  "key": "code",
+                  "value": "HVX-20260002"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "name": "Gửi đánh giá",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"id\": \"REV-postman-1\",\n  \"product_slug\": \"banh-chung-truyen-thong\",\n  \"name\": \"Nguyễn Văn A\",\n  \"rating\": 5,\n  \"comment\": \"Bánh ngon, đúng vị xưa.\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/api/reviews",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "reviews"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Gửi liên hệ",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"id\": \"CT-postman-1\",\n  \"name\": \"Nguyễn Văn A\",\n  \"phone\": \"0901234567\",\n  \"email\": \"a@example.com\",\n  \"subject\": \"Hỏi đặt bánh\",\n  \"message\": \"Cho mình hỏi đặt 20 hộp.\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/api/contacts",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "contacts"
+              ]
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

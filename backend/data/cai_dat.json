@@ -1,0 +1,30 @@
+[
+  {
+    "_id": "name",
+    "value": "Hương Vị Xưa"
+  },
+  {
+    "_id": "tagline",
+    "value": "Tiệm Bánh Truyền Thống Thủ Công Từ 1986"
+  },
+  {
+    "_id": "phone",
+    "value": "0904 868 986"
+  },
+  {
+    "_id": "email",
+    "value": "tiembanh@huongvixua.vn"
+  },
+  {
+    "_id": "address",
+    "value": "38 Hàng Điếu, Quận Hoàn Kiếm, Hà Nội"
+  },
+  {
+    "_id": "freeShippingThreshold",
+    "value": 500000
+  },
+  {
+    "_id": "defaultShippingFee",
+    "value": 30000
+  }
+]

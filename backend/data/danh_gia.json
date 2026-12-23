@@ -1,0 +1,802 @@
+[
+  {
+    "_id": "REV-1",
+    "product_slug": "banh-dau-xanh-truyen-thong",
+    "name": "Chú Bùi Hải Nam",
+    "rating": 5,
+    "comment": "Bánh Đậu Xanh Truyền Thống: Nhân đầy đặn, làm thủ công thấy rõ.",
+    "date": "2026-10-12"
+  },
+  {
+    "_id": "REV-2",
+    "product_slug": "banh-to-truyen-thong",
+    "name": "Anh Trần Hải Khoa",
+    "rating": 5,
+    "comment": "Bánh Tổ Truyền Thống: Nhân đầy đặn, làm thủ công thấy rõ.",
+    "date": "2026-10-28"
+  },
+  {
+    "_id": "REV-3",
+    "product_slug": "banh-khoai-mi-truyen-thong",
+    "name": "Chú Trần Anh Nam",
+    "rating": 5,
+    "comment": "Bánh Khoai Mì Truyền Thống: Nhân đầy đặn, làm thủ công thấy rõ.",
+    "date": "2026-10-16"
+  },
+  {
+    "_id": "REV-4",
+    "product_slug": "banh-deo-thap-cam",
+    "name": "Anh Ngô Thu Khoa",
+    "rating": 5,
+    "comment": "Bánh Dẻo Thập Cẩm: Nhân đầy đặn, làm thủ công thấy rõ.",
+    "date": "2026-10-24"
+  },
+  {
+    "_id": "REV-5",
+    "product_slug": "banh-beo-thap-cam",
+    "name": "Anh Vũ Hải Hùng",
+    "rating": 5,
+    "comment": "Bánh Bèo Thập Cẩm: Nhân đầy đặn, làm thủ công thấy rõ.",
+    "date": "2026-12-04"
+  },
+  {
+    "_id": "REV-6",
+    "product_slug": "banh-u-thap-cam",
+    "name": "Anh Trần Anh Hùng",
+    "rating": 5,
+    "comment": "Bánh Ú Thập Cẩm: Nhân đầy đặn, làm thủ công thấy rõ.",
+    "date": "2026-11-16"
+  },
+  {
+    "_id": "REV-7",
+    "product_slug": "banh-quy-bo-thap-cam",
+    "name": "Anh Trần Thu Nam",
+    "rating": 5,
+    "comment": "Bánh Quy Bơ Thập Cẩm: Nhân đầy đặn, làm thủ công thấy rõ.",
+    "date": "2026-12-12"
+  },
+  {
+    "_id": "REV-8",
+    "product_slug": "banh-phu-the-dac-biet",
+    "name": "Bạn Vũ Ngọc Khoa",
+    "rating": 5,
+    "comment": "Bánh Phu Thê Đặc Biệt: Nhân đầy đặn, làm thủ công thấy rõ.",
+    "date": "2026-12-28"
+  },
+  {
+    "_id": "REV-9",
+    "product_slug": "banh-in-dac-biet",
+    "name": "Chị Trần Hải Hùng",
+    "rating": 5,
+    "comment": "Bánh In Đặc Biệt: Nhân đầy đặn, làm thủ công thấy rõ.",
+    "date": "2026-12-04"
+  },
+  {
+    "_id": "REV-10",
+    "product_slug": "banh-trang-nuong-dac-biet",
+    "name": "Bạn Ngô Hải Nam",
+    "rating": 5,
+    "comment": "Bánh Tráng Nướng Đặc Biệt: Nhân đầy đặn, làm thủ công thấy rõ.",
+    "date": "2026-10-20"
+  },
+  {
+    "_id": "REV-11",
+    "product_slug": "banh-pia-mini",
+    "name": "Chú Trần Anh Khoa",
+    "rating": 5,
+    "comment": "Bánh Pía Mini: Nhân đầy đặn, làm thủ công thấy rõ.",
+    "date": "2026-11-04"
+  },
+  {
+    "_id": "REV-12",
+    "product_slug": "banh-it-mini",
+    "name": "Cô Bùi Hải Nam",
+    "rating": 5,
+    "comment": "Bánh Ít Mini: Nhân đầy đặn, làm thủ công thấy rõ.",
+    "date": "2026-10-28"
+  },
+  {
+    "_id": "REV-13",
+    "product_slug": "banh-da-lon-mini",
+    "name": "Chú Trần Thị Khoa",
+    "rating": 5,
+    "comment": "Bánh Da Lợn Mini: Nhân đầy đặn, làm thủ công thấy rõ.",
+    "date": "2026-11-24"
+  },
+  {
+    "_id": "REV-14",
+    "product_slug": "banh-cuon-ngot-mini",
+    "name": "Bạn Phạm Ngọc Khoa",
+    "rating": 5,
+    "comment": "Bánh Cuốn Ngọt Mini: Nhân đầy đặn, làm thủ công thấy rõ.",
+    "date": "2026-12-20"
+  },
+  {
+    "_id": "REV-15",
+    "product_slug": "banh-com-truyen-thong",
+    "name": "Chú Ngô Thị Khoa",
+    "rating": 5,
+    "comment": "Bánh Cốm Truyền Thống: Nhân đầy đặn, làm thủ công thấy rõ.",
+    "date": "2026-11-28"
+  },
+  {
+    "_id": "REV-16",
+    "product_slug": "banh-ram-truyen-thong",
+    "name": "Anh Bùi Anh Hùng",
+    "rating": 5,
+    "comment": "Bánh Ram Truyền Thống: Nhân đầy đặn, làm thủ công thấy rõ.",
+    "date": "2026-10-16"
+  },
+  {
+    "_id": "REV-17",
+    "product_slug": "banh-me-xung-truyen-thong",
+    "name": "Cô Trần Thị Hùng",
+    "rating": 5,
+    "comment": "Bánh Mè Xửng Truyền Thống: Nhân đầy đặn, làm thủ công thấy rõ.",
+    "date": "2026-12-08"
+  },
+  {
+    "_id": "REV-18",
+    "product_slug": "banh-tet-thap-cam",
+    "name": "Chú Phạm Anh Khoa",
+    "rating": 5,
+    "comment": "Bánh Tét Thập Cẩm: Nhân đầy đặn, làm thủ công thấy rõ.",
+    "date": "2026-10-08"
+  },
+  {
+    "_id": "REV-19",
+    "product_slug": "banh-gai-thap-cam",
+    "name": "Bạn Ngô Anh Nam",
+    "rating": 5,
+    "comment": "Bánh Gai Thập Cẩm: Nhân đầy đặn, làm thủ công thấy rõ.",
+    "date": "2026-12-16"
+  },
+  {
+    "_id": "REV-20",
+    "product_slug": "banh-lot-thap-cam",
+    "name": "Cô Ngô Anh Hùng",
+    "rating": 5,
+    "comment": "Bánh Lọt Thập Cẩm: Nhân đầy đặn, làm thủ công thấy rõ.",
+    "date": "2026-10-28"
+  },
+  {
+    "_id": "REV-21",
+    "product_slug": "banh-ran-thap-cam",
+    "name": "Anh Bùi Ngọc Hùng",
+    "rating": 5,
+    "comment": "Bánh Rán Thập Cẩm: Nhân đầy đặn, làm thủ công thấy rõ.",
+    "date": "2026-10-20"
+  },
+  {
+    "_id": "REV-22",
+    "product_slug": "banh-nuong-dac-biet",
+    "name": "Bạn Vũ Hải Hùng",
+    "rating": 5,
+    "comment": "Bánh Nướng Đặc Biệt: Nhân đầy đặn, làm thủ công thấy rõ.",
+    "date": "2026-12-12"
+  },
+  {
+    "_id": "REV-23",
+    "product_slug": "banh-nam-dac-biet",
+    "name": "Cô Trần Hải Khoa",
+    "rating": 5,
+    "comment": "Bánh Nậm Đặc Biệt: Nhân đầy đặn, làm thủ công thấy rõ.",
+    "date": "2026-11-28"
+  },
+  {
+    "_id": "REV-24",
+    "product_slug": "banh-su-se-dac-biet",
+    "name": "Chú Trần Ngọc Hùng",
+    "rating": 5,
+    "comment": "Bánh Su Sê Đặc Biệt: Nhân đầy đặn, làm thủ công thấy rõ.",
+    "date": "2026-10-24"
+  },
+  {
+    "_id": "REV-25",
+    "product_slug": "banh-chung-mini",
+    "name": "Chú Phạm Ngọc Khoa",
+    "rating": 5,
+    "comment": "Bánh Chưng Mini: Nhân đầy đặn, làm thủ công thấy rõ.",
+    "date": "2026-10-28"
+  },
+  {
+    "_id": "REV-26",
+    "product_slug": "banh-dau-xanh-mini",
+    "name": "Chú Bùi Thị Khoa",
+    "rating": 5,
+    "comment": "Bánh Đậu Xanh Mini: Nhân đầy đặn, làm thủ công thấy rõ.",
+    "date": "2026-12-20"
+  },
+  {
+    "_id": "REV-27",
+    "product_slug": "banh-to-mini",
+    "name": "Cô Bùi Hải Khoa",
+    "rating": 5,
+    "comment": "Bánh Tổ Mini: Nhân đầy đặn, làm thủ công thấy rõ.",
+    "date": "2026-12-16"
+  },
+  {
+    "_id": "REV-28",
+    "product_slug": "banh-khoai-mi-mini",
+    "name": "Chị Vũ Hải Nam",
+    "rating": 5,
+    "comment": "Bánh Khoai Mì Mini: Nhân đầy đặn, làm thủ công thấy rõ.",
+    "date": "2026-12-28"
+  },
+  {
+    "_id": "REV-29",
+    "product_slug": "banh-deo-truyen-thong",
+    "name": "Chú Vũ Ngọc Nam",
+    "rating": 5,
+    "comment": "Bánh Dẻo Truyền Thống: Nhân đầy đặn, làm thủ công thấy rõ.",
+    "date": "2026-10-28"
+  },
+  {
+    "_id": "REV-30",
+    "product_slug": "banh-beo-truyen-thong",
+    "name": "Bạn Bùi Hải Nam",
+    "rating": 5,
+    "comment": "Bánh Bèo Truyền Thống: Nhân đầy đặn, làm thủ công thấy rõ.",
+    "date": "2026-12-04"
+  },
+  {
+    "_id": "REV-31",
+    "product_slug": "banh-u-truyen-thong",
+    "name": "Chị Phạm Ngọc Hùng",
+    "rating": 5,
+    "comment": "Bánh Ú Truyền Thống: Nhân đầy đặn, làm thủ công thấy rõ.",
+    "date": "2026-12-04"
+  },
+  {
+    "_id": "REV-32",
+    "product_slug": "banh-quy-bo-truyen-thong",
+    "name": "Bạn Ngô Hải Khoa",
+    "rating": 5,
+    "comment": "Bánh Quy Bơ Truyền Thống: Nhân đầy đặn, làm thủ công thấy rõ.",
+    "date": "2026-11-20"
+  },
+  {
+    "_id": "REV-33",
+    "product_slug": "banh-phu-the-thap-cam",
+    "name": "Anh Vũ Thu Hùng",
+    "rating": 5,
+    "comment": "Bánh Phu Thê Thập Cẩm: Nhân đầy đặn, làm thủ công thấy rõ.",
+    "date": "2026-11-08"
+  },
+  {
+    "_id": "REV-34",
+    "product_slug": "banh-in-thap-cam",
+    "name": "Chị Ngô Ngọc Khoa",
+    "rating": 5,
+    "comment": "Bánh In Thập Cẩm: Nhân đầy đặn, làm thủ công thấy rõ.",
+    "date": "2026-11-24"
+  },
+  {
+    "_id": "REV-35",
+    "product_slug": "banh-trang-nuong-thap-cam",
+    "name": "Anh Bùi Thu Hùng",
+    "rating": 5,
+    "comment": "Bánh Tráng Nướng Thập Cẩm: Nhân đầy đặn, làm thủ công thấy rõ.",
+    "date": "2026-12-20"
+  },
+  {
+    "_id": "REV-36",
+    "product_slug": "banh-pia-dac-biet",
+    "name": "Anh Ngô Ngọc Khoa",
+    "rating": 5,
+    "comment": "Bánh Pía Đặc Biệt: Nhân đầy đặn, làm thủ công thấy rõ.",
+    "date": "2026-11-20"
+  },
+  {
+    "_id": "REV-37",
+    "product_slug": "banh-it-dac-biet",
+    "name": "Cô Ngô Anh Khoa",
+    "rating": 5,
+    "comment": "Bánh Ít Đặc Biệt: Nhân đầy đặn, làm thủ công thấy rõ.",
+    "date": "2026-12-20"
+  },
+  {
+    "_id": "REV-38",
+    "product_slug": "banh-da-lon-dac-biet",
+    "name": "Bạn Vũ Ngọc Khoa",
+    "rating": 5,
+    "comment": "Bánh Da Lợn Đặc Biệt: Nhân đầy đặn, làm thủ công thấy rõ.",
+    "date": "2026-11-16"
+  },
+  {
+    "_id": "REV-39",
+    "product_slug": "banh-cuon-ngot-dac-biet",
+    "name": "Bạn Ngô Thị Hùng",
+    "rating": 5,
+    "comment": "Bánh Cuốn Ngọt Đặc Biệt: Nhân đầy đặn, làm thủ công thấy rõ.",
+    "date": "2026-11-04"
+  },
+  {
+    "_id": "REV-40",
+    "product_slug": "banh-com-mini",
+    "name": "Cô Trần Thị Khoa",
+    "rating": 5,
+    "comment": "Bánh Cốm Mini: Nhân đầy đặn, làm thủ công thấy rõ.",
+    "date": "2026-10-08"
+  },
+  {
+    "_id": "REV-41",
+    "product_slug": "banh-ram-mini",
+    "name": "Cô Ngô Thị Nam",
+    "rating": 5,
+    "comment": "Bánh Ram Mini: Nhân đầy đặn, làm thủ công thấy rõ.",
+    "date": "2026-11-24"
+  },
+  {
+    "_id": "REV-42",
+    "product_slug": "banh-me-xung-mini",
+    "name": "Cô Phạm Anh Hùng",
+    "rating": 5,
+    "comment": "Bánh Mè Xửng Mini: Nhân đầy đặn, làm thủ công thấy rõ.",
+    "date": "2026-10-04"
+  },
+  {
+    "_id": "REV-43",
+    "product_slug": "banh-tet-truyen-thong",
+    "name": "Anh Vũ Ngọc Nam",
+    "rating": 5,
+    "comment": "Bánh Tét Truyền Thống: Nhân đầy đặn, làm thủ công thấy rõ.",
+    "date": "2026-12-28"
+  },
+  {
+    "_id": "REV-44",
+    "product_slug": "banh-gai-truyen-thong",
+    "name": "Chị Phạm Anh Nam",
+    "rating": 5,
+    "comment": "Bánh Gai Truyền Thống: Nhân đầy đặn, làm thủ công thấy rõ.",
+    "date": "2026-10-20"
+  },
+  {
+    "_id": "REV-45",
+    "product_slug": "banh-lot-truyen-thong",
+    "name": "Bạn Ngô Thu Nam",
+    "rating": 5,
+    "comment": "Bánh Lọt Truyền Thống: Nhân đầy đặn, làm thủ công thấy rõ.",
+    "date": "2026-11-24"
+  },
+  {
+    "_id": "REV-46",
+    "product_slug": "banh-ran-truyen-thong",
+    "name": "Bạn Vũ Hải Hùng",
+    "rating": 5,
+    "comment": "Bánh Rán Truyền Thống: Nhân đầy đặn, làm thủ công thấy rõ.",
+    "date": "2026-11-08"
+  },
+  {
+    "_id": "REV-47",
+    "product_slug": "banh-nuong-thap-cam",
+    "name": "Bạn Trần Thu Khoa",
+    "rating": 5,
+    "comment": "Bánh Nướng Thập Cẩm: Nhân đầy đặn, làm thủ công thấy rõ.",
+    "date": "2026-10-04"
+  },
+  {
+    "_id": "REV-48",
+    "product_slug": "banh-nam-thap-cam",
+    "name": "Chú Phạm Thị Khoa",
+    "rating": 5,
+    "comment": "Bánh Nậm Thập Cẩm: Nhân đầy đặn, làm thủ công thấy rõ.",
+    "date": "2026-11-24"
+  },
+  {
+    "_id": "REV-49",
+    "product_slug": "banh-su-se-thap-cam",
+    "name": "Chú Trần Thị Nam",
+    "rating": 5,
+    "comment": "Bánh Su Sê Thập Cẩm: Nhân đầy đặn, làm thủ công thấy rõ.",
+    "date": "2026-11-28"
+  },
+  {
+    "_id": "REV-50",
+    "product_slug": "banh-chung-dac-biet",
+    "name": "Anh Phạm Anh Nam",
+    "rating": 5,
+    "comment": "Bánh Chưng Đặc Biệt: Nhân đầy đặn, làm thủ công thấy rõ.",
+    "date": "2026-11-20"
+  },
+  {
+    "_id": "REV-51",
+    "product_slug": "banh-dau-xanh-dac-biet",
+    "name": "Chú Vũ Hải Nam",
+    "rating": 5,
+    "comment": "Bánh Đậu Xanh Đặc Biệt: Nhân đầy đặn, làm thủ công thấy rõ.",
+    "date": "2026-10-24"
+  },
+  {
+    "_id": "REV-52",
+    "product_slug": "banh-to-dac-biet",
+    "name": "Chị Phạm Ngọc Khoa",
+    "rating": 5,
+    "comment": "Bánh Tổ Đặc Biệt: Nhân đầy đặn, làm thủ công thấy rõ.",
+    "date": "2026-12-08"
+  },
+  {
+    "_id": "REV-53",
+    "product_slug": "banh-khoai-mi-dac-biet",
+    "name": "Chú Phạm Anh Hùng",
+    "rating": 5,
+    "comment": "Bánh Khoai Mì Đặc Biệt: Nhân đầy đặn, làm thủ công thấy rõ.",
+    "date": "2026-10-24"
+  },
+  {
+    "_id": "REV-54",
+    "product_slug": "banh-deo-mini",
+    "name": "Cô Bùi Hải Khoa",
+    "rating": 5,
+    "comment": "Bánh Dẻo Mini: Nhân đầy đặn, làm thủ công thấy rõ.",
+    "date": "2026-10-20"
+  },
+  {
+    "_id": "REV-55",
+    "product_slug": "banh-beo-mini",
+    "name": "Cô Ngô Ngọc Khoa",
+    "rating": 5,
+    "comment": "Bánh Bèo Mini: Nhân đầy đặn, làm thủ công thấy rõ.",
+    "date": "2026-12-16"
+  },
+  {
+    "_id": "REV-56",
+    "product_slug": "banh-u-mini",
+    "name": "Chú Bùi Ngọc Khoa",
+    "rating": 5,
+    "comment": "Bánh Ú Mini: Nhân đầy đặn, làm thủ công thấy rõ.",
+    "date": "2026-10-12"
+  },
+  {
+    "_id": "REV-57",
+    "product_slug": "banh-quy-bo-mini",
+    "name": "Anh Trần Thu Khoa",
+    "rating": 5,
+    "comment": "Bánh Quy Bơ Mini: Nhân đầy đặn, làm thủ công thấy rõ.",
+    "date": "2026-11-04"
+  },
+  {
+    "_id": "REV-58",
+    "product_slug": "banh-phu-the-truyen-thong",
+    "name": "Cô Ngô Thu Nam",
+    "rating": 5,
+    "comment": "Bánh Phu Thê Truyền Thống: Nhân đầy đặn, làm thủ công thấy rõ.",
+    "date": "2026-12-20"
+  },
+  {
+    "_id": "REV-59",
+    "product_slug": "banh-in-truyen-thong",
+    "name": "Chị Trần Hải Nam",
+    "rating": 5,
+    "comment": "Bánh In Truyền Thống: Nhân đầy đặn, làm thủ công thấy rõ.",
+    "date": "2026-10-20"
+  },
+  {
+    "_id": "REV-60",
+    "product_slug": "banh-trang-nuong-truyen-thong",
+    "name": "Chị Vũ Thu Nam",
+    "rating": 5,
+    "comment": "Bánh Tráng Nướng Truyền Thống: Nhân đầy đặn, làm thủ công thấy rõ.",
+    "date": "2026-10-08"
+  },
+  {
+    "_id": "REV-61",
+    "product_slug": "banh-pia-thap-cam",
+    "name": "Chú Bùi Hải Khoa",
+    "rating": 5,
+    "comment": "Bánh Pía Thập Cẩm: Nhân đầy đặn, làm thủ công thấy rõ.",
+    "date": "2026-10-24"
+  },
+  {
+    "_id": "REV-62",
+    "product_slug": "banh-it-thap-cam",
+    "name": "Anh Vũ Anh Nam",
+    "rating": 5,
+    "comment": "Bánh Ít Thập Cẩm: Nhân đầy đặn, làm thủ công thấy rõ.",
+    "date": "2026-10-24"
+  },
+  {
+    "_id": "REV-63",
+    "product_slug": "banh-da-lon-thap-cam",
+    "name": "Cô Vũ Thị Hùng",
+    "rating": 5,
+    "comment": "Bánh Da Lợn Thập Cẩm: Nhân đầy đặn, làm thủ công thấy rõ.",
+    "date": "2026-12-04"
+  },
+  {
+    "_id": "REV-64",
+    "product_slug": "banh-cuon-ngot-thap-cam",
+    "name": "Cô Ngô Thị Khoa",
+    "rating": 5,
+    "comment": "Bánh Cuốn Ngọt Thập Cẩm: Nhân đầy đặn, làm thủ công thấy rõ.",
+    "date": "2026-10-16"
+  },
+  {
+    "_id": "REV-65",
+    "product_slug": "banh-com-dac-biet",
+    "name": "Chị Bùi Thị Nam",
+    "rating": 5,
+    "comment": "Bánh Cốm Đặc Biệt: Nhân đầy đặn, làm thủ công thấy rõ.",
+    "date": "2026-10-04"
+  },
+  {
+    "_id": "REV-66",
+    "product_slug": "banh-ram-dac-biet",
+    "name": "Chú Phạm Thị Khoa",
+    "rating": 5,
+    "comment": "Bánh Ram Đặc Biệt: Nhân đầy đặn, làm thủ công thấy rõ.",
+    "date": "2026-12-16"
+  },
+  {
+    "_id": "REV-67",
+    "product_slug": "banh-me-xung-dac-biet",
+    "name": "Chị Ngô Thu Nam",
+    "rating": 5,
+    "comment": "Bánh Mè Xửng Đặc Biệt: Nhân đầy đặn, làm thủ công thấy rõ.",
+    "date": "2026-12-04"
+  },
+  {
+    "_id": "REV-68",
+    "product_slug": "banh-tet-mini",
+    "name": "Chú Trần Ngọc Khoa",
+    "rating": 5,
+    "comment": "Bánh Tét Mini: Nhân đầy đặn, làm thủ công thấy rõ.",
+    "date": "2026-12-28"
+  },
+  {
+    "_id": "REV-69",
+    "product_slug": "banh-gai-mini",
+    "name": "Chị Bùi Thu Nam",
+    "rating": 5,
+    "comment": "Bánh Gai Mini: Nhân đầy đặn, làm thủ công thấy rõ.",
+    "date": "2026-11-12"
+  },
+  {
+    "_id": "REV-70",
+    "product_slug": "banh-lot-mini",
+    "name": "Chị Ngô Hải Nam",
+    "rating": 5,
+    "comment": "Bánh Lọt Mini: Nhân đầy đặn, làm thủ công thấy rõ.",
+    "date": "2026-11-20"
+  },
+  {
+    "_id": "REV-71",
+    "product_slug": "banh-ran-mini",
+    "name": "Chị Bùi Thị Nam",
+    "rating": 5,
+    "comment": "Bánh Rán Mini: Nhân đầy đặn, làm thủ công thấy rõ.",
+    "date": "2026-10-20"
+  },
+  {
+    "_id": "REV-72",
+    "product_slug": "banh-nuong-truyen-thong",
+    "name": "Cô Vũ Hải Nam",
+    "rating": 5,
+    "comment": "Bánh Nướng Truyền Thống: Nhân đầy đặn, làm thủ công thấy rõ.",
+    "date": "2026-11-20"
+  },
+  {
+    "_id": "REV-73",
+    "product_slug": "banh-nam-truyen-thong",
+    "name": "Anh Bùi Ngọc Nam",
+    "rating": 5,
+    "comment": "Bánh Nậm Truyền Thống: Nhân đầy đặn, làm thủ công thấy rõ.",
+    "date": "2026-12-16"
+  },
+  {
+    "_id": "REV-74",
+    "product_slug": "banh-su-se-truyen-thong",
+    "name": "Chú Bùi Thị Nam",
+    "rating": 5,
+    "comment": "Bánh Su Sê Truyền Thống: Nhân đầy đặn, làm thủ công thấy rõ.",
+    "date": "2026-12-04"
+  },
+  {
+    "_id": "REV-75",
+    "product_slug": "banh-chung-thap-cam",
+    "name": "Chú Trần Thị Hùng",
+    "rating": 5,
+    "comment": "Bánh Chưng Thập Cẩm: Nhân đầy đặn, làm thủ công thấy rõ.",
+    "date": "2026-12-12"
+  },
+  {
+    "_id": "REV-76",
+    "product_slug": "banh-dau-xanh-thap-cam",
+    "name": "Cô Ngô Hải Nam",
+    "rating": 5,
+    "comment": "Bánh Đậu Xanh Thập Cẩm: Nhân đầy đặn, làm thủ công thấy rõ.",
+    "date": "2026-12-12"
+  },
+  {
+    "_id": "REV-77",
+    "product_slug": "banh-to-thap-cam",
+    "name": "Anh Bùi Ngọc Nam",
+    "rating": 5,
+    "comment": "Bánh Tổ Thập Cẩm: Nhân đầy đặn, làm thủ công thấy rõ.",
+    "date": "2026-10-24"
+  },
+  {
+    "_id": "REV-78",
+    "product_slug": "banh-khoai-mi-thap-cam",
+    "name": "Chị Trần Thị Hùng",
+    "rating": 5,
+    "comment": "Bánh Khoai Mì Thập Cẩm: Nhân đầy đặn, làm thủ công thấy rõ.",
+    "date": "2026-12-20"
+  },
+  {
+    "_id": "REV-79",
+    "product_slug": "banh-deo-dac-biet",
+    "name": "Cô Phạm Hải Khoa",
+    "rating": 5,
+    "comment": "Bánh Dẻo Đặc Biệt: Nhân đầy đặn, làm thủ công thấy rõ.",
+    "date": "2026-12-08"
+  },
+  {
+    "_id": "REV-80",
+    "product_slug": "banh-beo-dac-biet",
+    "name": "Chị Vũ Anh Nam",
+    "rating": 5,
+    "comment": "Bánh Bèo Đặc Biệt: Nhân đầy đặn, làm thủ công thấy rõ.",
+    "date": "2026-10-28"
+  },
+  {
+    "_id": "REV-81",
+    "product_slug": "banh-u-dac-biet",
+    "name": "Chị Trần Hải Nam",
+    "rating": 5,
+    "comment": "Bánh Ú Đặc Biệt: Nhân đầy đặn, làm thủ công thấy rõ.",
+    "date": "2026-10-28"
+  },
+  {
+    "_id": "REV-82",
+    "product_slug": "banh-quy-bo-dac-biet",
+    "name": "Cô Vũ Hải Hùng",
+    "rating": 5,
+    "comment": "Bánh Quy Bơ Đặc Biệt: Nhân đầy đặn, làm thủ công thấy rõ.",
+    "date": "2026-11-12"
+  },
+  {
+    "_id": "REV-83",
+    "product_slug": "banh-phu-the-mini",
+    "name": "Anh Vũ Anh Hùng",
+    "rating": 5,
+    "comment": "Bánh Phu Thê Mini: Nhân đầy đặn, làm thủ công thấy rõ.",
+    "date": "2026-10-20"
+  },
+  {
+    "_id": "REV-84",
+    "product_slug": "banh-in-mini",
+    "name": "Chú Vũ Hải Nam",
+    "rating": 5,
+    "comment": "Bánh In Mini: Nhân đầy đặn, làm thủ công thấy rõ.",
+    "date": "2026-11-04"
+  },
+  {
+    "_id": "REV-85",
+    "product_slug": "banh-trang-nuong-mini",
+    "name": "Anh Ngô Hải Nam",
+    "rating": 5,
+    "comment": "Bánh Tráng Nướng Mini: Nhân đầy đặn, làm thủ công thấy rõ.",
+    "date": "2026-12-04"
+  },
+  {
+    "_id": "REV-86",
+    "product_slug": "banh-pia-truyen-thong",
+    "name": "Chú Trần Anh Khoa",
+    "rating": 5,
+    "comment": "Bánh Pía Truyền Thống: Nhân đầy đặn, làm thủ công thấy rõ.",
+    "date": "2026-11-08"
+  },
+  {
+    "_id": "REV-87",
+    "product_slug": "banh-it-truyen-thong",
+    "name": "Cô Ngô Hải Nam",
+    "rating": 5,
+    "comment": "Bánh Ít Truyền Thống: Nhân đầy đặn, làm thủ công thấy rõ.",
+    "date": "2026-11-12"
+  },
+  {
+    "_id": "REV-88",
+    "product_slug": "banh-da-lon-truyen-thong",
+    "name": "Anh Bùi Thị Hùng",
+    "rating": 5,
+    "comment": "Bánh Da Lợn Truyền Thống: Nhân đầy đặn, làm thủ công thấy rõ.",
+    "date": "2026-11-12"
+  },
+  {
+    "_id": "REV-89",
+    "product_slug": "banh-cuon-ngot-truyen-thong",
+    "name": "Chị Ngô Thu Nam",
+    "rating": 5,
+    "comment": "Bánh Cuốn Ngọt Truyền Thống: Nhân đầy đặn, làm thủ công thấy rõ.",
+    "date": "2026-10-16"
+  },
+  {
+    "_id": "REV-90",
+    "product_slug": "banh-com-thap-cam",
+    "name": "Anh Phạm Thị Hùng",
+    "rating": 5,
+    "comment": "Bánh Cốm Thập Cẩm: Nhân đầy đặn, làm thủ công thấy rõ.",
+    "date": "2026-12-12"
+  },
+  {
+    "_id": "REV-91",
+    "product_slug": "banh-ram-thap-cam",
+    "name": "Chị Ngô Ngọc Hùng",
+    "rating": 5,
+    "comment": "Bánh Ram Thập Cẩm: Nhân đầy đặn, làm thủ công thấy rõ.",
+    "date": "2026-11-16"
+  },
+  {
+    "_id": "REV-92",
+    "product_slug": "banh-me-xung-thap-cam",
+    "name": "Anh Vũ Ngọc Hùng",
+    "rating": 5,
+    "comment": "Bánh Mè Xửng Thập Cẩm: Nhân đầy đặn, làm thủ công thấy rõ.",
+    "date": "2026-10-28"
+  },
+  {
+    "_id": "REV-93",
+    "product_slug": "banh-tet-dac-biet",
+    "name": "Cô Trần Ngọc Nam",
+    "rating": 5,
+    "comment": "Bánh Tét Đặc Biệt: Nhân đầy đặn, làm thủ công thấy rõ.",
+    "date": "2026-10-08"
+  },
+  {
+    "_id": "REV-94",
+    "product_slug": "banh-gai-dac-biet",
+    "name": "Cô Bùi Thu Khoa",
+    "rating": 5,
+    "comment": "Bánh Gai Đặc Biệt: Nhân đầy đặn, làm thủ công thấy rõ.",
+    "date": "2026-10-20"
+  },
+  {
+    "_id": "REV-95",
+    "product_slug": "banh-lot-dac-biet",
+    "name": "Chị Ngô Hải Hùng",
+    "rating": 5,
+    "comment": "Bánh Lọt Đặc Biệt: Nhân đầy đặn, làm thủ công thấy rõ.",
+    "date": "2026-11-16"
+  },
+  {
+    "_id": "REV-96",
+    "product_slug": "banh-ran-dac-biet",
+    "name": "Bạn Bùi Thị Nam",
+    "rating": 5,
+    "comment": "Bánh Rán Đặc Biệt: Nhân đầy đặn, làm thủ công thấy rõ.",
+    "date": "2026-11-16"
+  },
+  {
+    "_id": "REV-97",
+    "product_slug": "banh-nuong-mini",
+    "name": "Bạn Trần Thu Nam",
+    "rating": 5,
+    "comment": "Bánh Nướng Mini: Nhân đầy đặn, làm thủ công thấy rõ.",
+    "date": "2026-11-12"
+  },
+  {
+    "_id": "REV-98",
+    "product_slug": "banh-nam-mini",
+    "name": "Chú Trần Ngọc Hùng",
+    "rating": 5,
+    "comment": "Bánh Nậm Mini: Nhân đầy đặn, làm thủ công thấy rõ.",
+    "date": "2026-10-24"
+  },
+  {
+    "_id": "REV-99",
+    "product_slug": "banh-su-se-mini",
+    "name": "Anh Bùi Ngọc Khoa",
+    "rating": 5,
+    "comment": "Bánh Su Sê Mini: Nhân đầy đặn, làm thủ công thấy rõ.",
+    "date": "2026-12-16"
+  },
+  {
+    "_id": "REV-100",
+    "product_slug": "banh-chung-truyen-thong",
+    "name": "Chị Trần Thu Khoa",
+    "rating": 5,
+    "comment": "Bánh Chưng Truyền Thống: Nhân đầy đặn, làm thủ công thấy rõ.",
+    "date": "2026-11-04"
+  }
+]
