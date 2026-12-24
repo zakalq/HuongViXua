@@ -1,11 +1,15 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   reactCompiler: true,
-  // Giữ URL cũ (products.html, cart.html...) để link và getCurrentPage() trong app.js chạy nguyên.
-  async rewrites() {
+  // Link kiểu cũ (products.html...) chuyển sang đường dẫn mới, giữ nguyên query.
+  async redirects() {
     return [
-      { source: "/index.html", destination: "/" },
-      { source: "/:name.html", destination: "/:name" },
+      { source: "/product-detail", has: [{ type: "query", key: "slug", value: "(?<slug>.+)" }], destination: "/products/:slug", permanent: false },
+      { source: "/blog-detail", has: [{ type: "query", key: "slug", value: "(?<slug>.+)" }], destination: "/blog/:slug", permanent: false },
+      { source: "/product-detail", destination: "/products", permanent: false },
+      { source: "/blog-detail", destination: "/blog", permanent: false },
+      { source: "/index.html", destination: "/", permanent: false },
+      { source: "/:name.html", destination: "/:name", permanent: false },
     ];
   },
   turbopack: {

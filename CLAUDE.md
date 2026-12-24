@@ -35,13 +35,13 @@ Tên collection viết hoa kiểu PascalCase, khớp với những gì đã impo
 - Chưa có phân quyền admin: API sửa/xóa sản phẩm hiện không cần đăng nhập.
 
 ## Frontend (`frontend/`)
-- Giao diện cũ (HTML tĩnh) được nhúng qua `legacy/pages/*.json` + `public/assets/js/app.js`, render bằng `app/[page]/page.js`.
-- `app/assets/js/data.js/route.js`: lấy `GET /api/du-lieu` của backend rồi trả về `window.HVX_DATA`.
+- Next.js App Router + React component (đã bỏ HTML cũ, `legacy/` và `app.js`). Trang nằm trong `app/`, gom nhóm `(shop)`, `(order)`, `(content)`, `(account)` (ngoặc đơn không vào URL); chi tiết là `/products/[slug]`, `/blog/[slug]`. Link cũ `*.html`, `product-detail?slug=`, `blog-detail?slug=` được redirect. Frontend không có controller.
+- `components/`: `head/` (thanh thông báo, header), `nav/` (menu desktop, mobile), `slide/` (banner, hero slider, chữ chạy), `body/<trang>/` (nội dung), `foot/` (footer, thẻ lộc), `shared/` (giỏ hàng `shop.js`, localStorage `store.js`, thẻ sản phẩm, lớp phủ).
+- `lib/cart.js`: tính tiền giỏ hàng (hàm thuần), kiểm tra bằng `node lib/cart.test.mjs`. Server vẫn tính lại tiền khi đặt đơn.
+- `app/layout.js` lấy `GET /api/du-lieu` ở server rồi đưa vào `ShopProvider`.
 - `app/api/[...path]/route.js`: proxy **chỉ** các endpoint của web (allowlist) sang backend, chuyển cookie; chặn POST không phải JSON (CSRF). CRUD sản phẩm/danh mục/thương hiệu không đi qua đây.
-- Đã sửa cho khớp data mới: mã cứng `HVX-01..11` → `HVX-0001..0011`; nút lọc trang chủ lọc theo đuôi slug (`-tet`, `-trung-thu`, `-cuoi-hoi`, `-thuong-tra`); bỏ nút "Hộp quà biếu"; `related_products` của bài blog trỏ slug sản phẩm mới.
-- CSS: `.heritage-dark-pattern` dùng `::before` (trước đây ghi đè nền gradient làm chữ trắng trên nền kem).
-- Danh mục (100 mục) được phân trang 8 mục/trang bằng hàm `paginate()` trong `app.js`, dùng cho menu nav và footer.
-- Ảnh sản phẩm: data Mongo chỉ có đường dẫn giả; `utils/catalog.js` gán ảnh có sẵn trong `public/assets/images` theo tên bánh (nhiều sản phẩm dùng chung ảnh).
+- React Compiler đang bật: đừng đọc thuộc tính của biến có thể `null` bên trong hàm con (đã từng làm crash `FortuneCards`), truyền giá trị qua tham số.
+- Ảnh sản phẩm: data Mongo chỉ có đường dẫn giả; `utils/catalog.js` gán ảnh có sẵn trong `public/assets/images` theo tên bánh.
 - Số sao (4.8) và số lượt đánh giá trên thẻ sản phẩm là số giả, không tính từ collection `DanhGia`.
 
 ## Cấu trúc monorepo / git
