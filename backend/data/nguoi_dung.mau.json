@@ -1,0 +1,26 @@
+[
+  {
+    "_id": {
+      "$oid": "650000000000000000000001"
+    },
+    "email": "khach1@example.com",
+    "name": "Khách Mẫu Một",
+    "phone": "0900000001",
+    "password_hash": "f76056d91ea6406c8fa521f13f9d8387:4fce29f24d9d21ef6607a83125d6abbb35891cbe9a7aba6e50f07d38c6cf8621553ed9fd7e7810b2bfbe0adb7d64f333d2c417d3b061a12cc2802988235a83c0",
+    "created_at": {
+      "$date": "2026-12-01T02:00:00.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "650000000000000000000002"
+    },
+    "email": "khach2@example.com",
+    "name": "Khách Mẫu Hai",
+    "phone": "0900000002",
+    "password_hash": "f39ccbfb5758542318eb229cb8c4fc89:7e1ecbca3a19cd41bfbfef86a0eb22449f0a5a8a2bca6b71cc7c2723b43821e397f331f24c13058537f41d16c17f50e83d690a001e98297a995c2b15804fda93",
+    "created_at": {
+      "$date": "2026-12-02T02:00:00.000Z"
+    }
+  }
+]

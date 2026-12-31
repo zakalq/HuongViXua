@@ -1,0 +1,20 @@
+[
+  {
+    "_id": "LH-MAU-1",
+    "name": "Khách Mẫu Một",
+    "phone": "0900000001",
+    "email": "khach1@example.com",
+    "subject": "Đặt bánh số lượng lớn",
+    "message": "Tiệm có nhận đặt 50 hộp bánh cho công ty không ạ?",
+    "created_at": "2026-12-05T03:00:00.000Z"
+  },
+  {
+    "_id": "LH-MAU-2",
+    "name": "Khách Mẫu Hai",
+    "phone": "0900000002",
+    "email": "khach2@example.com",
+    "subject": "Hỏi về bảo quản",
+    "message": "Bánh chưng để ngăn mát được bao lâu ạ?",
+    "created_at": "2026-12-06T03:00:00.000Z"
+  }
+]

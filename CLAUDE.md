@@ -23,7 +23,7 @@ cd frontend && npm install && npm run dev -- -p 3001   # mở http://localhost:3
 Tên collection viết hoa kiểu PascalCase, khớp với những gì đã import bằng Compass:
 `SanPham`, `DanhMucSanPham`, `ThuongHieu` (CRUD cho môn Backend) và `CaiDat`, `VungMien`, `VouCher` (chữ C hoa là tên thật trong DB), `BaiViet`, `DanhGia`, `DonHang`; `NguoiDung`, `Phien`, `LienHe` tự tạo khi dùng.
 - Data mẫu: `backend/data/*.json` (Extended JSON, import bằng Compass: Add Data → Import JSON). Mỗi loại 100 bản ghi: danh mục, thương hiệu, sản phẩm, đánh giá. Voucher 4, blog 4, vùng miền 3, cài đặt 7, đơn demo 1.
-- `nguoi_dung.json`, `phien.json`, `lien_he.json`, `don_hang_khach.json` là dữ liệu thật của khách xuất từ Mongo: bị ignore, **không commit**. `san_pham.json` có 101 bản ghi.
+- `nguoi_dung.json`, `phien.json`, `lien_he.json`, `don_hang_khach.json` là dữ liệu thật của khách xuất từ Mongo: bị ignore, **không commit**. `san_pham.json` có 101 bản ghi. Bản dữ liệu giả cùng cấu trúc là `*.mau.json` (mật khẩu `matkhau123`), được commit.
 - Đổi tên collection thì sửa tham số cuối của `mongoose.model(...)` trong `backend/models/`.
 - `_id` của danh mục, thương hiệu, sản phẩm là số tự tăng (controller tự tính). Mã sản phẩm trên giao diện là `sku` (`HVX-0001`...), tức `_id` 1.
 
