@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { formatVnd } from "../../../lib/format";
 import { BOX_FEE, TEA_FEE } from "../../../lib/cart";
-import { GLASS_COLORS } from "./glass";
+import { GLASS_COLORS, giftBoxImage } from "./glass";
 
 export default function BoxPreview({ size, style, glassColor, slots, includeTea, message, sender, onRemove, onSwap, onClear }) {
   const [drag, setDrag] = useState(null); // { from, over, x, y, dx, dy }
@@ -45,6 +45,13 @@ export default function BoxPreview({ size, style, glassColor, slots, includeTea,
         <span className="px-3 py-1 rounded-full bg-cream-soft border border-crimson/15 text-crimson text-xs font-bold">{cakes.length} / {size} bánh</span>
       </div>
       <p className="text-xs text-ink-muted mb-4">Chất liệu: <strong className="text-ink">{style}</strong><span className="mx-1.5">·</span>Kính: <strong className="text-ink">{selectedGlass.name}</strong></p>
+
+      <div className="relative aspect-square rounded-2xl overflow-hidden border-2 border-gold/60 shadow-md mb-4 bg-cream-soft">
+        <img src={giftBoxImage(style, glassColor)} alt={`Hộp quà ${style} kính mờ ${selectedGlass.name}`} className="w-full h-full object-cover transition-opacity duration-300" />
+        <span className="absolute bottom-2.5 left-2.5 px-3 py-1 rounded-full text-[11px] font-semibold bg-ink/75 text-gold-pale backdrop-blur-sm border border-gold-bright/30">
+          {style} · Kính {selectedGlass.name}
+        </span>
+      </div>
 
       <div className="liquid-glass-box relative overflow-hidden p-3.5 rounded-2xl border-2 border-gold shadow-inner mb-4" style={{ "--glass-tint": selectedGlass.tint }}>
         <div className={`relative z-10 grid gap-3 ${size === 6 ? "grid-cols-2 sm:grid-cols-3" : "grid-cols-2"}`}>

@@ -43,3 +43,9 @@ next-env.d.ts
 
 # sơ đồ graphify (tự sinh)
 graphify-out/
+
+# dữ liệu thật của khách xuất từ Mongo (email, địa chỉ, mật khẩu băm, phiên)
+backend/data/nguoi_dung.json
+backend/data/phien.json
+backend/data/lien_he.json
+backend/data/don_hang_khach.json

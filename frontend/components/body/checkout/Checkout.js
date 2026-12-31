@@ -39,7 +39,7 @@ export default function Checkout() {
       customer: { name: f.name.trim(), phone, email: f.email.trim(), address: `${f.address.trim()}, ${f.city}`, note: f.note.trim() },
       payment_method: payment,
       voucher: cart.voucher?.code || null,
-      lines: cart.items.map((it) => ({ product_id: it.product_id, variant: it.variant, quantity: it.quantity, name: it.name, box_type: it.box_type, include_tea: it.include_tea, cake_ids: it.cake_ids })),
+      lines: cart.items.map((it) => ({ product_id: it.product_id, variant: it.variant, quantity: it.quantity, box_type: it.box_type, box_style: it.box_style, glass_color: it.glass_color, include_tea: it.include_tea, cake_ids: it.cake_ids, card_message: it.card_message, card_sender: it.card_sender })),
     };
     setBusy(true);
     try {

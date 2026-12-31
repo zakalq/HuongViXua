@@ -1,5 +1,6 @@
 // Tính toán giỏ hàng (hàm thuần, không đụng trình duyệt). Server vẫn tính lại tiền khi đặt đơn.
 import { formatVnd } from "./format.js";
+import { DEFAULT_GLASS_COLOR, giftBoxImage } from "./giftBox.js";
 
 export const BOX_FEE = { 4: 85000, 6: 110000 };
 export const TEA_FEE = 95000;
@@ -54,8 +55,9 @@ export function giftBoxItem({ size, style, glassColor, glassColorName, includeTe
     key: "GIFT_" + Date.now(), product_id: "CUSTOM-GIFT", slug: "gift-box",
     name: `Hộp Quà Tự Chọn ${size} Bánh (${style} · Kính ${glassColorName || "Trong suốt"})`, variant: details,
     price: cakes.reduce((s, c) => s + c.price, 0) + BOX_FEE[size] + (includeTea ? TEA_FEE : 0),
-    quantity: 1, image: "/assets/images/hop-qua.jpg", is_custom: true,
-    box_type: String(size), glass_color: glassColor || "clear", include_tea: includeTea, cake_ids: cakes.map((c) => c.id),
+    quantity: 1, image: giftBoxImage(style, glassColor), is_custom: true,
+    box_type: String(size), box_style: style, glass_color: glassColor || DEFAULT_GLASS_COLOR, include_tea: includeTea, cake_ids: cakes.map((c) => c.id),
+    card_message: message.trim().slice(0, 120), card_sender: sender.trim().slice(0, 40),
   };
 }
 

@@ -1,44 +1,42 @@
 // Đổi sản phẩm Mongo sang hình dạng HVX_DATA mà giao diện đang dùng.
+const fs = require("fs");
+const path = require("path");
 const SanPham = require("../models/SanPham");
 const DanhMuc = require("../models/DanhMuc");
 
 const num = (d) => Number(d.toString());
-// Ảnh có sẵn trong frontend/public/assets/images, khớp theo tiền tố slug tên bánh.
-const IMAGES = [
-    ["banh-chung", "banh-chung"],
-    ["banh-tet", "banh-tet"],
-    ["banh-pia", "banh-pia"],
-    ["banh-deo", "banh-deo"],
-    ["banh-nuong", "banh-trung-thu"],
-    ["banh-com", "banh-com"],
-    ["banh-phu-the", "banh-xu-xe"],
-    ["banh-dau-xanh", "banh-dau-xanh"],
-    ["banh-gai", "banh-gai"],
-    ["banh-it", "banh-it"],
-    ["banh-beo", "banh-beo"],
-    ["banh-nam", "banh-nam"],
-    ["banh-ram", "banh-ram"],
-    ["banh-in", "banh-in"],
-    ["banh-to", "banh-to"],
-    ["banh-lot", "banh-lot"],
-    ["banh-da-lon", "banh-da-lon"],
-    ["banh-u", "banh-u"],
-    ["banh-su-se", "banh-su-se"],
-    ["banh-khoai-mi", "banh-khoai-mi"],
-    // Tạm ghép ảnh cùng tông cho 5 loại bánh chưa tạo kịp do giới hạn lượt tạo ảnh:
-    ["banh-me-xung", "banh-to"],
-    ["banh-trang-nuong", "banh-pia"],
-    ["banh-ran", "banh-pia"],
-    ["banh-cuon-ngot", "banh-it"],
-    ["banh-quy-bo", "banh-dau-xanh"],
+const PUBLIC_DIR = path.resolve(__dirname, "../../frontend/public");
+// 25 thư mục loại bánh trong frontend/public/assets/images/<loai-banh>/<slug>.jpg
+const CAKE_DIRS = [
+    "banh-chung", "banh-tet", "banh-pia", "banh-deo", "banh-nuong",
+    "banh-com", "banh-phu-the", "banh-dau-xanh", "banh-gai", "banh-it",
+    "banh-beo", "banh-nam", "banh-ram", "banh-in", "banh-to",
+    "banh-lot", "banh-da-lon", "banh-u", "banh-su-se", "banh-me-xung",
+    "banh-trang-nuong", "banh-khoai-mi", "banh-ran", "banh-cuon-ngot", "banh-quy-bo",
 ];
+const VARIANTS = ["truyen-thong", "thap-cam", "dac-biet", "mini"];
+const FALLBACK = {
+    "banh-me-xung": "assets/images/banh-to/banh-to-truyen-thong.jpg",
+    "banh-cuon-ngot": "assets/images/banh-it/banh-it-truyen-thong.jpg",
+};
+const exists = (rel) => fs.existsSync(path.join(PUBLIC_DIR, rel));
 
 function image(p) {
-    const raw = typeof p.hinh_chinh === "string" ? p.hinh_chinh.trim().replace(/^\/+/, "") : "";
-    if (raw.startsWith("assets/images/")) return raw;
     const slug = String(p.slug || "");
-    const hit = IMAGES.find(([prefix]) => slug === prefix || slug.startsWith(`${prefix}-`));
-    return `assets/images/${(hit || [0, "banh-xu-xe"])[1]}.jpg`;
+    const dir = CAKE_DIRS.find((k) => slug === k || slug.startsWith(`${k}-`));
+    if (dir) {
+        const variant = VARIANTS.find((v) => slug === `${dir}-${v}`);
+        if (variant) {
+            const exact = `assets/images/${dir}/${dir}-${variant}.jpg`;
+            if (exists(exact)) return exact;
+        }
+        const base = `assets/images/${dir}/${dir}-truyen-thong.jpg`;
+        if (exists(base)) return base;
+        if (FALLBACK[dir] && exists(FALLBACK[dir])) return FALLBACK[dir];
+    }
+    const raw = typeof p.hinh_chinh === "string" ? p.hinh_chinh.trim().replace(/^\/+/, "") : "";
+    if (raw.startsWith("assets/images/") && exists(raw)) return raw;
+    return "assets/images/banh-phu-the/banh-phu-the-truyen-thong.jpg";
 }
 
 function mapProduct(p, catSlug) {

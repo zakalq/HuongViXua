@@ -23,6 +23,30 @@ const fails = new Map();
 const tooMany = (k) => { const f = fails.get(k); return f && f.reset > Date.now() && f.n >= 10; };
 const noteFail = (k) => { const f = fails.get(k); fails.set(k, f && f.reset > Date.now() ? { ...f, n: f.n + 1 } : { n: 1, reset: Date.now() + 9e5 }); };
 
+// Khớp với BOX_STYLES, GLASS_COLORS trong frontend/lib/giftBox.js.
+const BOX_STYLES = [["son-mai", "Sơn Mài Đỏ Son"], ["may-tre", "Mây Tre Đan Phú Vinh"], ["giay-do", "Giấy Dó Hoa Sen"]];
+const GLASS_COLORS = [["rose", "Hồng khói"], ["jade", "Xanh ngọc"], ["amber", "Hổ phách"], ["clear", "Trong suốt"]];
+const findOption = (list, v) => list.find((o) => o.includes(v));
+
+// Tên và mô tả hộp quà lấy từ bánh trong DB; chỉ lời chúc và người gửi là chữ của khách.
+function describeGiftBox(l, cakeNames) {
+    const style = findOption(BOX_STYLES, l.box_style), glass = findOption(GLASS_COLORS, l.glass_color);
+    // Giỏ lưu từ bản cũ không có card_message: báo tạo lại thay vì âm thầm làm mất lời chúc.
+    if (!style || !glass || typeof l.card_message !== "string") throw new Error("Hộp quà không hợp lệ hoặc đã cũ, vui lòng xóa khỏi giỏ và tạo lại.");
+    const counts = {};
+    for (const n of cakeNames) counts[n] = (counts[n] || 0) + 1;
+    let variant = `Vỏ hộp: ${style[1]} · Kính: ${glass[1]} · Bánh: ${Object.entries(counts).map(([n, q]) => `${q}× ${n}`).join(", ")}`;
+    if (l.include_tea) variant += " · Kèm 50g Trà Sen Tây Hồ";
+    // Đổi dấu " để lời chúc không thể tự đóng ngoặc rồi giả làm phần mô tả.
+    const text = (v, max) => String(v || "").trim().slice(0, max).replaceAll('"', "'");
+    const message = text(l.card_message, 120), sender = text(l.card_sender, 40);
+    if (message) variant += ` · Thiệp: "${message}"${sender ? ` (${sender})` : ""}`;
+    return {
+        name: `Hộp Quà Tự Chọn ${cakeNames.length} Bánh (${style[1]} · Kính ${glass[1]})`, variant,
+        image: `assets/images/hop-qua/hop-qua-${style[0]}-${glass[0]}.jpg`
+    };
+}
+
 // Tính tiền ở server từ giá trong DB; không tin con số nào do trình duyệt gửi lên.
 async function priceOrder(lines, voucherCode) {
     if (!Array.isArray(lines) || !lines.length || lines.length > 50) throw new Error("giỏ hàng trống hoặc quá lớn");
@@ -33,12 +57,14 @@ async function priceOrder(lines, voucherCode) {
             const need = l.box_type === "6" ? 6 : 4;
             if (!Array.isArray(l.cake_ids) || l.cake_ids.length !== need) throw new Error("hộp quà thiếu bánh");
             let price = (need === 6 ? 110000 : 85000) + (l.include_tea ? 95000 : 0);
+            const cakeNames = [];
             for (const id of l.cake_ids) {
                 const p = await getProduct(id);
                 if (!p) throw new Error("bánh không hợp lệ");
                 price += p.price;
+                cakeNames.push(p.name);
             }
-            items.push({ name: String(l.name || "Hộp Quà Tự Chọn").slice(0, 200), variant: String(l.variant || "").slice(0, 600), price, quantity, image: "assets/images/hop-qua.jpg" });
+            items.push({ ...describeGiftBox(l, cakeNames), price, quantity });
             continue;
         }
         const p = await getProduct(l.product_id);

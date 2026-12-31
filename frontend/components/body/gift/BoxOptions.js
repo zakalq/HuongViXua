@@ -1,7 +1,6 @@
-import { GLASS_COLORS } from "./glass";
+import { BOX_STYLES, GLASS_COLORS, giftBoxImage } from "./glass";
 
 const SIZES = [[4, "Hộp Tứ Quý (4 bánh)", "+85.000đ", "Gọn gàng, tinh tế · Kèm túi giấy & thiệp"], [6, "Hộp Lục Bảo (6 bánh)", "+110.000đ", "Đầy đặn, sang trọng · Biếu gia đình & VIP"]];
-const STYLES = [["Sơn Mài Đỏ Son", "Đỏ son khắc nhũ vàng"], ["Mây Tre Đan Phú Vinh", "Mộc mạc thủ công xanh"], ["Giấy Dó Hoa Sen", "Giấy dó ép hoa sen"]];
 const pick = (on) => `cursor-pointer border-2 transition ${on ? "border-crimson bg-crimson-soft" : "border-crimson/15 bg-white hover:border-crimson"}`;
 
 export default function BoxOptions({ size, setSize, style, setStyle, glassColor, setGlassColor }) {
@@ -22,11 +21,16 @@ export default function BoxOptions({ size, setSize, style, setStyle, glassColor,
       </div>
       <div className="text-xs font-semibold mb-2">Chất liệu vỏ hộp</div>
       <div className="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
-        {STYLES.map(([name, note]) => (
-          <label key={name} className={`p-3 rounded-xl ${pick(style === name)}`}>
+        {BOX_STYLES.map(({ id, name, note }) => (
+          <label key={id} className={`p-2.5 rounded-xl flex flex-col gap-2 ${pick(style === name)}`}>
             <input type="radio" name="box_style" className="sr-only" checked={style === name} onChange={() => setStyle(name)} />
-            <div className="font-semibold text-xs">{name}</div>
-            <div className="text-[11px] text-ink-muted">{note}</div>
+            <div className="aspect-square w-full rounded-lg overflow-hidden bg-cream-soft border border-crimson/10">
+              <img src={giftBoxImage(id, glassColor)} alt={`${name} kính mờ`} className="w-full h-full object-cover" />
+            </div>
+            <div>
+              <div className="font-semibold text-xs">{name}</div>
+              <div className="text-[11px] text-ink-muted">{note}</div>
+            </div>
           </label>
         ))}
       </div>
