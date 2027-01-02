@@ -81,5 +81,87 @@
       "banh-com-truyen-thong",
       "banh-phu-the-truyen-thong"
     ]
+  },
+  {
+    "_id": "bi-quyet-can-vo-nghin-lop-banh-pia-soc-trang",
+    "slug": "bi-quyet-can-vo-nghin-lop-banh-pia-soc-trang",
+    "title": "Bánh Pía Sóc Trăng: Bí Quyết Cán Lớp Vỏ Nghìn Tầng Tan Mịn Trên Đầu Lưỡi",
+    "category": "Đặc Sản Miền Tây",
+    "author": "Nghệ nhân Trần Quốc Bảo",
+    "date": "2026-10-02",
+    "read_time": "5 phút đọc",
+    "image": "assets/images/banh-pia.jpg",
+    "excerpt": "Lớp vỏ mỏng tơi xếp chồng khéo léo ôm trọn nhân sầu riêng Ri6 béo ngậy và trứng muối đỏ au — câu chuyện phía sau thức bánh trứ danh phương Nam.",
+    "content": [
+      "Nhắc đến ẩm thực miền Tây Nam Bộ, bánh Pía Sóc Trăng luôn giữ một vị trí đặc biệt trong lòng thực khách bởi hương thơm nồng nàn khó trộn lẫn của sầu riêng chín cây hòa quyện cùng đậu xanh đánh mịn.",
+      "Điểm khó nhất khi làm bánh Pía thủ công nằm ở kỹ thuật cán vỏ hai lớp bột nước và bột dầu. Người thợ phải căn lực tay thật đều để khi nướng ở nhiệt độ chuẩn, từng lớp vỏ tách nhẹ, mềm xốp mà không bị khô hay vỡ vụn.",
+      "Phần nhân đậu xanh được sên lửa nhỏ nhiều giờ cùng mỡ đường giòn nhẹ và thịt sầu riêng tươi, đặt chính giữa lòng đỏ trứng vịt muối ủ trấu thơm bùi. Khi cắt đôi chiếc bánh, sắc vàng óng của nhân và lớp vỏ nướng vàng rộm lập tức đánh thức mọi giác quan.",
+      "Một chiếc bánh Pía cắt làm tư, thưởng thức cùng tách trà Ô Long nóng là đủ để làm dịu đi nhịp sống bận rộn của một buổi chiều."
+    ],
+    "related_products": [
+      "banh-pia-truyen-thong",
+      "banh-tet-truyen-thong"
+    ]
+  },
+  {
+    "_id": "banh-in-co-do-hue-thuc-qua-cung-dinh",
+    "slug": "banh-in-co-do-hue-thuc-qua-cung-dinh",
+    "title": "Bánh In Cố Đô Huế: Thức Quà Cung Đình Gói Trọn Hương Nếp Và Sự Trầm Tĩnh",
+    "category": "Văn Hóa Ẩm Thực",
+    "author": "Tôn Nữ Quỳnh Anh",
+    "date": "2026-09-24",
+    "read_time": "4 phút đọc",
+    "image": "assets/images/banh-in.jpg",
+    "excerpt": "Không cầu kỳ màu sắc, chiếc bánh in bột nếp rang khắc chữ Phúc – Lộc – Thọ lại mang trong mình nét tinh tế thanh tao của đất kinh kỳ.",
+    "content": [
+      "Bánh In Huế từng là thức bánh quý dâng tiến trong những dịp lễ lớn chốn cung đình xưa. Mỗi chiếc bánh vuông vức bọc trong lớp giấy ngũ sắc giản dị nhưng ẩn chứa biết bao công phu của người làm nghề.",
+      "Bột nếp được rang chín trên chảo gang lửa liu riu rồi xay thật mịn, đem phơi sương nhẹ cho dịu bột trước khi trộn cùng nước đường thắng tới độ. Khi đóng vào khuôn gỗ chạm khắc hoa văn cổ, người thợ ép thật chắc tay để từng đường nét chữ Thọ, chữ Phúc hiện lên sắc sảo.",
+      "Khi thưởng thức, bánh In không ngọt gắt mà tan chậm, thoang thoảng mùi nếp rang thơm dịu cùng nhân đậu xanh bùi nhẹ. Đây là món bánh đặc biệt hợp với trà sen hoặc trà nhài ấm nóng."
+    ],
+    "related_products": [
+      "banh-in-truyen-thong",
+      "banh-dau-xanh-truyen-thong"
+    ]
+  },
+  {
+    "_id": "banh-gai-la-gai-gia-tay-truyen-thong",
+    "slug": "banh-gai-la-gai-gia-tay-truyen-thong",
+    "title": "Bánh Gai Truyền Thống: Hương Lá Gai Giã Tay Và Vị Ngọt Mộc Mạc Đồng Quê",
+    "category": "Bí Quyết Nghề Bánh",
+    "author": "Nghệ nhân Nguyễn Văn Minh",
+    "date": "2026-09-14",
+    "read_time": "5 phút đọc",
+    "image": "assets/images/banh-gai.jpg",
+    "excerpt": "Sắc đen nhánh óng mượt của vỏ bánh gai đến hoàn toàn từ lá gai phơi khô luộc kỹ và giã nhuyễn cùng gạo nếp cái hoa vàng.",
+    "content": [
+      "Giữa muôn vàn thức bánh rực rỡ sắc màu, bánh gai vẫn gây thương nhớ bằng vẻ ngoài mộc mạc gói trong lá chuối khô và màu đen bóng tự nhiên đầy cuốn hút.",
+      "Lá gai tươi sau khi tước sạch gân được phơi khô, rửa kỹ rồi ninh mềm, vắt ráo và giã nhuyễn cùng bột nếp dẻo và mật mía. Nhờ công đoạn giã tay công phu, vỏ bánh khi hấp chín có độ dẻo mịn, thơm nồng mùi thảo mộc mà không hề dính răng.",
+      "Bên trong là phần nhân phong phú gồm đậu xanh đồ chín đánh tơi, dừa nạo sợi sên đường, mứt bí, hạt sen và chút dầu chuối dịu nhẹ. Mỗi miếng bánh gai mang theo trọn vẹn hương vị bình dị của làng quê Bắc Bộ."
+    ],
+    "related_products": [
+      "banh-gai-truyen-thong",
+      "banh-it-truyen-thong"
+    ]
+  },
+  {
+    "_id": "nghe-thuat-chon-hop-qua-banh-truyen-thong-bieu-tang",
+    "slug": "nghe-thuat-chon-hop-qua-banh-truyen-thong-bieu-tang",
+    "title": "Nghệ Thuật Chọn Hộp Quà Bánh Truyền Thống Biếu Tặng Dịp Lễ Tết",
+    "category": "Quà Biếu Tri Ân",
+    "author": "Nguyễn Minh Châu",
+    "date": "2026-09-03",
+    "read_time": "4 phút đọc",
+    "image": "assets/images/hop-qua.jpg",
+    "excerpt": "Một hộp quà bánh cổ truyền đẹp không chỉ ở hình thức sơn mài hay mây tre tinh xảo, mà còn ở cách chọn vị bánh hợp gu người nhận.",
+    "content": [
+      "Từ lâu, trao nhau hộp bánh truyền thống vào dịp Trung Thu, Tết Nguyên Đán hay ngày thăm hỏi đã trở thành nét đẹp giao tiếp đầy trân trọng của người Việt.",
+      "Khi chọn quà biếu đối tác hoặc người lớn tuổi, bạn có thể ưu tiên hộp sơn mài hoặc hộp giấy dó kết hợp các dòng bánh ít ngọt như bánh đậu xanh, bánh in, bánh nướng nhân sen trà xanh kèm theo một hũ trà Tân Cương hoặc trà sen Tây Hồ.",
+      "Với quà tặng gia đình, bạn bè trẻ trung, hộp mây tre đan phối đa dạng hương vị ba miền như bánh cốm, bánh pía sầu riêng, bánh phu thê và bánh dẻo sẽ mang lại trải nghiệm thú vị cho cả nhà cùng quây quần thưởng thức.",
+      "Tại Hương Vị Xưa, bạn còn có thể tự chọn từng chiếc bánh và đính kèm thiệp viết tay để mỗi hộp quà đều mang dấu ấn riêng đầy chân thành."
+    ],
+    "related_products": [
+      "banh-nuong-truyen-thong",
+      "banh-chung-truyen-thong"
+    ]
   }
 ]
